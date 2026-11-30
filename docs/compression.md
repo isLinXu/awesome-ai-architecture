@@ -28,6 +28,24 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-27 | [Energy-Efficient Mobile Embodied Agent Network (MEAN) over Wireless Communications](https://arxiv.org/abs/2611.37675v1) | 2611.37675v1 | 6 |
+| 2026-11-27 | [CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling](https://arxiv.org/abs/2611.37501v1) | 2611.37501v1 | 11 |
+| 2026-11-27 | [Doubly heavy tetraquark spectroscopy from lattice QCD and efficient distillation using position-space sampling](https://arxiv.org/abs/2611.37496v1) | 2611.37496v1 | 11 |
+| 2026-11-27 | [Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning](https://arxiv.org/abs/2611.37419v1) | 2611.37419v1 | 6 |
+| 2026-11-27 | [Wakimoto-type realization via BV quantization](https://arxiv.org/abs/2611.37355v1) | 2611.37355v1 | 6 |
+| 2026-11-27 | [Towards Deployable Learned Receivers for Non-Terrestrial Networks](https://arxiv.org/abs/2611.37286v1) | 2611.37286v1 | 11 |
+| 2026-11-27 | [Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models](https://arxiv.org/abs/2611.37247v1) | 2611.37247v1 | 7 |
+| 2026-11-27 | [Localizing and Fixing the Instability of Hadamard Rotations on 4-bit Vision Transformers](https://arxiv.org/abs/2611.37100v1) | 2611.37100v1 | 18 |
+| 2026-11-27 | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](https://arxiv.org/abs/2611.36921v1) | 2611.36921v1 | 6 |
+| 2026-11-26 | [Iris Content Guard: Conversation Review at Scale](https://arxiv.org/abs/2611.36611v1) | 2611.36611v1 | 6 |
+| 2026-11-26 | [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://arxiv.org/abs/2611.36290v1) | 2611.36290v1 | 6 |
+| 2026-11-26 | [Diff4Diff: Differential Activation Quantization for Diffusion Transformers](https://arxiv.org/abs/2611.36272v1) | 2611.36272v1 | 6 |
+| 2026-11-26 | [Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling](https://arxiv.org/abs/2611.36219v1) | 2611.36219v1 | 9 |
+| 2026-11-26 | [QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers](https://arxiv.org/abs/2611.36084v1) | 2611.36084v1 | 12 |
+| 2026-11-26 | [NibbleFlow: Sign-Exponent-Mantissa Refinement for 4-Bit Optical Flow](https://arxiv.org/abs/2611.35978v1) | 2611.35978v1 | 7 |
+| 2026-11-26 | [CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models](https://arxiv.org/abs/2611.35760v1) | 2611.35760v1 | 8 |
+| 2026-11-26 | [One-Bit Estimators via the Balanced Fast Johnson-Lindenstrauss Transform](https://arxiv.org/abs/2611.35730v1) | 2611.35730v1 | 6 |
+| 2026-11-26 | [MouseSeg: Open Source 3D Mouse Organ and Tumor CT Segmentation in Under 10 Seconds Without GPUs](https://arxiv.org/abs/2611.35548v1) | 2611.35548v1 | 7 |
 | 2026-11-25 | [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924v1) | 2611.34924v1 | 6 |
 | 2026-11-25 | [Repairing the Trustworthiness of Distilled Language Models](https://arxiv.org/abs/2611.34831v1) | 2611.34831v1 | 10 |
 | 2026-11-25 | [CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation](https://arxiv.org/abs/2611.34795v1) | 2611.34795v1 | 10 |
@@ -180,6 +198,7 @@
 | 2026-11-16 | [WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models](https://arxiv.org/abs/2611.21882v1) | 2611.21882v1 | 12 |
 | 2026-11-16 | [Watermark Evidence under Open-Weight LLM Modification: Exact Bounds for Low-Rank Output Watermarks](https://arxiv.org/abs/2611.21702v1) | 2611.21702v1 | 14 |
 | 2026-11-16 | [Deformation Quantization of Coisotropic A-branes](https://arxiv.org/abs/2611.20760v2) | 2611.20760v2 | 6 |
+| 2026-11-16 | [Reasoning Again with a Quarter of the Experts: Retry First, Then Train](https://arxiv.org/abs/2611.20419v2) | 2611.20419v2 | 8 |
 | 2026-11-15 | [Cyber-Secure Wearable, Ultra-Low-Power Networked Sensors for Soldier Health Monitoring: Insights from the CAPSARII project](https://arxiv.org/abs/2611.20187v1) | 2611.20187v1 | 13 |
 | 2026-11-15 | [Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning](https://arxiv.org/abs/2611.19871v1) | 2611.19871v1 | 7 |
 | 2026-11-15 | [TIVS: Mapping the Sensitivity Landscape of Visual Token Transformations in MLLMs](https://arxiv.org/abs/2611.19745v1) | 2611.19745v1 | 9 |

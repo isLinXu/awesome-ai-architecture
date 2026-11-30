@@ -25,6 +25,13 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-27 | [TokAudit: Auditing What Extra Capacity Buys in Time-Series Tokenizers](https://arxiv.org/abs/2611.37477v1) | 2611.37477v1 | 6 |
+| 2026-11-27 | [Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B](https://arxiv.org/abs/2611.37273v1) | 2611.37273v1 | 7 |
+| 2026-11-27 | [RiverFormer: Attention Based Operational Streamflow Forecasting](https://arxiv.org/abs/2611.37214v1) | 2611.37214v1 | 6 |
+| 2026-11-27 | [Are All Models Multimodal? Linear Bridges Connect Frozen Models Within, Not Outside, Their Training Subspaces](https://arxiv.org/abs/2611.36942v1) | 2611.36942v1 | 7 |
+| 2026-11-26 | [KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment](https://arxiv.org/abs/2611.36545v1) | 2611.36545v1 | 6 |
+| 2026-11-26 | [GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867v1) | 2611.35867v1 | 6 |
+| 2026-11-26 | [CarryQ: Temporal Error Compensation for Robot Action Tokenization](https://arxiv.org/abs/2611.35389v1) | 2611.35389v1 | 6 |
 | 2026-11-25 | [DeltaRAE: Derivative Tokenization for Long Video Generation](https://arxiv.org/abs/2611.33886v1) | 2611.33886v1 | 12 |
 | 2026-11-25 | [ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models](https://arxiv.org/abs/2611.33761v1) | 2611.33761v1 | 6 |
 | 2026-11-25 | [SEEL: Towards End-to-End 3D Sign Generation with Language Models](https://arxiv.org/abs/2611.33588v1) | 2611.33588v1 | 8 |
@@ -58,6 +65,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-13 | [Factorized Self-Supervised Speech Tokenization](https://arxiv.org/abs/2611.18898v1) | 2611.18898v1 | 10 |
 | 2026-11-12 | [Optimal Single-History Tokenization Disambiguation for Provably Secure Linguistic Steganography](https://arxiv.org/abs/2611.17091v1) | 2611.17091v1 | 8 |
 | 2026-11-12 | [EvenVLM: A Text and Multimodal Dataset for the Even Language with Vision-Language Fine-Tuning](https://arxiv.org/abs/2611.16500v1) | 2611.16500v1 | 12 |
+| 2026-11-12 | [Optimal Single-History Tokenization Disambiguation for Provably Secure Linguistic Steganography](https://arxiv.org/abs/2611.17091v2) | 2611.17091v2 | 8 |
 | 2026-11-11 | [Vocabulary-Free Next-Event Prediction on Temporal Graphs](https://arxiv.org/abs/2611.16063v1) | 2611.16063v1 | 7 |
 | 2026-11-11 | [ActionCodec2: A Streaming Action Tokenizer](https://arxiv.org/abs/2611.15490v1) | 2611.15490v1 | 8 |
 | 2026-11-11 | [MIGRO: A Decoupled and Portable Long-Term Memory System for Language Models](https://arxiv.org/abs/2611.15315v1) | 2611.15315v1 | 6 |

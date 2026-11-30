@@ -29,6 +29,11 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-27 | [A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents](https://arxiv.org/abs/2611.36831v1) | 2611.36831v1 | 6 |
+| 2026-11-26 | [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567v1) | 2611.36567v1 | 8 |
+| 2026-11-26 | [Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](https://arxiv.org/abs/2611.36343v1) | 2611.36343v1 | 9 |
+| 2026-11-26 | [When Gradient Disagreement Improves Prediction in Looped Networks](https://arxiv.org/abs/2611.35881v1) | 2611.35881v1 | 7 |
+| 2026-11-26 | [Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation](https://arxiv.org/abs/2611.35631v1) | 2611.35631v1 | 6 |
 | 2026-11-25 | [Sequential Portfolio Optimizer (SPO-CPU and SPO-GPU): C++ Interior-Point Solvers and Differentiable Layers for Quadratic Cone Programs](https://arxiv.org/abs/2611.34590v1) | 2611.34590v1 | 11 |
 | 2026-11-25 | [AliceAI-Foundation-80B-A3B-Base](https://arxiv.org/abs/2611.34529v1) | 2611.34529v1 | 6 |
 | 2026-11-25 | [Backpropagation as Dirac-bracket dynamics of dissipative training](https://arxiv.org/abs/2611.34479v1) | 2611.34479v1 | 7 |
@@ -94,6 +99,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-11-11 | [Optimal higher order convergence rates for the MUON optimizer](https://arxiv.org/abs/2611.15825v1) | 2611.15825v1 | 16 |
 | 2026-11-11 | [Learning Rate Transfer and Feature Learning Across Depth for Constrained Spectral Optimizers: Complete Scion](https://arxiv.org/abs/2611.15291v1) | 2611.15291v1 | 11 |
 | 2026-11-11 | [Probe-Based Routing for Join Optimizer Selection](https://arxiv.org/abs/2611.15263v1) | 2611.15263v1 | 6 |
+| 2026-11-11 | [Optimal higher order convergence rates for the MUON optimizer](https://arxiv.org/abs/2611.15825v2) | 2611.15825v2 | 16 |
 | 2026-11-10 | [Weak Quasi-Convexity: First- and Second-Order Conditions, Monotonicity, and Quadratic Functions](https://arxiv.org/abs/2611.13878v1) | 2611.13878v1 | 7 |
 | 2026-11-10 | [Exact (Non-)Accelerations of Heavy-Ball Discretizations](https://arxiv.org/abs/2611.13584v1) | 2611.13584v1 | 7 |
 | 2026-11-10 | [Closing the BF16-FP16 Convergence Speed Gap in RL Post-Training with Stochastic Rounding](https://arxiv.org/abs/2611.13545v1) | 2611.13545v1 | 7 |

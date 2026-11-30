@@ -43,10 +43,16 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-27 | [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952v1) | 2611.37952v1 | 8 |
+| 2026-11-27 | [SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation](https://arxiv.org/abs/2611.37711v1) | 2611.37711v1 | 6 |
+| 2026-11-27 | [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](https://arxiv.org/abs/2611.36893v1) | 2611.36893v1 | 10 |
+| 2026-11-26 | [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](https://arxiv.org/abs/2611.36424v1) | 2611.36424v1 | 6 |
+| 2026-11-26 | [Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval](https://arxiv.org/abs/2611.36196v1) | 2611.36196v1 | 6 |
 | 2026-11-25 | [DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity](https://arxiv.org/abs/2611.34776v1) | 2611.34776v1 | 9 |
 | 2026-11-25 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://arxiv.org/abs/2611.34051v1) | 2611.34051v1 | 6 |
 | 2026-11-25 | [L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention](https://arxiv.org/abs/2611.33691v1) | 2611.33691v1 | 7 |
 | 2026-11-25 | [State Space Attention: Learning Context-Dependent Memory Retention](https://arxiv.org/abs/2611.33625v1) | 2611.33625v1 | 6 |
+| 2026-11-25 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://arxiv.org/abs/2611.34051v2) | 2611.34051v2 | 6 |
 | 2026-11-24 | [LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training](https://arxiv.org/abs/2611.33004v1) | 2611.33004v1 | 6 |
 | 2026-11-24 | [Eliciting the Recall Capacity of Linear Attention](https://arxiv.org/abs/2611.32969v1) | 2611.32969v1 | 6 |
 | 2026-11-24 | [Simultaneously Boosting Efficiency and Capability for Linear Attention via Adaptive Channel Compression and Activation Purification](https://arxiv.org/abs/2611.32877v1) | 2611.32877v1 | 6 |
