@@ -25,6 +25,15 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-30 | [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](https://arxiv.org/abs/2611.41578v1) | 2611.41578v1 | 6 |
+| 2026-11-30 | [Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers](https://arxiv.org/abs/2611.41556v1) | 2611.41556v1 | 6 |
+| 2026-11-30 | [SAT: Structure-Aligned Tokenization with Chemical Knowledge for Explainable SMILES Language Models](https://arxiv.org/abs/2611.41215v1) | 2611.41215v1 | 10 |
+| 2026-11-30 | [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](https://arxiv.org/abs/2611.40810v1) | 2611.40810v1 | 11 |
+| 2026-11-29 | [DFTNet: Deep Fourier Tokenization and Routing Codebook for Universal and Generalizable Time Series Forecasting](https://arxiv.org/abs/2611.39783v1) | 2611.39783v1 | 6 |
+| 2026-11-29 | [Offline Cross-Tokenizer Distillation on a UTF-8 Byte Clock at Zero Teacher VRAM](https://arxiv.org/abs/2611.39489v1) | 2611.39489v1 | 10 |
+| 2026-11-29 | [Retokenization Reveals the Gap Between Semantics and Behavior](https://arxiv.org/abs/2611.39274v1) | 2611.39274v1 | 8 |
+| 2026-11-28 | [SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks](https://arxiv.org/abs/2611.39140v1) | 2611.39140v1 | 18 |
+| 2026-11-28 | [Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity](https://arxiv.org/abs/2611.38540v1) | 2611.38540v1 | 10 |
 | 2026-11-27 | [TokAudit: Auditing What Extra Capacity Buys in Time-Series Tokenizers](https://arxiv.org/abs/2611.37477v1) | 2611.37477v1 | 6 |
 | 2026-11-27 | [Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B](https://arxiv.org/abs/2611.37273v1) | 2611.37273v1 | 7 |
 | 2026-11-27 | [RiverFormer: Attention Based Operational Streamflow Forecasting](https://arxiv.org/abs/2611.37214v1) | 2611.37214v1 | 6 |
@@ -35,6 +44,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-25 | [DeltaRAE: Derivative Tokenization for Long Video Generation](https://arxiv.org/abs/2611.33886v1) | 2611.33886v1 | 12 |
 | 2026-11-25 | [ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models](https://arxiv.org/abs/2611.33761v1) | 2611.33761v1 | 6 |
 | 2026-11-25 | [SEEL: Towards End-to-End 3D Sign Generation with Language Models](https://arxiv.org/abs/2611.33588v1) | 2611.33588v1 | 8 |
+| 2026-11-25 | [PenGPT: A Generative Transformer for Handwriting and Sketches](https://arxiv.org/abs/2611.38036v1) | 2611.38036v1 | 8 |
 | 2026-11-24 | [What If Chinese Were Latinized? A Counterfactual Study of Input Representation, Tokenization, and Language Modeling](https://arxiv.org/abs/2611.32525v1) | 2611.32525v1 | 13 |
 | 2026-11-24 | [Benchmarking Protein Structure Tokenizers as Generation Targets for Language Models](https://arxiv.org/abs/2611.32168v1) | 2611.32168v1 | 6 |
 | 2026-11-24 | [Byte Patches versus BPE at Matched Data: A Matched-Twin Comparison at 350M Parameters](https://arxiv.org/abs/2611.31790v1) | 2611.31790v1 | 21 |

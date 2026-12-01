@@ -33,24 +33,29 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-30 | [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](https://arxiv.org/abs/2611.40349v1) | 2611.40349v1 | 7 |
+| 2026-11-29 | [Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision](https://arxiv.org/abs/2611.39341v1) | 2611.39341v1 | 7 |
 | 2026-11-27 | [AnyStitch: Generative Large Parallax Image Stitching](https://arxiv.org/abs/2611.37898v1) | 2611.37898v1 | 8 |
 | 2026-11-25 | [SceneDesigner++: A Unified 9-DoF Pose Control Framework for T2I and T2V Generation](https://arxiv.org/abs/2611.34461v1) | 2611.34461v1 | 11 |
 | 2026-11-24 | [Mind the Band: The Hidden Frequency Variable in Geometric RoPE](https://arxiv.org/abs/2611.32171v1) | 2611.32171v1 | 6 |
 | 2026-11-24 | [FN-Prune: Training-Free Expert Pruning with Finite RMSNorm Perturbations](https://arxiv.org/abs/2611.31747v1) | 2611.31747v1 | 9 |
 | 2026-11-24 | [FN-Prune: Training-Free Expert Pruning with Finite RMSNorm Perturbations](https://arxiv.org/abs/2611.31747v2) | 2611.31747v2 | 9 |
 | 2026-11-22 | [GALILEO: Geometric RoPE with Galilean Key Transport for Dynamic Scenes](https://arxiv.org/abs/2611.29293v1) | 2611.29293v1 | 10 |
+| 2026-11-22 | [Taomate-F1: Trajectory-Aware Streaming Audio-Visual Generation from First and Last Frames](https://arxiv.org/abs/2611.38003v1) | 2611.38003v1 | 6 |
 | 2026-11-20 | [GAAFormer: Geometry-Anchored Attention Transformer for Joint Point Cloud Denoising and Upsampling](https://arxiv.org/abs/2611.27281v1) | 2611.27281v1 | 8 |
 | 2026-11-19 | [A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights](https://arxiv.org/abs/2611.26450v1) | 2611.26450v1 | 12 |
 | 2026-11-19 | [Asuka-FM: A System-Architectural Co-Design Framework for Efficient Text-to-Image Pretraining on Consumer Hardware](https://arxiv.org/abs/2611.26437v1) | 2611.26437v1 | 11 |
 | 2026-11-19 | [Beyond the Sink Interpretation: Radial Attention in Flow-Based VLA Policies](https://arxiv.org/abs/2611.26385v1) | 2611.26385v1 | 8 |
 | 2026-11-19 | [HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs](https://arxiv.org/abs/2611.26363v1) | 2611.26363v1 | 12 |
 | 2026-11-19 | [CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache](https://arxiv.org/abs/2611.26857v1) | 2611.26857v1 | 11 |
+| 2026-11-19 | [Beyond the Sink Interpretation: Radial Attention in Flow-Based VLA Policies](https://arxiv.org/abs/2611.26385v2) | 2611.26385v2 | 8 |
 | 2026-11-18 | [TRoPE: Topology-aware Relative Positional Encoding for 4D Generation](https://arxiv.org/abs/2611.23933v1) | 2611.23933v1 | 12 |
 | 2026-11-17 | [PCRG: Training-Free Pruning and Caching of Reference Tokens for Video Generation](https://arxiv.org/abs/2611.22717v1) | 2611.22717v1 | 6 |
 | 2026-11-17 | [PCRG: Training-Free Pruning and Caching of Reference Tokens for Video Generation](https://arxiv.org/abs/2611.22717v2) | 2611.22717v2 | 6 |
 | 2026-11-17 | [PCRG: Training-Free Pruning and Caching of Reference Tokens for Video Generation](https://arxiv.org/abs/2611.22717v3) | 2611.22717v3 | 6 |
 | 2026-11-17 | [PCRG: Training-Free Pruning and Caching of Reference Tokens for Video Generation](https://arxiv.org/abs/2611.22717v4) | 2611.22717v4 | 6 |
 | 2026-11-16 | [Integrated GPU Core for Mamba-3](https://arxiv.org/abs/2611.20409v1) | 2611.20409v1 | 6 |
+| 2026-11-16 | [Integrated GPU Core for Mamba-3](https://arxiv.org/abs/2611.20409v2) | 2611.20409v2 | 6 |
 | 2026-11-11 | [Mask-Pattern Position Augmentation: Training-Free Long-Context Extrapolation for Diffusion LLMs](https://arxiv.org/abs/2611.15029v1) | 2611.15029v1 | 10 |
 | 2026-11-09 | [A Geometric Invariant of Attention Predicts Head Specialization from Weights Alone](https://arxiv.org/abs/2611.12206v1) | 2611.12206v1 | 8 |
 | 2026-11-09 | [Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models](https://arxiv.org/abs/2611.13334v1) | 2611.13334v1 | 10 |

@@ -25,6 +25,9 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-30 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](https://arxiv.org/abs/2611.41539v1) | 2611.41539v1 | 8 |
+| 2026-11-28 | [Object Context Leaves a Halo: Probing How DINOv2 Background Tokens Depend on Nearby Objects](https://arxiv.org/abs/2611.38798v1) | 2611.38798v1 | 7 |
+| 2026-11-28 | [Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads](https://arxiv.org/abs/2611.38535v1) | 2611.38535v1 | 7 |
 | 2026-11-26 | [iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation](https://arxiv.org/abs/2611.36483v1) | 2611.36483v1 | 6 |
 | 2026-11-21 | [PatchLens: Adapting Mechanistic Interpretability Techniques for Non-Expert Audiences](https://arxiv.org/abs/2611.28487v1) | 2611.28487v1 | 9 |
 | 2026-11-19 | [From Observation to Explanation: Mechanistic Interpretability of LLM-Generated Code for Principled Repair](https://arxiv.org/abs/2611.28153v1) | 2611.28153v1 | 13 |

@@ -30,8 +30,10 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-30 | [DLO-Anything: Towards a Foundation Model for Deformable Linear Objects](https://arxiv.org/abs/2611.40763v1) | 2611.40763v1 | 12 |
 | 2026-11-27 | [Intern-Med: Step-Level Credit Assignment for Medical Reasoning](https://arxiv.org/abs/2611.37274v1) | 2611.37274v1 | 7 |
 | 2026-11-27 | [Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex](https://arxiv.org/abs/2611.36740v1) | 2611.36740v1 | 8 |
+| 2026-11-27 | [How Much Can Large Language Models Help Solve MIPs?](https://arxiv.org/abs/2611.38194v1) | 2611.38194v1 | 8 |
 | 2026-11-26 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](https://arxiv.org/abs/2611.35966v1) | 2611.35966v1 | 11 |
 | 2026-11-26 | [Universal scaling law](https://arxiv.org/abs/2611.35517v1) | 2611.35517v1 | 12 |
 | 2026-11-25 | [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575v1) | 2611.34575v1 | 9 |

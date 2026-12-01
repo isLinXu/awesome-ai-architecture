@@ -30,6 +30,12 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-30 | [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781v1) | 2611.41781v1 | 9 |
+| 2026-11-30 | [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](https://arxiv.org/abs/2611.41732v1) | 2611.41732v1 | 6 |
+| 2026-11-30 | [InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence](https://arxiv.org/abs/2611.41324v1) | 2611.41324v1 | 9 |
+| 2026-11-30 | [Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening](https://arxiv.org/abs/2611.41303v1) | 2611.41303v1 | 6 |
+| 2026-11-30 | [Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects](https://arxiv.org/abs/2611.40384v1) | 2611.40384v1 | 6 |
+| 2026-11-29 | [Insect-inspired Distributed Reinforcement Learning for Active Flow Control](https://arxiv.org/abs/2611.40075v1) | 2611.40075v1 | 8 |
 | 2026-11-27 | [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](https://arxiv.org/abs/2611.37751v1) | 2611.37751v1 | 10 |
 | 2026-11-27 | [ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference](https://arxiv.org/abs/2611.36930v1) | 2611.36930v1 | 11 |
 | 2026-11-26 | [Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not](https://arxiv.org/abs/2611.36726v1) | 2611.36726v1 | 14 |
@@ -67,6 +73,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-11-16 | [ProSE: Probing Reconstruction Error for Semantic-guided Expert Skipping in MoE-MLLMs](https://arxiv.org/abs/2611.20885v1) | 2611.20885v1 | 8 |
 | 2026-11-16 | [UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization](https://arxiv.org/abs/2611.20767v1) | 2611.20767v1 | 8 |
 | 2026-11-16 | [ParGLU: Partial Gating Improves Language Modeling in MoE Transformers](https://arxiv.org/abs/2611.20663v1) | 2611.20663v1 | 8 |
+| 2026-11-16 | [Partial Gating Improves Language Modeling in MoE Transformers](https://arxiv.org/abs/2611.20663v2) | 2611.20663v2 | 15 |
 | 2026-11-15 | [CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs](https://arxiv.org/abs/2611.20119v1) | 2611.20119v1 | 12 |
 | 2026-11-14 | [IA-MoE: An Intensity-Aware Mixture of Experts for DNN Inference](https://arxiv.org/abs/2611.19669v1) | 2611.19669v1 | 6 |
 | 2026-11-14 | [PMR: MoE Routing with Shared Prototypes and Congestion Pricing](https://arxiv.org/abs/2611.19413v1) | 2611.19413v1 | 10 |

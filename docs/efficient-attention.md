@@ -43,16 +43,30 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-30 | [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](https://arxiv.org/abs/2611.41127v1) | 2611.41127v1 | 6 |
+| 2026-11-30 | [EnLA: Enriching Linear Attention for Diffusion Transformers](https://arxiv.org/abs/2611.40678v1) | 2611.40678v1 | 6 |
+| 2026-11-30 | [Explaining Length Extrapolation Across Attention Architectures](https://arxiv.org/abs/2611.40623v1) | 2611.40623v1 | 6 |
+| 2026-11-30 | [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](https://arxiv.org/abs/2611.40469v1) | 2611.40469v1 | 12 |
+| 2026-11-30 | [PrefixChain: Compact Prefix Caching for Hybrid LLMs](https://arxiv.org/abs/2611.40264v1) | 2611.40264v1 | 8 |
+| 2026-11-29 | [SparseWafer: Fast Dynamic Sparse Prefill on a Wafer-Scale Accelerator](https://arxiv.org/abs/2611.39931v1) | 2611.39931v1 | 6 |
+| 2026-11-29 | [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](https://arxiv.org/abs/2611.39751v1) | 2611.39751v1 | 8 |
+| 2026-11-29 | [SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding](https://arxiv.org/abs/2611.39543v1) | 2611.39543v1 | 7 |
+| 2026-11-28 | [Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)](https://arxiv.org/abs/2611.39147v1) | 2611.39147v1 | 6 |
+| 2026-11-28 | [Direct access attention: associative recall at a fraction of the compute of softmax, linear attention and state-space models](https://arxiv.org/abs/2611.38402v1) | 2611.38402v1 | 8 |
 | 2026-11-27 | [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952v1) | 2611.37952v1 | 8 |
 | 2026-11-27 | [SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation](https://arxiv.org/abs/2611.37711v1) | 2611.37711v1 | 6 |
 | 2026-11-27 | [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](https://arxiv.org/abs/2611.36893v1) | 2611.36893v1 | 10 |
+| 2026-11-27 | [Sparse Attention with Entropy-Triggered KV Refresh](https://arxiv.org/abs/2611.38285v1) | 2611.38285v1 | 6 |
+| 2026-11-27 | [TesseraKV: KV Paging via Co-retrieval](https://arxiv.org/abs/2611.38220v1) | 2611.38220v1 | 6 |
 | 2026-11-26 | [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](https://arxiv.org/abs/2611.36424v1) | 2611.36424v1 | 6 |
 | 2026-11-26 | [Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval](https://arxiv.org/abs/2611.36196v1) | 2611.36196v1 | 6 |
+| 2026-11-26 | [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](https://arxiv.org/abs/2611.36424v2) | 2611.36424v2 | 6 |
 | 2026-11-25 | [DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity](https://arxiv.org/abs/2611.34776v1) | 2611.34776v1 | 9 |
 | 2026-11-25 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://arxiv.org/abs/2611.34051v1) | 2611.34051v1 | 6 |
 | 2026-11-25 | [L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention](https://arxiv.org/abs/2611.33691v1) | 2611.33691v1 | 7 |
 | 2026-11-25 | [State Space Attention: Learning Context-Dependent Memory Retention](https://arxiv.org/abs/2611.33625v1) | 2611.33625v1 | 6 |
 | 2026-11-25 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://arxiv.org/abs/2611.34051v2) | 2611.34051v2 | 6 |
+| 2026-11-25 | [KDA+: Understanding and Mitigating Recurrent State Instability](https://arxiv.org/abs/2611.34051v3) | 2611.34051v3 | 6 |
 | 2026-11-24 | [LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training](https://arxiv.org/abs/2611.33004v1) | 2611.33004v1 | 6 |
 | 2026-11-24 | [Eliciting the Recall Capacity of Linear Attention](https://arxiv.org/abs/2611.32969v1) | 2611.32969v1 | 6 |
 | 2026-11-24 | [Simultaneously Boosting Efficiency and Capability for Linear Attention via Adaptive Channel Compression and Activation Purification](https://arxiv.org/abs/2611.32877v1) | 2611.32877v1 | 6 |
@@ -72,6 +86,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-11-21 | [DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving](https://arxiv.org/abs/2611.28522v1) | 2611.28522v1 | 13 |
 | 2026-11-20 | [MemOnce: A Scalable Memory Architecture for Large Language Models](https://arxiv.org/abs/2611.27973v1) | 2611.27973v1 | 8 |
 | 2026-11-20 | [LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference](https://arxiv.org/abs/2611.27233v1) | 2611.27233v1 | 9 |
+| 2026-11-20 | [MemOnce: A Scalable Memory Architecture for Large Language Models](https://arxiv.org/abs/2611.27973v2) | 2611.27973v2 | 8 |
 | 2026-11-19 | [DTS: Delta-Based Tile Scoring for Efficient Long-Context Sparse Attention](https://arxiv.org/abs/2611.25938v1) | 2611.25938v1 | 9 |
 | 2026-11-18 | [Every Query Routes Itself: Accelerating Video Diffusion Transformers with Per-Query Routed Sparse Attention](https://arxiv.org/abs/2611.24479v1) | 2611.24479v1 | 6 |
 | 2026-11-18 | [Spark-H3: Adaptive Block Sparse Attention for Video Diffusion Models](https://arxiv.org/abs/2611.24256v1) | 2611.24256v1 | 6 |
@@ -82,6 +97,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-11-16 | [Sparse Attention for Visual Generation: Toward Algorithm-System Co-Design](https://arxiv.org/abs/2611.21029v1) | 2611.21029v1 | 6 |
 | 2026-11-16 | [QASK-Edit: Adaptive Sparse Attention Across Queries and Key Sources for Efficient Video Editing](https://arxiv.org/abs/2611.20704v1) | 2611.20704v1 | 6 |
 | 2026-11-16 | [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](https://arxiv.org/abs/2611.21917v1) | 2611.21917v1 | 10 |
+| 2026-11-16 | [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](https://arxiv.org/abs/2611.21917v2) | 2611.21917v2 | 10 |
 | 2026-11-15 | [PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation](https://arxiv.org/abs/2611.20307v1) | 2611.20307v1 | 6 |
 | 2026-11-14 | [SMELL: Sparsity-aware Memory Efficient Federated Fine-tuning for Long-context LLMs](https://arxiv.org/abs/2611.19349v1) | 2611.19349v1 | 6 |
 | 2026-11-13 | [Token2Tile: Token-Wise Sparse Attention with Tile Execution through a Low-Rank Space for Video DiTs](https://arxiv.org/abs/2611.17930v1) | 2611.17930v1 | 6 |

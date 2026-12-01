@@ -37,9 +37,13 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-11-30 | [Pretraining Linear-Time Foundation Models on Information-Thin SAR Images](https://arxiv.org/abs/2611.40319v1) | 2611.40319v1 | 7 |
+| 2026-11-29 | [Rethinking Mamba-3 Integration Rules](https://arxiv.org/abs/2611.39862v1) | 2611.39862v1 | 6 |
+| 2026-11-28 | [Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs](https://arxiv.org/abs/2611.38968v1) | 2611.38968v1 | 11 |
 | 2026-11-24 | [Train What You Run: Probabilistic Convolutions for Learning Token Compaction in State Space Models](https://arxiv.org/abs/2611.33009v1) | 2611.33009v1 | 10 |
 | 2026-11-24 | [CSC-Mamba: Bridging multimodal convolutional sparse coding and state space models for multi-contrast MRI super-resolution](https://arxiv.org/abs/2611.32144v1) | 2611.32144v1 | 12 |
 | 2026-11-24 | [One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks](https://arxiv.org/abs/2611.33257v1) | 2611.33257v1 | 12 |
+| 2026-11-24 | [SWGDN: Improving Gated Delta Networks with Sliding-Window Attention](https://arxiv.org/abs/2611.33257v2) | 2611.33257v2 | 12 |
 | 2026-11-23 | [SIAMBA: A Pseudo-Siamese Mamba-based Deep Learning Network for Multimodal Flood Change Detection](https://arxiv.org/abs/2611.30938v1) | 2611.30938v1 | 6 |
 | 2026-11-23 | [Yggdrasil: Tree-Routed Recurrent Experts for State Tracking and Fast CPU Inference](https://arxiv.org/abs/2611.29954v1) | 2611.29954v1 | 9 |
 | 2026-11-23 | [Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control](https://arxiv.org/abs/2611.29897v1) | 2611.29897v1 | 8 |
