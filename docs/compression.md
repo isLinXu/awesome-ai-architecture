@@ -28,6 +28,26 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-01 | [STORK: STeps Or Reduced-precision Kernels?](https://arxiv.org/abs/2612.02199v1) | 2612.02199v1 | 18 |
+| 2026-12-01 | [SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing](https://arxiv.org/abs/2612.02106v1) | 2612.02106v1 | 6 |
+| 2026-12-01 | [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891v1) | 2612.01891v1 | 15 |
+| 2026-12-01 | [First Quantization Encoding Algorithms for Molecular Systems with Operator-Level Fermionic Constraints](https://arxiv.org/abs/2612.01835v1) | 2612.01835v1 | 6 |
+| 2026-12-01 | [Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?](https://arxiv.org/abs/2612.01766v1) | 2612.01766v1 | 9 |
+| 2026-12-01 | [BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation](https://arxiv.org/abs/2612.01761v1) | 2612.01761v1 | 7 |
+| 2026-12-01 | [On the interaction of knowledge distillation and network growth](https://arxiv.org/abs/2612.01595v1) | 2612.01595v1 | 10 |
+| 2026-12-01 | [Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer](https://arxiv.org/abs/2612.01429v1) | 2612.01429v1 | 6 |
+| 2026-12-01 | [Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization](https://arxiv.org/abs/2612.01389v1) | 2612.01389v1 | 6 |
+| 2026-12-01 | [TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs](https://arxiv.org/abs/2612.01314v1) | 2612.01314v1 | 9 |
+| 2026-12-01 | [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://arxiv.org/abs/2612.01292v1) | 2612.01292v1 | 7 |
+| 2026-12-01 | [Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation](https://arxiv.org/abs/2612.01219v1) | 2612.01219v1 | 6 |
+| 2026-12-01 | [NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes](https://arxiv.org/abs/2612.01198v1) | 2612.01198v1 | 7 |
+| 2026-12-01 | [Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs](https://arxiv.org/abs/2612.01178v1) | 2612.01178v1 | 6 |
+| 2026-12-01 | [QWER: Quantized Weights and Errors in Reasoning at Three Bits](https://arxiv.org/abs/2612.01177v1) | 2612.01177v1 | 6 |
+| 2026-12-01 | [Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection](https://arxiv.org/abs/2612.01083v1) | 2612.01083v1 | 10 |
+| 2026-12-01 | [StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning](https://arxiv.org/abs/2612.00844v1) | 2612.00844v1 | 6 |
+| 2026-12-01 | [Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL](https://arxiv.org/abs/2612.00731v1) | 2612.00731v1 | 6 |
+| 2026-12-01 | [SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval](https://arxiv.org/abs/2612.00706v1) | 2612.00706v1 | 10 |
+| 2026-12-01 | [Acquire, Preserve, or Abstain: Student-Aware Factual Knowledge Distillation](https://arxiv.org/abs/2612.00676v1) | 2612.00676v1 | 10 |
 | 2026-11-30 | [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893v1) | 2611.41893v1 | 7 |
 | 2026-11-30 | [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603v1) | 2611.41603v1 | 13 |
 | 2026-11-30 | [OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation](https://arxiv.org/abs/2611.41533v1) | 2611.41533v1 | 10 |
@@ -44,6 +64,8 @@
 | 2026-11-30 | [Mining the Shadows: Distilling Dark Ranking Knowledge for OOD Detection](https://arxiv.org/abs/2611.40337v1) | 2611.40337v1 | 8 |
 | 2026-11-30 | [Rethinking Planning Recovery in Quantized Latent World Models](https://arxiv.org/abs/2611.40265v1) | 2611.40265v1 | 8 |
 | 2026-11-30 | [Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design](https://arxiv.org/abs/2611.40182v1) | 2611.40182v1 | 7 |
+| 2026-11-30 | [Quantization Everywhere with Rotated Fourier Surrogate](https://arxiv.org/abs/2612.00568v1) | 2612.00568v1 | 11 |
+| 2026-11-30 | [Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study](https://arxiv.org/abs/2612.00510v1) | 2612.00510v1 | 6 |
 | 2026-11-29 | [Decoupled Coarse-to-Fine Learning for Modulo Signal Recovery](https://arxiv.org/abs/2611.39909v1) | 2611.39909v1 | 9 |
 | 2026-11-29 | [One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL](https://arxiv.org/abs/2611.39859v1) | 2611.39859v1 | 8 |
 | 2026-11-29 | [DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller](https://arxiv.org/abs/2611.39696v1) | 2611.39696v1 | 19 |
@@ -54,6 +76,7 @@
 | 2026-11-29 | [CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs](https://arxiv.org/abs/2611.39210v1) | 2611.39210v1 | 7 |
 | 2026-11-29 | [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](https://arxiv.org/abs/2611.39201v1) | 2611.39201v1 | 22 |
 | 2026-11-29 | [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](https://arxiv.org/abs/2611.39190v1) | 2611.39190v1 | 8 |
+| 2026-11-29 | [CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs](https://arxiv.org/abs/2611.39210v2) | 2611.39210v2 | 7 |
 | 2026-11-28 | [Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation](https://arxiv.org/abs/2611.39158v1) | 2611.39158v1 | 7 |
 | 2026-11-28 | [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](https://arxiv.org/abs/2611.39144v1) | 2611.39144v1 | 8 |
 | 2026-11-28 | [O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs](https://arxiv.org/abs/2611.39028v1) | 2611.39028v1 | 7 |
@@ -75,6 +98,7 @@
 | 2026-11-27 | [Square-Wrapped Lattice Quantization for Rate-Distortion-Perception under Limited Common Randomness](https://arxiv.org/abs/2611.38320v1) | 2611.38320v1 | 6 |
 | 2026-11-27 | [Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks](https://arxiv.org/abs/2611.38228v1) | 2611.38228v1 | 7 |
 | 2026-11-27 | [Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs](https://arxiv.org/abs/2611.38224v1) | 2611.38224v1 | 6 |
+| 2026-11-27 | [Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models](https://arxiv.org/abs/2611.37247v2) | 2611.37247v2 | 7 |
 | 2026-11-26 | [Iris Content Guard: Conversation Review at Scale](https://arxiv.org/abs/2611.36611v1) | 2611.36611v1 | 6 |
 | 2026-11-26 | [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://arxiv.org/abs/2611.36290v1) | 2611.36290v1 | 6 |
 | 2026-11-26 | [Diff4Diff: Differential Activation Quantization for Diffusion Transformers](https://arxiv.org/abs/2611.36272v1) | 2611.36272v1 | 6 |
@@ -84,6 +108,7 @@
 | 2026-11-26 | [CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models](https://arxiv.org/abs/2611.35760v1) | 2611.35760v1 | 8 |
 | 2026-11-26 | [One-Bit Estimators via the Balanced Fast Johnson-Lindenstrauss Transform](https://arxiv.org/abs/2611.35730v1) | 2611.35730v1 | 6 |
 | 2026-11-26 | [MouseSeg: Open Source 3D Mouse Organ and Tumor CT Segmentation in Under 10 Seconds Without GPUs](https://arxiv.org/abs/2611.35548v1) | 2611.35548v1 | 7 |
+| 2026-11-26 | [Iris Content Guard: Conversation Review at Scale](https://arxiv.org/abs/2611.36611v2) | 2611.36611v2 | 6 |
 | 2026-11-25 | [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924v1) | 2611.34924v1 | 6 |
 | 2026-11-25 | [Repairing the Trustworthiness of Distilled Language Models](https://arxiv.org/abs/2611.34831v1) | 2611.34831v1 | 10 |
 | 2026-11-25 | [CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation](https://arxiv.org/abs/2611.34795v1) | 2611.34795v1 | 10 |
@@ -173,6 +198,7 @@
 | 2026-11-20 | [WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](https://arxiv.org/abs/2611.27365v2) | 2611.27365v2 | 7 |
 | 2026-11-20 | [MixFold: Sub-4-Bit Mixed-Precision LLM Inference via Output-Channel Grouping on Mobile NPUs](https://arxiv.org/abs/2611.26976v3) | 2611.26976v3 | 10 |
 | 2026-11-20 | [FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference](https://arxiv.org/abs/2611.28256v2) | 2611.28256v2 | 9 |
+| 2026-11-20 | [QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers](https://arxiv.org/abs/2611.27901v2) | 2611.27901v2 | 14 |
 | 2026-11-19 | [Beam Model Technical Report](https://arxiv.org/abs/2611.26358v1) | 2611.26358v1 | 7 |
 | 2026-11-19 | [Sirius-Tiamat: How Small Can a One-Pass Decision Encoder Get Before Its Decisions Change?](https://arxiv.org/abs/2611.26339v1) | 2611.26339v1 | 10 |
 | 2026-11-19 | [Online Temporal Rotations for 2 Bit KV-Cache Quantization in Video Diffusion Transformers](https://arxiv.org/abs/2611.26334v1) | 2611.26334v1 | 7 |
@@ -326,6 +352,7 @@
 | 2026-11-08 | [ADC-RANet: Improving Resolution Adaptive Neural Networks with Attention, Distillation and Calibration](https://arxiv.org/abs/2611.11076v1) | 2611.11076v1 | 8 |
 | 2026-11-08 | [NanoNet: Ultra-Lightweight Network for MRI Brain Tumor Classification toward Edge AI](https://arxiv.org/abs/2611.11071v1) | 2611.11071v1 | 23 |
 | 2026-11-08 | [RoCoMark: Robust Code Watermarking Against LLM-Based Functionality-Preserving Rewriting Attacks](https://arxiv.org/abs/2611.11399v2) | 2611.11399v2 | 7 |
+| 2026-11-08 | [NanoNet: Ultra-Lightweight Network for MRI Brain Tumor Classification toward Edge AI](https://arxiv.org/abs/2611.11071v2) | 2611.11071v2 | 23 |
 | 2026-11-07 | [Slim Foundation Models for Latency-Critical Recommendation Serving](https://arxiv.org/abs/2611.11013v1) | 2611.11013v1 | 6 |
 | 2026-11-07 | [Sensitivity-Gated Accumulator Caching for On-Device Learning of Low-Bit Hand Networks](https://arxiv.org/abs/2611.10991v1) | 2611.10991v1 | 9 |
 | 2026-11-07 | [Sparse Graph Neural Networks With Spectral Virtual Nodes for MIMO Detection](https://arxiv.org/abs/2611.10826v1) | 2611.10826v1 | 7 |

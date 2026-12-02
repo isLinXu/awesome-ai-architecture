@@ -33,7 +33,10 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-01 | [A Hands-On Introduction to Modern Decoder-Only Transformers](https://arxiv.org/abs/2612.01682v1) | 2612.01682v1 | 14 |
+| 2026-12-01 | [Convolutional Dynamic Rotary Positional Encoding](https://arxiv.org/abs/2612.00675v1) | 2612.00675v1 | 16 |
 | 2026-11-30 | [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](https://arxiv.org/abs/2611.40349v1) | 2611.40349v1 | 7 |
+| 2026-11-30 | [Revisiting Rotary Frequencies for Multi-View Attention](https://arxiv.org/abs/2612.00223v1) | 2612.00223v1 | 8 |
 | 2026-11-29 | [Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision](https://arxiv.org/abs/2611.39341v1) | 2611.39341v1 | 7 |
 | 2026-11-27 | [AnyStitch: Generative Large Parallax Image Stitching](https://arxiv.org/abs/2611.37898v1) | 2611.37898v1 | 8 |
 | 2026-11-25 | [SceneDesigner++: A Unified 9-DoF Pose Control Framework for T2I and T2V Generation](https://arxiv.org/abs/2611.34461v1) | 2611.34461v1 | 11 |

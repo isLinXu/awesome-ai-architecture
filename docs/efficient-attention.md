@@ -43,11 +43,15 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-01 | [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](https://arxiv.org/abs/2612.01902v1) | 2612.01902v1 | 12 |
+| 2026-12-01 | [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](https://arxiv.org/abs/2612.01823v1) | 2612.01823v1 | 8 |
+| 2026-12-01 | [AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k](https://arxiv.org/abs/2612.01233v1) | 2612.01233v1 | 6 |
 | 2026-11-30 | [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](https://arxiv.org/abs/2611.41127v1) | 2611.41127v1 | 6 |
 | 2026-11-30 | [EnLA: Enriching Linear Attention for Diffusion Transformers](https://arxiv.org/abs/2611.40678v1) | 2611.40678v1 | 6 |
 | 2026-11-30 | [Explaining Length Extrapolation Across Attention Architectures](https://arxiv.org/abs/2611.40623v1) | 2611.40623v1 | 6 |
 | 2026-11-30 | [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](https://arxiv.org/abs/2611.40469v1) | 2611.40469v1 | 12 |
 | 2026-11-30 | [PrefixChain: Compact Prefix Caching for Hybrid LLMs](https://arxiv.org/abs/2611.40264v1) | 2611.40264v1 | 8 |
+| 2026-11-30 | [Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression](https://arxiv.org/abs/2612.00550v1) | 2612.00550v1 | 8 |
 | 2026-11-29 | [SparseWafer: Fast Dynamic Sparse Prefill on a Wafer-Scale Accelerator](https://arxiv.org/abs/2611.39931v1) | 2611.39931v1 | 6 |
 | 2026-11-29 | [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](https://arxiv.org/abs/2611.39751v1) | 2611.39751v1 | 8 |
 | 2026-11-29 | [SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding](https://arxiv.org/abs/2611.39543v1) | 2611.39543v1 | 7 |
@@ -58,6 +62,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-11-27 | [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](https://arxiv.org/abs/2611.36893v1) | 2611.36893v1 | 10 |
 | 2026-11-27 | [Sparse Attention with Entropy-Triggered KV Refresh](https://arxiv.org/abs/2611.38285v1) | 2611.38285v1 | 6 |
 | 2026-11-27 | [TesseraKV: KV Paging via Co-retrieval](https://arxiv.org/abs/2611.38220v1) | 2611.38220v1 | 6 |
+| 2026-11-27 | [Sparse Attention with Entropy-Triggered KV Refresh](https://arxiv.org/abs/2611.38285v2) | 2611.38285v2 | 6 |
 | 2026-11-26 | [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](https://arxiv.org/abs/2611.36424v1) | 2611.36424v1 | 6 |
 | 2026-11-26 | [Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval](https://arxiv.org/abs/2611.36196v1) | 2611.36196v1 | 6 |
 | 2026-11-26 | [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](https://arxiv.org/abs/2611.36424v2) | 2611.36424v2 | 6 |

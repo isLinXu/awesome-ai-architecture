@@ -29,12 +29,18 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-01 | [Do Causal-Inspired Optimizers Improve Optimization Quality and Consistency? A Negative Result in Software Optimization](https://arxiv.org/abs/2612.02408v1) | 2612.02408v1 | 6 |
+| 2026-12-01 | [On fast hyperparameter transfer across width and training horizon](https://arxiv.org/abs/2612.01449v1) | 2612.01449v1 | 11 |
+| 2026-12-01 | [Preserving Optimizer Updates When Experts Move in MoE Training](https://arxiv.org/abs/2612.01222v1) | 2612.01222v1 | 7 |
+| 2026-12-01 | [Penalty-Based Second-Order Predictor-Corrector Splitting Methods for Biot's Consolidation Model](https://arxiv.org/abs/2612.01047v1) | 2612.01047v1 | 7 |
 | 2026-11-30 | [When and Why Muon Wins: A Complexity-Theoretic Separation from SGD](https://arxiv.org/abs/2611.41906v1) | 2611.41906v1 | 13 |
 | 2026-11-30 | [Delayed Robustness Is Not Grokking](https://arxiv.org/abs/2611.41174v1) | 2611.41174v1 | 7 |
 | 2026-11-30 | [The Second-Order Coding Rate of Identification with Noiseless Feedback](https://arxiv.org/abs/2611.41107v1) | 2611.41107v1 | 6 |
 | 2026-11-30 | [Support Transitions of the Amplitude-Constrained Gaussian Channel: Location, Splitting Law, and Second-Order Capacity Behavior](https://arxiv.org/abs/2611.41093v1) | 2611.41093v1 | 6 |
 | 2026-11-30 | [Selective Weight Decay Opens Two Mismatches Between a Language Model and Its Embedding Table](https://arxiv.org/abs/2611.40743v1) | 2611.40743v1 | 9 |
 | 2026-11-30 | [Training time and depth as a 1+1 field theory of learning](https://arxiv.org/abs/2611.40219v1) | 2611.40219v1 | 9 |
+| 2026-11-30 | [Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?](https://arxiv.org/abs/2612.00416v1) | 2612.00416v1 | 12 |
+| 2026-11-30 | [Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold](https://arxiv.org/abs/2612.00236v1) | 2612.00236v1 | 8 |
 | 2026-11-29 | [A Primer on Matrix Subspace Optimization](https://arxiv.org/abs/2611.39535v1) | 2611.39535v1 | 9 |
 | 2026-11-29 | [Neural Differential Flatness with Learned Inverse Mappings for Feasible Trajectory Optimization](https://arxiv.org/abs/2611.39391v1) | 2611.39391v1 | 6 |
 | 2026-11-28 | [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](https://arxiv.org/abs/2611.38614v1) | 2611.38614v1 | 6 |
@@ -82,6 +88,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-11-18 | [A Euclidean Quasi-Newton Method for Matrix-Manifold Optimization via Almost-Global Coordinates](https://arxiv.org/abs/2611.24101v1) | 2611.24101v1 | 6 |
 | 2026-11-18 | [A Systematic Analysis of a Small Optimal Subspace for Physics-Informed Neural Networks: $n$-DAS $\subset \mathbb{R}^p$](https://arxiv.org/abs/2611.23773v1) | 2611.23773v1 | 6 |
 | 2026-11-18 | [Federated Learning of Car Aerodynamics Surrogates with Spectral Optimizers](https://arxiv.org/abs/2611.25300v1) | 2611.25300v1 | 11 |
+| 2026-11-18 | [A Euclidean Quasi-Newton Method for Matrix-Manifold Optimization via Almost-Global Coordinates](https://arxiv.org/abs/2611.24101v2) | 2611.24101v2 | 6 |
 | 2026-11-17 | [How well does graph superoptimization transfer? Adapting tensor-graph superoptimizer to a Triton-based NPU](https://arxiv.org/abs/2611.22844v1) | 2611.22844v1 | 6 |
 | 2026-11-17 | [A Divergence-Free Finite Element Discretization of a Convection-Cooling Optimal Control Problem](https://arxiv.org/abs/2611.22616v1) | 2611.22616v1 | 6 |
 | 2026-11-17 | [Simplicity Goes Far: Auditing Prompt Optimizers with Demonstration-Conditioned Prompt Search](https://arxiv.org/abs/2611.22605v1) | 2611.22605v1 | 7 |

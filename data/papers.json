@@ -127333,6 +127333,336 @@
       "category": "compression",
       "published": "2026-11-05",
       "score": 6
+    },
+    "2612.01902v1": {
+      "title": "PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-01",
+      "score": 12
+    },
+    "2612.01823v1": {
+      "title": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
+      "category": "efficient-attention",
+      "published": "2026-12-01",
+      "score": 8
+    },
+    "2612.01233v1": {
+      "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+      "category": "efficient-attention",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.00550v1": {
+      "title": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+      "category": "efficient-attention",
+      "published": "2026-11-30",
+      "score": 8
+    },
+    "2611.38285v2": {
+      "title": "Sparse Attention with Entropy-Triggered KV Refresh",
+      "category": "efficient-attention",
+      "published": "2026-11-27",
+      "score": 6
+    },
+    "2612.01682v1": {
+      "title": "A Hands-On Introduction to Modern Decoder-Only Transformers",
+      "category": "position-normalization",
+      "published": "2026-12-01",
+      "score": 14
+    },
+    "2612.00675v1": {
+      "title": "Convolutional Dynamic Rotary Positional Encoding",
+      "category": "position-normalization",
+      "published": "2026-12-01",
+      "score": 16
+    },
+    "2612.00223v1": {
+      "title": "Revisiting Rotary Frequencies for Multi-View Attention",
+      "category": "position-normalization",
+      "published": "2026-11-30",
+      "score": 8
+    },
+    "2612.01990v1": {
+      "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+      "category": "ffn-moe",
+      "published": "2026-12-01",
+      "score": 7
+    },
+    "2612.01722v1": {
+      "title": "Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models",
+      "category": "ffn-moe",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01273v1": {
+      "title": "Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent Synchronization",
+      "category": "ffn-moe",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.00738v1": {
+      "title": "Cognitive Chunking in Digital Brains? Function-Specific Expert Sets in Mixture of Experts Language Models (Preliminary Report)",
+      "category": "ffn-moe",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2611.31869v2": {
+      "title": "RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving",
+      "category": "ffn-moe",
+      "published": "2026-11-24",
+      "score": 8
+    },
+    "2611.25780v2": {
+      "title": "RouteVerify: Routing Interventions for Step-Level Verification in Mixture-of-Experts Models",
+      "category": "ffn-moe",
+      "published": "2026-11-19",
+      "score": 8
+    },
+    "2612.01271v1": {
+      "title": "Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion",
+      "category": "beyond-transformer",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01596v1": {
+      "title": "Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization",
+      "category": "tokenization",
+      "published": "2026-12-01",
+      "score": 10
+    },
+    "2612.00919v1": {
+      "title": "Residual Ordered Action Tokenization",
+      "category": "tokenization",
+      "published": "2026-12-01",
+      "score": 12
+    },
+    "2612.00817v1": {
+      "title": "Equal Importance, Not Equal Area: Quantile Tokenization for Vision Backbones",
+      "category": "tokenization",
+      "published": "2026-12-01",
+      "score": 12
+    },
+    "2611.41578v2": {
+      "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+      "category": "tokenization",
+      "published": "2026-11-30",
+      "score": 6
+    },
+    "2612.00074v1": {
+      "title": "Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs",
+      "category": "tokenization",
+      "published": "2026-11-30",
+      "score": 10
+    },
+    "2611.39783v2": {
+      "title": "DFTNet: Deep Fourier Tokenization and Routing Codebook for Universal and Generalizable Time Series Forecasting",
+      "category": "tokenization",
+      "published": "2026-11-29",
+      "score": 6
+    },
+    "2612.02408v1": {
+      "title": "Do Causal-Inspired Optimizers Improve Optimization Quality and Consistency? A Negative Result in Software Optimization",
+      "category": "optimizers",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01449v1": {
+      "title": "On fast hyperparameter transfer across width and training horizon",
+      "category": "optimizers",
+      "published": "2026-12-01",
+      "score": 11
+    },
+    "2612.01222v1": {
+      "title": "Preserving Optimizer Updates When Experts Move in MoE Training",
+      "category": "optimizers",
+      "published": "2026-12-01",
+      "score": 7
+    },
+    "2612.01047v1": {
+      "title": "Penalty-Based Second-Order Predictor-Corrector Splitting Methods for Biot's Consolidation Model",
+      "category": "optimizers",
+      "published": "2026-12-01",
+      "score": 7
+    },
+    "2612.00416v1": {
+      "title": "Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?",
+      "category": "optimizers",
+      "published": "2026-11-30",
+      "score": 12
+    },
+    "2612.00236v1": {
+      "title": "Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold",
+      "category": "optimizers",
+      "published": "2026-11-30",
+      "score": 8
+    },
+    "2611.24101v2": {
+      "title": "A Euclidean Quasi-Newton Method for Matrix-Manifold Optimization via Almost-Global Coordinates",
+      "category": "optimizers",
+      "published": "2026-11-18",
+      "score": 6
+    },
+    "2612.02199v1": {
+      "title": "STORK: STeps Or Reduced-precision Kernels?",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 18
+    },
+    "2612.02106v1": {
+      "title": "SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01891v1": {
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 15
+    },
+    "2612.01835v1": {
+      "title": "First Quantization Encoding Algorithms for Molecular Systems with Operator-Level Fermionic Constraints",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01766v1": {
+      "title": "Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 9
+    },
+    "2612.01761v1": {
+      "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 7
+    },
+    "2612.01595v1": {
+      "title": "On the interaction of knowledge distillation and network growth",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 10
+    },
+    "2612.01429v1": {
+      "title": "Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01389v1": {
+      "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01314v1": {
+      "title": "TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 9
+    },
+    "2612.01292v1": {
+      "title": "TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 7
+    },
+    "2612.01219v1": {
+      "title": "Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01198v1": {
+      "title": "NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 7
+    },
+    "2612.01178v1": {
+      "title": "Beyond Accuracy: Evaluating Evidence Preservation under Visual Token Pruning in MLLMs",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01177v1": {
+      "title": "QWER: Quantized Weights and Errors in Reasoning at Three Bits",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.01083v1": {
+      "title": "Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 10
+    },
+    "2612.00844v1": {
+      "title": "StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.00731v1": {
+      "title": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
+    },
+    "2612.00706v1": {
+      "title": "SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 10
+    },
+    "2612.00676v1": {
+      "title": "Acquire, Preserve, or Abstain: Student-Aware Factual Knowledge Distillation",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 10
+    },
+    "2612.00568v1": {
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "category": "compression",
+      "published": "2026-11-30",
+      "score": 11
+    },
+    "2612.00510v1": {
+      "title": "Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study",
+      "category": "compression",
+      "published": "2026-11-30",
+      "score": 6
+    },
+    "2611.39210v2": {
+      "title": "CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs",
+      "category": "compression",
+      "published": "2026-11-29",
+      "score": 7
+    },
+    "2611.37247v2": {
+      "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+      "category": "compression",
+      "published": "2026-11-27",
+      "score": 7
+    },
+    "2611.36611v2": {
+      "title": "Iris Content Guard: Conversation Review at Scale",
+      "category": "compression",
+      "published": "2026-11-26",
+      "score": 6
+    },
+    "2611.27901v2": {
+      "title": "QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers",
+      "category": "compression",
+      "published": "2026-11-20",
+      "score": 14
+    },
+    "2611.11071v2": {
+      "title": "NanoNet: Ultra-Lightweight Network for MRI Brain Tumor Classification toward Edge AI",
+      "category": "compression",
+      "published": "2026-11-08",
+      "score": 23
     }
   }
 }

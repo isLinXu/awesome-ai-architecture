@@ -37,6 +37,7 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-01 | [Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion](https://arxiv.org/abs/2612.01271v1) | 2612.01271v1 | 6 |
 | 2026-11-30 | [Pretraining Linear-Time Foundation Models on Information-Thin SAR Images](https://arxiv.org/abs/2611.40319v1) | 2611.40319v1 | 7 |
 | 2026-11-29 | [Rethinking Mamba-3 Integration Rules](https://arxiv.org/abs/2611.39862v1) | 2611.39862v1 | 6 |
 | 2026-11-28 | [Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs](https://arxiv.org/abs/2611.38968v1) | 2611.38968v1 | 11 |
