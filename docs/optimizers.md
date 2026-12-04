@@ -29,6 +29,16 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-03 | [The Edge of Stability Modifies Non-Euclidean Mirror Descent Geometries](https://arxiv.org/abs/2612.04880v1) | 2612.04880v1 | 7 |
+| 2026-12-02 | [Native Autoregressive Few-step Video Diffusion Model](https://arxiv.org/abs/2612.04334v1) | 2612.04334v1 | 9 |
+| 2026-12-02 | [AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT](https://arxiv.org/abs/2612.03732v1) | 2612.03732v1 | 6 |
+| 2026-12-02 | [MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost](https://arxiv.org/abs/2612.03706v1) | 2612.03706v1 | 7 |
+| 2026-12-02 | [SABER: Semantics-Anchored Prompt Obfuscation Optimizer Toward Practical LLM Privacy and IP Protection](https://arxiv.org/abs/2612.03659v1) | 2612.03659v1 | 6 |
+| 2026-12-02 | [KPG: Kalman Policy Gradient](https://arxiv.org/abs/2612.03626v1) | 2612.03626v1 | 6 |
+| 2026-12-02 | [Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction](https://arxiv.org/abs/2612.03349v1) | 2612.03349v1 | 6 |
+| 2026-12-02 | [LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction](https://arxiv.org/abs/2612.03196v1) | 2612.03196v1 | 6 |
+| 2026-12-02 | [TorchTangents: An Accessible Bridge for Architecture-Preconditioned Optimizers](https://arxiv.org/abs/2612.03000v1) | 2612.03000v1 | 15 |
+| 2026-12-02 | [What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers](https://arxiv.org/abs/2612.02912v1) | 2612.02912v1 | 7 |
 | 2026-12-01 | [Do Causal-Inspired Optimizers Improve Optimization Quality and Consistency? A Negative Result in Software Optimization](https://arxiv.org/abs/2612.02408v1) | 2612.02408v1 | 6 |
 | 2026-12-01 | [On fast hyperparameter transfer across width and training horizon](https://arxiv.org/abs/2612.01449v1) | 2612.01449v1 | 11 |
 | 2026-12-01 | [Preserving Optimizer Updates When Experts Move in MoE Training](https://arxiv.org/abs/2612.01222v1) | 2612.01222v1 | 7 |

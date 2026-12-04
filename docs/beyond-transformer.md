@@ -37,6 +37,11 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-03 | [Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid](https://arxiv.org/abs/2612.04818v1) | 2612.04818v1 | 6 |
+| 2026-12-02 | [AutoCache: Agentic Search for LLM Prefix Cache Compression](https://arxiv.org/abs/2612.03651v1) | 2612.03651v1 | 6 |
+| 2026-12-02 | [EDMTracker: Event-based Dense 3D Tracking of Any Point with Global State-space Mixing](https://arxiv.org/abs/2612.03628v1) | 2612.03628v1 | 6 |
+| 2026-12-02 | [WD-Mamba: A W-Mamba Diffusion Model for Enhancing Image Synthesis](https://arxiv.org/abs/2612.03254v1) | 2612.03254v1 | 10 |
+| 2026-12-02 | [AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting](https://arxiv.org/abs/2612.02988v1) | 2612.02988v1 | 6 |
 | 2026-12-01 | [Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion](https://arxiv.org/abs/2612.01271v1) | 2612.01271v1 | 6 |
 | 2026-11-30 | [Pretraining Linear-Time Foundation Models on Information-Thin SAR Images](https://arxiv.org/abs/2611.40319v1) | 2611.40319v1 | 7 |
 | 2026-11-29 | [Rethinking Mamba-3 Integration Rules](https://arxiv.org/abs/2611.39862v1) | 2611.39862v1 | 6 |
@@ -73,6 +78,7 @@
 | 2026-11-12 | [Climate Temporal Temperature Prediction via an Adaptive Stacked Bidirectional Residual Mamba Network](https://arxiv.org/abs/2611.16322v1) | 2611.16322v1 | 12 |
 | 2026-11-12 | [Time Flies When You Parallelise: Pareto-efficient Time Series Foundation Models with Linear Recurrences](https://arxiv.org/abs/2611.16934v2) | 2611.16934v2 | 6 |
 | 2026-11-12 | [Physics of Language Models: Part 4.2, Canon Layers at Scale where Synthetic Pretraining Resonates in Reality](https://arxiv.org/abs/2611.24963v1) | 2611.24963v1 | 10 |
+| 2026-11-12 | [Physics of Language Models: Part 4.2, Canon Layers at Scale where Synthetic Pretraining Resonates in Reality](https://arxiv.org/abs/2611.24963v2) | 2611.24963v2 | 10 |
 | 2026-11-11 | [SCR-Mamba: Skeleton-conditioned Mamba with cross-scale incremental refinement for efficient 3D human pose estimation](https://arxiv.org/abs/2611.15526v1) | 2611.15526v1 | 6 |
 | 2026-11-11 | [The Posterior-Prior Epistemic Gap: When World Model Imagination Fails to Carry Task-Relevant Signals](https://arxiv.org/abs/2611.14955v1) | 2611.14955v1 | 6 |
 | 2026-11-10 | [SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving](https://arxiv.org/abs/2611.14246v1) | 2611.14246v1 | 13 |

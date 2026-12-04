@@ -25,6 +25,9 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-03 | [A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding](https://arxiv.org/abs/2612.04878v1) | 2612.04878v1 | 6 |
+| 2026-12-02 | [Scalable Tokenization of Transactional Payment Data for Generative AI Modeling](https://arxiv.org/abs/2612.03736v1) | 2612.03736v1 | 8 |
+| 2026-12-02 | [Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level](https://arxiv.org/abs/2612.03368v1) | 2612.03368v1 | 14 |
 | 2026-12-01 | [Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization](https://arxiv.org/abs/2612.01596v1) | 2612.01596v1 | 10 |
 | 2026-12-01 | [Residual Ordered Action Tokenization](https://arxiv.org/abs/2612.00919v1) | 2612.00919v1 | 12 |
 | 2026-12-01 | [Equal Importance, Not Equal Area: Quantile Tokenization for Vision Backbones](https://arxiv.org/abs/2612.00817v1) | 2612.00817v1 | 12 |

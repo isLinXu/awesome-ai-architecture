@@ -43,9 +43,12 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-02 | [Unwrite: Deleting Records from Linear Attention Memory without Replay](https://arxiv.org/abs/2612.04321v1) | 2612.04321v1 | 6 |
+| 2026-12-02 | [Linear Attention Has Superlinear Capacity](https://arxiv.org/abs/2612.03155v1) | 2612.03155v1 | 6 |
 | 2026-12-01 | [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](https://arxiv.org/abs/2612.01902v1) | 2612.01902v1 | 12 |
 | 2026-12-01 | [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](https://arxiv.org/abs/2612.01823v1) | 2612.01823v1 | 8 |
 | 2026-12-01 | [AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k](https://arxiv.org/abs/2612.01233v1) | 2612.01233v1 | 6 |
+| 2026-12-01 | [SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention](https://arxiv.org/abs/2612.02762v1) | 2612.02762v1 | 6 |
 | 2026-11-30 | [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](https://arxiv.org/abs/2611.41127v1) | 2611.41127v1 | 6 |
 | 2026-11-30 | [EnLA: Enriching Linear Attention for Diffusion Transformers](https://arxiv.org/abs/2611.40678v1) | 2611.40678v1 | 6 |
 | 2026-11-30 | [Explaining Length Extrapolation Across Attention Architectures](https://arxiv.org/abs/2611.40623v1) | 2611.40623v1 | 6 |

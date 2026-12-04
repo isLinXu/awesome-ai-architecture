@@ -30,6 +30,14 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-02 | [Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights](https://arxiv.org/abs/2612.04520v1) | 2612.04520v1 | 6 |
+| 2026-12-02 | [HealthRouter: Routing Each Image to the Right Collection of Expert Models](https://arxiv.org/abs/2612.03678v1) | 2612.03678v1 | 7 |
+| 2026-12-02 | [Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay](https://arxiv.org/abs/2612.03361v1) | 2612.03361v1 | 8 |
+| 2026-12-02 | [HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation](https://arxiv.org/abs/2612.03257v1) | 2612.03257v1 | 10 |
+| 2026-12-02 | [Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts](https://arxiv.org/abs/2612.03136v1) | 2612.03136v1 | 9 |
+| 2026-12-02 | [Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning](https://arxiv.org/abs/2612.03084v1) | 2612.03084v1 | 8 |
+| 2026-12-02 | [SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.03080v1) | 2612.03080v1 | 7 |
+| 2026-12-02 | [PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching](https://arxiv.org/abs/2612.02987v1) | 2612.02987v1 | 6 |
 | 2026-12-01 | [RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](https://arxiv.org/abs/2612.01990v1) | 2612.01990v1 | 7 |
 | 2026-12-01 | [Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models](https://arxiv.org/abs/2612.01722v1) | 2612.01722v1 | 6 |
 | 2026-12-01 | [Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent Synchronization](https://arxiv.org/abs/2612.01273v1) | 2612.01273v1 | 6 |
@@ -39,6 +47,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-11-30 | [InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence](https://arxiv.org/abs/2611.41324v1) | 2611.41324v1 | 9 |
 | 2026-11-30 | [Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening](https://arxiv.org/abs/2611.41303v1) | 2611.41303v1 | 6 |
 | 2026-11-30 | [Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects](https://arxiv.org/abs/2611.40384v1) | 2611.40384v1 | 6 |
+| 2026-11-30 | [InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence](https://arxiv.org/abs/2611.41324v2) | 2611.41324v2 | 9 |
 | 2026-11-29 | [Insect-inspired Distributed Reinforcement Learning for Active Flow Control](https://arxiv.org/abs/2611.40075v1) | 2611.40075v1 | 8 |
 | 2026-11-27 | [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](https://arxiv.org/abs/2611.37751v1) | 2611.37751v1 | 10 |
 | 2026-11-27 | [ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference](https://arxiv.org/abs/2611.36930v1) | 2611.36930v1 | 11 |
@@ -111,6 +120,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-11-05 | [LMGN: A Unified Policy Learning Model for Last-Mile Grasp-Navigation](https://arxiv.org/abs/2611.07515v1) | 2611.07515v1 | 0 |
 | 2026-11-05 | [AlterNet: Adaptive-Depth Mixture-of-Experts with Learned Halting for Elastic Inference](https://arxiv.org/abs/2611.08741v1) | 2611.08741v1 | 6 |
 | 2026-11-05 | [English Calibration Erodes Lithuanian in Expert-Pruned Mixture-of-Experts Language Models](https://arxiv.org/abs/2611.07654v2) | 2611.07654v2 | 6 |
+| 2026-11-05 | [SAE Interprets MoE: Sparse AutoEncoders Reveal That MoE Experts Exhibit Human-Interpretable Fine-Grained Specialization](https://arxiv.org/abs/2611.08089v2) | 2611.08089v2 | 6 |
 | 2026-11-04 | [Server-Side Sparse Assignment for Federated Mixture-of-Experts](https://arxiv.org/abs/2611.07093v1) | 2611.07093v1 | 6 |
 | 2026-11-04 | [Rules, Traces and Routing Statistics: Training and Calibration Data for Open Models on ARC-AGI-2](https://arxiv.org/abs/2611.06827v1) | 2611.06827v1 | 0 |
 | 2026-11-04 | [vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference](https://arxiv.org/abs/2611.06057v1) | 2611.06057v1 | 6 |

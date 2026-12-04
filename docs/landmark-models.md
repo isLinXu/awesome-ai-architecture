@@ -30,6 +30,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-02 | [Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation](https://arxiv.org/abs/2612.03587v1) | 2612.03587v1 | 7 |
 | 2026-11-30 | [DLO-Anything: Towards a Foundation Model for Deformable Linear Objects](https://arxiv.org/abs/2611.40763v1) | 2611.40763v1 | 12 |
 | 2026-11-27 | [Intern-Med: Step-Level Credit Assignment for Medical Reasoning](https://arxiv.org/abs/2611.37274v1) | 2611.37274v1 | 7 |
 | 2026-11-27 | [Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex](https://arxiv.org/abs/2611.36740v1) | 2611.36740v1 | 8 |
@@ -46,6 +47,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 | 2026-11-12 | [A scaling law for numerical computation of fracture stress intensity factors](https://arxiv.org/abs/2611.16850v1) | 2611.16850v1 | 7 |
 | 2026-11-12 | [Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors](https://arxiv.org/abs/2611.17060v2) | 2611.17060v2 | 8 |
 | 2026-11-10 | [Emergent Biological Capabilities in a Foundation Model for Molecular Interactions](https://arxiv.org/abs/2611.14504v1) | 2611.14504v1 | 13 |
+| 2026-11-10 | [Emergent Biological Capabilities in a Foundation Model for Molecular Interactions](https://arxiv.org/abs/2611.14504v2) | 2611.14504v2 | 13 |
 | 2026-11-04 | [Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models](https://arxiv.org/abs/2611.06817v2) | 2611.06817v2 | 14 |
 | 2026-11-04 | [Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models](https://arxiv.org/abs/2611.06817v3) | 2611.06817v3 | 14 |
 | 2026-11-03 | [Scaling Laws For Data-Constrained Dense Retrieval](https://arxiv.org/abs/2611.04979v1) | 2611.04979v1 | 7 |
