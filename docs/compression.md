@@ -29,6 +29,17 @@
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
 | 2026-12-03 | [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](https://arxiv.org/abs/2612.04850v1) | 2612.04850v1 | 10 |
+| 2026-12-03 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304v1) | 2612.06304v1 | 7 |
+| 2026-12-03 | [Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs](https://arxiv.org/abs/2612.06203v1) | 2612.06203v1 | 7 |
+| 2026-12-03 | [E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search](https://arxiv.org/abs/2612.06162v1) | 2612.06162v1 | 7 |
+| 2026-12-03 | [RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs](https://arxiv.org/abs/2612.06109v1) | 2612.06109v1 | 6 |
+| 2026-12-03 | [Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs](https://arxiv.org/abs/2612.05711v1) | 2612.05711v1 | 6 |
+| 2026-12-03 | [EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.05541v1) | 2612.05541v1 | 7 |
+| 2026-12-03 | [AnoPrune: Training-Free Normality-Guided Token Pruning for Industrial Anomaly QA](https://arxiv.org/abs/2612.05432v1) | 2612.05432v1 | 7 |
+| 2026-12-03 | [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](https://arxiv.org/abs/2612.05204v1) | 2612.05204v1 | 10 |
+| 2026-12-03 | [Fixed-Point Smoothing for Group-Wise Quantization](https://arxiv.org/abs/2612.05140v1) | 2612.05140v1 | 6 |
+| 2026-12-03 | [JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05108v1) | 2612.05108v1 | 6 |
+| 2026-12-03 | [A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier](https://arxiv.org/abs/2612.04985v1) | 2612.04985v1 | 7 |
 | 2026-12-02 | [Toward Klein-Gordon Quantization in Teleparallel Gravity with a Coframe-Spin-Connection Pair](https://arxiv.org/abs/2612.04636v1) | 2612.04636v1 | 6 |
 | 2026-12-02 | [FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration](https://arxiv.org/abs/2612.04332v1) | 2612.04332v1 | 7 |
 | 2026-12-02 | [Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization](https://arxiv.org/abs/2612.04275v1) | 2612.04275v1 | 6 |
@@ -49,6 +60,8 @@
 | 2026-12-02 | [Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together](https://arxiv.org/abs/2612.03052v1) | 2612.03052v1 | 12 |
 | 2026-12-02 | [Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error](https://arxiv.org/abs/2612.03029v1) | 2612.03029v1 | 6 |
 | 2026-12-02 | [Oracle inequalities for honest trees and honest forests and the implications for pruning](https://arxiv.org/abs/2612.02974v1) | 2612.02974v1 | 6 |
+| 2026-12-02 | [Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?](https://arxiv.org/abs/2612.03585v2) | 2612.03585v2 | 9 |
+| 2026-12-02 | [Supporting Time Series and Tabular Foundation Models in BigQuery](https://arxiv.org/abs/2612.03125v2) | 2612.03125v2 | 9 |
 | 2026-12-01 | [STORK: STeps Or Reduced-precision Kernels?](https://arxiv.org/abs/2612.02199v1) | 2612.02199v1 | 18 |
 | 2026-12-01 | [SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing](https://arxiv.org/abs/2612.02106v1) | 2612.02106v1 | 6 |
 | 2026-12-01 | [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891v1) | 2612.01891v1 | 15 |
@@ -152,6 +165,7 @@
 | 2026-11-25 | [Verifiable but Not Predictable: What Sentence Embeddings Know About Propositional Decomposition](https://arxiv.org/abs/2611.33668v1) | 2611.33668v1 | 14 |
 | 2026-11-25 | [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924v2) | 2611.34924v2 | 6 |
 | 2026-11-25 | [Real-Time Hybrid Performance-MIDI-to-Score Transcription with Offline-to-Online Knowledge Distillation](https://arxiv.org/abs/2611.38049v1) | 2611.38049v1 | 10 |
+| 2026-11-25 | [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924v3) | 2611.34924v3 | 6 |
 | 2026-11-24 | [Shifter Quantization: Compact Representations for Native Integer Computation](https://arxiv.org/abs/2611.33080v1) | 2611.33080v1 | 18 |
 | 2026-11-24 | [Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?](https://arxiv.org/abs/2611.33031v1) | 2611.33031v1 | 10 |
 | 2026-11-24 | [MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions](https://arxiv.org/abs/2611.32873v1) | 2611.32873v1 | 15 |

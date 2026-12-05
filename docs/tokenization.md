@@ -26,6 +26,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
 | 2026-12-03 | [A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding](https://arxiv.org/abs/2612.04878v1) | 2612.04878v1 | 6 |
+| 2026-12-03 | [ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?](https://arxiv.org/abs/2612.06314v1) | 2612.06314v1 | 7 |
 | 2026-12-02 | [Scalable Tokenization of Transactional Payment Data for Generative AI Modeling](https://arxiv.org/abs/2612.03736v1) | 2612.03736v1 | 8 |
 | 2026-12-02 | [Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level](https://arxiv.org/abs/2612.03368v1) | 2612.03368v1 | 14 |
 | 2026-12-01 | [Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization](https://arxiv.org/abs/2612.01596v1) | 2612.01596v1 | 10 |
@@ -37,6 +38,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-30 | [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](https://arxiv.org/abs/2611.40810v1) | 2611.40810v1 | 11 |
 | 2026-11-30 | [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](https://arxiv.org/abs/2611.41578v2) | 2611.41578v2 | 6 |
 | 2026-11-30 | [Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs](https://arxiv.org/abs/2612.00074v1) | 2612.00074v1 | 10 |
+| 2026-11-30 | [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](https://arxiv.org/abs/2611.41578v3) | 2611.41578v3 | 6 |
 | 2026-11-29 | [DFTNet: Deep Fourier Tokenization and Routing Codebook for Universal and Generalizable Time Series Forecasting](https://arxiv.org/abs/2611.39783v1) | 2611.39783v1 | 6 |
 | 2026-11-29 | [Offline Cross-Tokenizer Distillation on a UTF-8 Byte Clock at Zero Teacher VRAM](https://arxiv.org/abs/2611.39489v1) | 2611.39489v1 | 10 |
 | 2026-11-29 | [Retokenization Reveals the Gap Between Semantics and Behavior](https://arxiv.org/abs/2611.39274v1) | 2611.39274v1 | 8 |

@@ -30,6 +30,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
 | 2026-12-03 | [The Edge of Stability Modifies Non-Euclidean Mirror Descent Geometries](https://arxiv.org/abs/2612.04880v1) | 2612.04880v1 | 7 |
+| 2026-12-03 | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](https://arxiv.org/abs/2612.05420v1) | 2612.05420v1 | 6 |
 | 2026-12-02 | [Native Autoregressive Few-step Video Diffusion Model](https://arxiv.org/abs/2612.04334v1) | 2612.04334v1 | 9 |
 | 2026-12-02 | [AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT](https://arxiv.org/abs/2612.03732v1) | 2612.03732v1 | 6 |
 | 2026-12-02 | [MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost](https://arxiv.org/abs/2612.03706v1) | 2612.03706v1 | 7 |

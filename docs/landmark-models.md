@@ -30,6 +30,8 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-03 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v1) | 2612.06223v1 | 9 |
+| 2026-12-03 | [The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization](https://arxiv.org/abs/2612.05476v1) | 2612.05476v1 | 8 |
 | 2026-12-02 | [Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation](https://arxiv.org/abs/2612.03587v1) | 2612.03587v1 | 7 |
 | 2026-11-30 | [DLO-Anything: Towards a Foundation Model for Deformable Linear Objects](https://arxiv.org/abs/2611.40763v1) | 2611.40763v1 | 12 |
 | 2026-11-27 | [Intern-Med: Step-Level Credit Assignment for Medical Reasoning](https://arxiv.org/abs/2611.37274v1) | 2611.37274v1 | 7 |
@@ -37,6 +39,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 | 2026-11-27 | [How Much Can Large Language Models Help Solve MIPs?](https://arxiv.org/abs/2611.38194v1) | 2611.38194v1 | 8 |
 | 2026-11-26 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](https://arxiv.org/abs/2611.35966v1) | 2611.35966v1 | 11 |
 | 2026-11-26 | [Universal scaling law](https://arxiv.org/abs/2611.35517v1) | 2611.35517v1 | 12 |
+| 2026-11-26 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](https://arxiv.org/abs/2611.35966v2) | 2611.35966v2 | 11 |
 | 2026-11-25 | [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575v1) | 2611.34575v1 | 9 |
 | 2026-11-19 | [MatVerse: A Foundation Model for Materials Science](https://arxiv.org/abs/2611.25651v1) | 2611.25651v1 | 11 |
 | 2026-11-18 | [Towards Reliable Scaling Laws for Tabular Foundation Models](https://arxiv.org/abs/2611.24214v1) | 2611.24214v1 | 14 |

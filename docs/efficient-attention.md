@@ -43,6 +43,10 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-03 | [Not Every Token Deserves Softmax](https://arxiv.org/abs/2612.06276v1) | 2612.06276v1 | 8 |
+| 2026-12-03 | [MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers](https://arxiv.org/abs/2612.05940v1) | 2612.05940v1 | 6 |
+| 2026-12-03 | [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](https://arxiv.org/abs/2612.05921v1) | 2612.05921v1 | 12 |
+| 2026-12-03 | [Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling](https://arxiv.org/abs/2612.05460v1) | 2612.05460v1 | 7 |
 | 2026-12-02 | [Unwrite: Deleting Records from Linear Attention Memory without Replay](https://arxiv.org/abs/2612.04321v1) | 2612.04321v1 | 6 |
 | 2026-12-02 | [Linear Attention Has Superlinear Capacity](https://arxiv.org/abs/2612.03155v1) | 2612.03155v1 | 6 |
 | 2026-12-01 | [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](https://arxiv.org/abs/2612.01902v1) | 2612.01902v1 | 12 |

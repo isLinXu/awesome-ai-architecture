@@ -38,6 +38,9 @@
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
 | 2026-12-03 | [Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid](https://arxiv.org/abs/2612.04818v1) | 2612.04818v1 | 6 |
+| 2026-12-03 | [GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871v1) | 2612.05871v1 | 6 |
+| 2026-12-03 | [Design and Evaluation of Mamba Inference on a Programmable CGLA](https://arxiv.org/abs/2612.05664v1) | 2612.05664v1 | 8 |
+| 2026-12-03 | [CAMSR: Content-Aware State Space Model for Lightweight Image Super-Resolution](https://arxiv.org/abs/2612.04965v1) | 2612.04965v1 | 10 |
 | 2026-12-02 | [AutoCache: Agentic Search for LLM Prefix Cache Compression](https://arxiv.org/abs/2612.03651v1) | 2612.03651v1 | 6 |
 | 2026-12-02 | [EDMTracker: Event-based Dense 3D Tracking of Any Point with Global State-space Mixing](https://arxiv.org/abs/2612.03628v1) | 2612.03628v1 | 6 |
 | 2026-12-02 | [WD-Mamba: A W-Mamba Diffusion Model for Enhancing Image Synthesis](https://arxiv.org/abs/2612.03254v1) | 2612.03254v1 | 10 |
