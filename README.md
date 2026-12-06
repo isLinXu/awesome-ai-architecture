@@ -16,9 +16,9 @@
 
 | 收录论文 | 近 7 天新论文 | 赛道数 |
 | --: | --: | --: |
-| <!--STATS:papers-->21540<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+216<!--/STATS:papers_new--> | 11 条 |
+| <!--STATS:papers-->21540<!--/STATS:papers--> 篇 | <!--STATS:papers_new-->+196<!--/STATS:papers_new--> | 11 条 |
 
-> 最后自动更新：<!--STATS:updated-->2026-12-05<!--/STATS:updated-->
+> 最后自动更新：<!--STATS:updated-->2026-12-06<!--/STATS:updated-->
 
 ---
 
