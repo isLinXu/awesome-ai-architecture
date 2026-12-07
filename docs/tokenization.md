@@ -25,8 +25,12 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-04 | [RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders](https://arxiv.org/abs/2612.07777v1) | 2612.07777v1 | 8 |
+| 2026-12-04 | [Tokenization Renormalization Group](https://arxiv.org/abs/2612.07659v1) | 2612.07659v1 | 12 |
+| 2026-12-04 | [MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels](https://arxiv.org/abs/2612.06667v1) | 2612.06667v1 | 6 |
 | 2026-12-03 | [A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding](https://arxiv.org/abs/2612.04878v1) | 2612.04878v1 | 6 |
 | 2026-12-03 | [ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?](https://arxiv.org/abs/2612.06314v1) | 2612.06314v1 | 7 |
+| 2026-12-03 | [Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection](https://arxiv.org/abs/2612.06476v1) | 2612.06476v1 | 6 |
 | 2026-12-02 | [Scalable Tokenization of Transactional Payment Data for Generative AI Modeling](https://arxiv.org/abs/2612.03736v1) | 2612.03736v1 | 8 |
 | 2026-12-02 | [Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level](https://arxiv.org/abs/2612.03368v1) | 2612.03368v1 | 14 |
 | 2026-12-01 | [Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization](https://arxiv.org/abs/2612.01596v1) | 2612.01596v1 | 10 |
@@ -84,6 +88,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-15 | [Adversarial Attacks Expose Path-Dependent Failures in Discrete Medical Image Tokenizers](https://arxiv.org/abs/2611.28078v1) | 2611.28078v1 | 6 |
 | 2026-11-15 | [FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages](https://arxiv.org/abs/2611.20216v2) | 2611.20216v2 | 18 |
 | 2026-11-13 | [Factorized Self-Supervised Speech Tokenization](https://arxiv.org/abs/2611.18898v1) | 2611.18898v1 | 10 |
+| 2026-11-13 | [Diffugue: Discrete Diffusion Language Modeling for Symbolic Music Representation and Generation](https://arxiv.org/abs/2612.06339v1) | 2612.06339v1 | 6 |
 | 2026-11-12 | [Optimal Single-History Tokenization Disambiguation for Provably Secure Linguistic Steganography](https://arxiv.org/abs/2611.17091v1) | 2611.17091v1 | 8 |
 | 2026-11-12 | [EvenVLM: A Text and Multimodal Dataset for the Even Language with Vision-Language Fine-Tuning](https://arxiv.org/abs/2611.16500v1) | 2611.16500v1 | 12 |
 | 2026-11-12 | [Optimal Single-History Tokenization Disambiguation for Provably Secure Linguistic Steganography](https://arxiv.org/abs/2611.17091v2) | 2611.17091v2 | 8 |

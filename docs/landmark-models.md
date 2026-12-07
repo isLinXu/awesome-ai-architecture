@@ -32,6 +32,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 | :-- | :-- | :-- | --: |
 | 2026-12-03 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v1) | 2612.06223v1 | 9 |
 | 2026-12-03 | [The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization](https://arxiv.org/abs/2612.05476v1) | 2612.05476v1 | 8 |
+| 2026-12-03 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v2) | 2612.06223v2 | 9 |
 | 2026-12-02 | [Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation](https://arxiv.org/abs/2612.03587v1) | 2612.03587v1 | 7 |
 | 2026-11-30 | [DLO-Anything: Towards a Foundation Model for Deformable Linear Objects](https://arxiv.org/abs/2611.40763v1) | 2611.40763v1 | 12 |
 | 2026-11-27 | [Intern-Med: Step-Level Credit Assignment for Medical Reasoning](https://arxiv.org/abs/2611.37274v1) | 2611.37274v1 | 7 |

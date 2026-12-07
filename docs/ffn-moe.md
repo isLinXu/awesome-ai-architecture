@@ -30,9 +30,16 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-04 | [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450v1) | 2612.07450v1 | 6 |
+| 2026-12-04 | [One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection](https://arxiv.org/abs/2612.07101v1) | 2612.07101v1 | 12 |
+| 2026-12-04 | [Learning Token-Population Geometry for Sparse Mixture-of-Experts](https://arxiv.org/abs/2612.07026v1) | 2612.07026v1 | 13 |
+| 2026-12-04 | [From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies](https://arxiv.org/abs/2612.07000v1) | 2612.07000v1 | 8 |
+| 2026-12-04 | [KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.06719v1) | 2612.06719v1 | 14 |
 | 2026-12-03 | [On the role of Learning Rate in a Mixture-of-Experts ResNets](https://arxiv.org/abs/2612.05919v1) | 2612.05919v1 | 10 |
 | 2026-12-03 | [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807v1) | 2612.05807v1 | 8 |
 | 2026-12-03 | [Generative Multi-Label Image Classification Using a Fixed-Routing Mixture of Experts](https://arxiv.org/abs/2612.05171v1) | 2612.05171v1 | 12 |
+| 2026-12-03 | [Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts](https://arxiv.org/abs/2612.06549v1) | 2612.06549v1 | 7 |
+| 2026-12-03 | [Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference](https://arxiv.org/abs/2612.06435v1) | 2612.06435v1 | 8 |
 | 2026-12-02 | [Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights](https://arxiv.org/abs/2612.04520v1) | 2612.04520v1 | 6 |
 | 2026-12-02 | [HealthRouter: Routing Each Image to the Right Collection of Expert Models](https://arxiv.org/abs/2612.03678v1) | 2612.03678v1 | 7 |
 | 2026-12-02 | [Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay](https://arxiv.org/abs/2612.03361v1) | 2612.03361v1 | 8 |

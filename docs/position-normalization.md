@@ -33,6 +33,7 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-03 | [Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models](https://arxiv.org/abs/2612.06572v1) | 2612.06572v1 | 13 |
 | 2026-12-01 | [A Hands-On Introduction to Modern Decoder-Only Transformers](https://arxiv.org/abs/2612.01682v1) | 2612.01682v1 | 14 |
 | 2026-12-01 | [Convolutional Dynamic Rotary Positional Encoding](https://arxiv.org/abs/2612.00675v1) | 2612.00675v1 | 16 |
 | 2026-12-01 | [Identifiability of LLaMA-style decoders](https://arxiv.org/abs/2612.02679v1) | 2612.02679v1 | 11 |

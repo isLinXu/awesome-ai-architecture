@@ -37,6 +37,8 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-04 | [Flow Equivariant State Space Model](https://arxiv.org/abs/2612.07622v1) | 2612.07622v1 | 16 |
+| 2026-12-04 | [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005v1) | 2612.07005v1 | 6 |
 | 2026-12-03 | [Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid](https://arxiv.org/abs/2612.04818v1) | 2612.04818v1 | 6 |
 | 2026-12-03 | [GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871v1) | 2612.05871v1 | 6 |
 | 2026-12-03 | [Design and Evaluation of Mamba Inference on a Programmable CGLA](https://arxiv.org/abs/2612.05664v1) | 2612.05664v1 | 8 |

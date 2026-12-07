@@ -128233,6 +128233,210 @@
       "category": "compression",
       "published": "2026-11-25",
       "score": 6
+    },
+    "2612.07395v1": {
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "category": "efficient-attention",
+      "published": "2026-12-04",
+      "score": 11
+    },
+    "2612.06913v1": {
+      "title": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2611.27233v2": {
+      "title": "LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference",
+      "category": "efficient-attention",
+      "published": "2026-11-20",
+      "score": 9
+    },
+    "2612.06572v1": {
+      "title": "Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models",
+      "category": "position-normalization",
+      "published": "2026-12-03",
+      "score": 13
+    },
+    "2612.07450v1": {
+      "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+      "category": "ffn-moe",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2612.07101v1": {
+      "title": "One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection",
+      "category": "ffn-moe",
+      "published": "2026-12-04",
+      "score": 12
+    },
+    "2612.07026v1": {
+      "title": "Learning Token-Population Geometry for Sparse Mixture-of-Experts",
+      "category": "ffn-moe",
+      "published": "2026-12-04",
+      "score": 13
+    },
+    "2612.07000v1": {
+      "title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "category": "ffn-moe",
+      "published": "2026-12-04",
+      "score": 8
+    },
+    "2612.06719v1": {
+      "title": "KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models",
+      "category": "ffn-moe",
+      "published": "2026-12-04",
+      "score": 14
+    },
+    "2612.06549v1": {
+      "title": "Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts",
+      "category": "ffn-moe",
+      "published": "2026-12-03",
+      "score": 7
+    },
+    "2612.06435v1": {
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "category": "ffn-moe",
+      "published": "2026-12-03",
+      "score": 8
+    },
+    "2612.07622v1": {
+      "title": "Flow Equivariant State Space Model",
+      "category": "beyond-transformer",
+      "published": "2026-12-04",
+      "score": 16
+    },
+    "2612.07005v1": {
+      "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+      "category": "beyond-transformer",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2612.06223v2": {
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "category": "landmark-models",
+      "published": "2026-12-03",
+      "score": 9
+    },
+    "2612.07777v1": {
+      "title": "RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders",
+      "category": "tokenization",
+      "published": "2026-12-04",
+      "score": 8
+    },
+    "2612.07659v1": {
+      "title": "Tokenization Renormalization Group",
+      "category": "tokenization",
+      "published": "2026-12-04",
+      "score": 12
+    },
+    "2612.06667v1": {
+      "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+      "category": "tokenization",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2612.06476v1": {
+      "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+      "category": "tokenization",
+      "published": "2026-12-03",
+      "score": 6
+    },
+    "2612.06339v1": {
+      "title": "Diffugue: Discrete Diffusion Language Modeling for Symbolic Music Representation and Generation",
+      "category": "tokenization",
+      "published": "2026-11-13",
+      "score": 6
+    },
+    "2612.07143v1": {
+      "title": "GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning",
+      "category": "optimizers",
+      "published": "2026-12-04",
+      "score": 11
+    },
+    "2612.07885v1": {
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 14
+    },
+    "2612.07670v1": {
+      "title": "Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 7
+    },
+    "2612.07540v1": {
+      "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 13
+    },
+    "2612.07484v1": {
+      "title": "Crossover Sketching: Creating Child Sketches from the Strokes of Their Parents",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2612.06846v1": {
+      "title": "SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2612.06744v1": {
+      "title": "Group-regularized Adaptive Structured Pruning",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 8
+    },
+    "2612.06692v1": {
+      "title": "From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 16
+    },
+    "2612.06680v1": {
+      "title": "Strict quantizations from deformations of operator algebras",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2612.06673v1": {
+      "title": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 6
+    },
+    "2612.06518v1": {
+      "title": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+      "category": "compression",
+      "published": "2026-12-03",
+      "score": 6
+    },
+    "2611.30545v3": {
+      "title": "Reproducible by Seed? Not on GPUs: Batch-Dependent Non-Determinism in Text-to-Image Models",
+      "category": "compression",
+      "published": "2026-11-23",
+      "score": 8
+    },
+    "2611.22757v3": {
+      "title": "LoopPrune: Recurrent Pruning for Looped Diffusion Transformers",
+      "category": "compression",
+      "published": "2026-11-17",
+      "score": 7
+    },
+    "2611.22728v3": {
+      "title": "LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models",
+      "category": "compression",
+      "published": "2026-11-17",
+      "score": 6
+    },
+    "2612.06337v1": {
+      "title": "BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics",
+      "category": "compression",
+      "published": "2026-11-07",
+      "score": 11
     }
   }
 }

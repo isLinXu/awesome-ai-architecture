@@ -29,6 +29,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-04 | [GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning](https://arxiv.org/abs/2612.07143v1) | 2612.07143v1 | 11 |
 | 2026-12-03 | [The Edge of Stability Modifies Non-Euclidean Mirror Descent Geometries](https://arxiv.org/abs/2612.04880v1) | 2612.04880v1 | 7 |
 | 2026-12-03 | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](https://arxiv.org/abs/2612.05420v1) | 2612.05420v1 | 6 |
 | 2026-12-02 | [Native Autoregressive Few-step Video Diffusion Model](https://arxiv.org/abs/2612.04334v1) | 2612.04334v1 | 9 |

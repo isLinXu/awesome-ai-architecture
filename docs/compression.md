@@ -28,6 +28,15 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-04 | [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](https://arxiv.org/abs/2612.07885v1) | 2612.07885v1 | 14 |
+| 2026-12-04 | [Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization](https://arxiv.org/abs/2612.07670v1) | 2612.07670v1 | 7 |
+| 2026-12-04 | [Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64](https://arxiv.org/abs/2612.07540v1) | 2612.07540v1 | 13 |
+| 2026-12-04 | [Crossover Sketching: Creating Child Sketches from the Strokes of Their Parents](https://arxiv.org/abs/2612.07484v1) | 2612.07484v1 | 6 |
+| 2026-12-04 | [SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding](https://arxiv.org/abs/2612.06846v1) | 2612.06846v1 | 6 |
+| 2026-12-04 | [Group-regularized Adaptive Structured Pruning](https://arxiv.org/abs/2612.06744v1) | 2612.06744v1 | 8 |
+| 2026-12-04 | [From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge](https://arxiv.org/abs/2612.06692v1) | 2612.06692v1 | 16 |
+| 2026-12-04 | [Strict quantizations from deformations of operator algebras](https://arxiv.org/abs/2612.06680v1) | 2612.06680v1 | 6 |
+| 2026-12-04 | [Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization](https://arxiv.org/abs/2612.06673v1) | 2612.06673v1 | 6 |
 | 2026-12-03 | [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](https://arxiv.org/abs/2612.04850v1) | 2612.04850v1 | 10 |
 | 2026-12-03 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304v1) | 2612.06304v1 | 7 |
 | 2026-12-03 | [Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs](https://arxiv.org/abs/2612.06203v1) | 2612.06203v1 | 7 |
@@ -40,6 +49,7 @@
 | 2026-12-03 | [Fixed-Point Smoothing for Group-Wise Quantization](https://arxiv.org/abs/2612.05140v1) | 2612.05140v1 | 6 |
 | 2026-12-03 | [JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05108v1) | 2612.05108v1 | 6 |
 | 2026-12-03 | [A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier](https://arxiv.org/abs/2612.04985v1) | 2612.04985v1 | 7 |
+| 2026-12-03 | [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518v1) | 2612.06518v1 | 6 |
 | 2026-12-02 | [Toward Klein-Gordon Quantization in Teleparallel Gravity with a Coframe-Spin-Connection Pair](https://arxiv.org/abs/2612.04636v1) | 2612.04636v1 | 6 |
 | 2026-12-02 | [FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration](https://arxiv.org/abs/2612.04332v1) | 2612.04332v1 | 7 |
 | 2026-12-02 | [Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization](https://arxiv.org/abs/2612.04275v1) | 2612.04275v1 | 6 |
@@ -212,6 +222,7 @@
 | 2026-11-23 | [Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models](https://arxiv.org/abs/2611.30195v2) | 2611.30195v2 | 11 |
 | 2026-11-23 | [GUI-Q: Task-Sensitive Granularity and Relation-Preserving Quantization for GUI Agents](https://arxiv.org/abs/2611.30170v2) | 2611.30170v2 | 15 |
 | 2026-11-23 | [Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models](https://arxiv.org/abs/2611.30195v3) | 2611.30195v3 | 11 |
+| 2026-11-23 | [Reproducible by Seed? Not on GPUs: Batch-Dependent Non-Determinism in Text-to-Image Models](https://arxiv.org/abs/2611.30545v3) | 2611.30545v3 | 8 |
 | 2026-11-22 | [Interface currents of magnetized differential systems: quantization and bulk-interface correspondence](https://arxiv.org/abs/2611.29719v1) | 2611.29719v1 | 6 |
 | 2026-11-22 | [MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification](https://arxiv.org/abs/2611.29690v1) | 2611.29690v1 | 7 |
 | 2026-11-22 | [Estimating Silenced Tokens in Quantized LLMs](https://arxiv.org/abs/2611.29536v1) | 2611.29536v1 | 8 |
@@ -296,6 +307,8 @@
 | 2026-11-17 | [DAQ: Decision-Aligned Post-Training Quantization for Spiking Transformers](https://arxiv.org/abs/2611.22611v2) | 2611.22611v2 | 17 |
 | 2026-11-17 | [As Student Rollouts Continue, Visual Backdoors Keep Growing](https://arxiv.org/abs/2611.22446v3) | 2611.22446v3 | 7 |
 | 2026-11-17 | [As Student Rollouts Continue, Visual Backdoors Keep Growing](https://arxiv.org/abs/2611.22446v4) | 2611.22446v4 | 7 |
+| 2026-11-17 | [LoopPrune: Recurrent Pruning for Looped Diffusion Transformers](https://arxiv.org/abs/2611.22757v3) | 2611.22757v3 | 7 |
+| 2026-11-17 | [LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models](https://arxiv.org/abs/2611.22728v3) | 2611.22728v3 | 6 |
 | 2026-11-16 | [CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism Layouts](https://arxiv.org/abs/2611.21584v1) | 2611.21584v1 | 8 |
 | 2026-11-16 | [Syllable- and Word-Level Evaluation of Tibetan OCR](https://arxiv.org/abs/2611.21303v1) | 2611.21303v1 | 7 |
 | 2026-11-16 | [MiSTiQ: MicroScaling Trellis Quantization for Extreme KV Cache Compression](https://arxiv.org/abs/2611.21216v1) | 2611.21216v1 | 7 |
@@ -404,6 +417,7 @@
 | 2026-11-07 | [MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](https://arxiv.org/abs/2611.10649v1) | 2611.10649v1 | 10 |
 | 2026-11-07 | [Pruning DNA Sequence](https://arxiv.org/abs/2611.10386v1) | 2611.10386v1 | 6 |
 | 2026-11-07 | [MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](https://arxiv.org/abs/2611.10649v2) | 2611.10649v2 | 10 |
+| 2026-11-07 | [BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics](https://arxiv.org/abs/2612.06337v1) | 2612.06337v1 | 11 |
 | 2026-11-06 | [BitDecoding-FP4: Native FP4 KV Cache Decoding via Algorithm-System Co-Design](https://arxiv.org/abs/2611.09825v1) | 2611.09825v1 | 8 |
 | 2026-11-06 | [FOSCAR: Accelerating Decode Attention over 2- and 4-Bit KV Caches through Affine Folding](https://arxiv.org/abs/2611.09722v1) | 2611.09722v1 | 14 |
 | 2026-11-06 | [CucumberVision at the Edge: Accuracy, Throughput, and Energy of RGB-D Cucumber Sizing on Jetson Orin Nano and Raspberry Pi 4](https://arxiv.org/abs/2611.09490v1) | 2611.09490v1 | 9 |
