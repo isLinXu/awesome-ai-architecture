@@ -30,6 +30,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-06 | [On Approximating Universal Representations with Local Orthogonal Atlases](https://arxiv.org/abs/2612.09518v1) | 2612.09518v1 | 9 |
 | 2026-12-03 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v1) | 2612.06223v1 | 9 |
 | 2026-12-03 | [The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization](https://arxiv.org/abs/2612.05476v1) | 2612.05476v1 | 8 |
 | 2026-12-03 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v2) | 2612.06223v2 | 9 |

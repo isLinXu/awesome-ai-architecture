@@ -37,17 +37,25 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-07 | [Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers](https://arxiv.org/abs/2612.11251v1) | 2612.11251v1 | 6 |
+| 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v1) | 2612.10663v1 | 6 |
+| 2026-12-06 | [Center-Based Predictive Information for Pruning and Explainability of Mamba-Based EEG Classifiers: A Case Study on Depression Detection](https://arxiv.org/abs/2612.10062v1) | 2612.10062v1 | 6 |
+| 2026-12-06 | [DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration](https://arxiv.org/abs/2612.09680v1) | 2612.09680v1 | 6 |
+| 2026-12-05 | [Region-aware Hilbert-ordered Vision Mamba for radiology report generation](https://arxiv.org/abs/2612.08974v1) | 2612.08974v1 | 6 |
 | 2026-12-04 | [Flow Equivariant State Space Model](https://arxiv.org/abs/2612.07622v1) | 2612.07622v1 | 16 |
 | 2026-12-04 | [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005v1) | 2612.07005v1 | 6 |
 | 2026-12-03 | [Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid](https://arxiv.org/abs/2612.04818v1) | 2612.04818v1 | 6 |
 | 2026-12-03 | [GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871v1) | 2612.05871v1 | 6 |
 | 2026-12-03 | [Design and Evaluation of Mamba Inference on a Programmable CGLA](https://arxiv.org/abs/2612.05664v1) | 2612.05664v1 | 8 |
 | 2026-12-03 | [CAMSR: Content-Aware State Space Model for Lightweight Image Super-Resolution](https://arxiv.org/abs/2612.04965v1) | 2612.04965v1 | 10 |
+| 2026-12-03 | [GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning](https://arxiv.org/abs/2612.05871v2) | 2612.05871v2 | 6 |
 | 2026-12-02 | [AutoCache: Agentic Search for LLM Prefix Cache Compression](https://arxiv.org/abs/2612.03651v1) | 2612.03651v1 | 6 |
 | 2026-12-02 | [EDMTracker: Event-based Dense 3D Tracking of Any Point with Global State-space Mixing](https://arxiv.org/abs/2612.03628v1) | 2612.03628v1 | 6 |
 | 2026-12-02 | [WD-Mamba: A W-Mamba Diffusion Model for Enhancing Image Synthesis](https://arxiv.org/abs/2612.03254v1) | 2612.03254v1 | 10 |
 | 2026-12-02 | [AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting](https://arxiv.org/abs/2612.02988v1) | 2612.02988v1 | 6 |
+| 2026-12-02 | [EDMTracker: Event-based Dense 3D Tracking of Any Point with Global State-space Mixing](https://arxiv.org/abs/2612.03628v2) | 2612.03628v2 | 6 |
 | 2026-12-01 | [Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion](https://arxiv.org/abs/2612.01271v1) | 2612.01271v1 | 6 |
+| 2026-12-01 | [Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache](https://arxiv.org/abs/2612.08134v1) | 2612.08134v1 | 7 |
 | 2026-11-30 | [Pretraining Linear-Time Foundation Models on Information-Thin SAR Images](https://arxiv.org/abs/2611.40319v1) | 2611.40319v1 | 7 |
 | 2026-11-29 | [Rethinking Mamba-3 Integration Rules](https://arxiv.org/abs/2611.39862v1) | 2611.39862v1 | 6 |
 | 2026-11-28 | [Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs](https://arxiv.org/abs/2611.38968v1) | 2611.38968v1 | 11 |
@@ -78,6 +86,7 @@
 | 2026-11-14 | [MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation](https://arxiv.org/abs/2611.19324v1) | 2611.19324v1 | 6 |
 | 2026-11-14 | [Size-Matched Nulls Reveal What Block Ablation Measures in MambaVision](https://arxiv.org/abs/2611.19248v1) | 2611.19248v1 | 6 |
 | 2026-11-13 | [The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon](https://arxiv.org/abs/2611.18422v1) | 2611.18422v1 | 6 |
+| 2026-11-13 | [The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon](https://arxiv.org/abs/2611.18422v2) | 2611.18422v2 | 6 |
 | 2026-11-12 | [Symmetry in Time: A Representation Theory of Linear Recurrent Memory](https://arxiv.org/abs/2611.17162v1) | 2611.17162v1 | 8 |
 | 2026-11-12 | [Time Flies When You Parallelise: Pareto-efficient Time Series Foundation Models with Linear Recurrences](https://arxiv.org/abs/2611.16934v1) | 2611.16934v1 | 6 |
 | 2026-11-12 | [Climate Temporal Temperature Prediction via an Adaptive Stacked Bidirectional Residual Mamba Network](https://arxiv.org/abs/2611.16322v1) | 2611.16322v1 | 12 |

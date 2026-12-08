@@ -29,7 +29,16 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-07 | [Correcting AdamW Momentum with Feed-Forward Output Displacements](https://arxiv.org/abs/2612.11502v1) | 2612.11502v1 | 8 |
+| 2026-12-07 | [Directional Rank Conditions and Multiplier-Independent Second-Order Optimality in Nonlinear Programming](https://arxiv.org/abs/2612.11373v1) | 2612.11373v1 | 6 |
+| 2026-12-07 | [Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR](https://arxiv.org/abs/2612.11064v1) | 2612.11064v1 | 7 |
+| 2026-12-07 | [When Momentum Becomes Stale: Avoidable Forgetting in Muon at Language Model Data Switches](https://arxiv.org/abs/2612.10927v1) | 2612.10927v1 | 13 |
+| 2026-12-07 | [Heavy-ball acceleration beyond quadratics via Verlet energies](https://arxiv.org/abs/2612.10227v1) | 2612.10227v1 | 6 |
+| 2026-12-06 | [Kalman-Based Policy Optimization Algorithms: Theory, Convergence, and Empirical Comparisons](https://arxiv.org/abs/2612.10100v1) | 2612.10100v1 | 6 |
+| 2026-12-06 | [Residence and Escape in Stochastic AdamW](https://arxiv.org/abs/2612.09576v1) | 2612.09576v1 | 6 |
 | 2026-12-04 | [GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning](https://arxiv.org/abs/2612.07143v1) | 2612.07143v1 | 11 |
+| 2026-12-04 | [Muon can fail silently on small blocks](https://arxiv.org/abs/2612.08388v1) | 2612.08388v1 | 10 |
+| 2026-12-04 | [Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents](https://arxiv.org/abs/2612.08318v1) | 2612.08318v1 | 6 |
 | 2026-12-03 | [The Edge of Stability Modifies Non-Euclidean Mirror Descent Geometries](https://arxiv.org/abs/2612.04880v1) | 2612.04880v1 | 7 |
 | 2026-12-03 | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](https://arxiv.org/abs/2612.05420v1) | 2612.05420v1 | 6 |
 | 2026-12-02 | [Native Autoregressive Few-step Video Diffusion Model](https://arxiv.org/abs/2612.04334v1) | 2612.04334v1 | 9 |
@@ -41,10 +50,12 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-02 | [LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction](https://arxiv.org/abs/2612.03196v1) | 2612.03196v1 | 6 |
 | 2026-12-02 | [TorchTangents: An Accessible Bridge for Architecture-Preconditioned Optimizers](https://arxiv.org/abs/2612.03000v1) | 2612.03000v1 | 15 |
 | 2026-12-02 | [What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers](https://arxiv.org/abs/2612.02912v1) | 2612.02912v1 | 7 |
+| 2026-12-02 | [An Efficient, Universal and Scalable Quantum Circuit Optimizer](https://arxiv.org/abs/2612.04231v2) | 2612.04231v2 | 6 |
 | 2026-12-01 | [Do Causal-Inspired Optimizers Improve Optimization Quality and Consistency? A Negative Result in Software Optimization](https://arxiv.org/abs/2612.02408v1) | 2612.02408v1 | 6 |
 | 2026-12-01 | [On fast hyperparameter transfer across width and training horizon](https://arxiv.org/abs/2612.01449v1) | 2612.01449v1 | 11 |
 | 2026-12-01 | [Preserving Optimizer Updates When Experts Move in MoE Training](https://arxiv.org/abs/2612.01222v1) | 2612.01222v1 | 7 |
 | 2026-12-01 | [Penalty-Based Second-Order Predictor-Corrector Splitting Methods for Biot's Consolidation Model](https://arxiv.org/abs/2612.01047v1) | 2612.01047v1 | 7 |
+| 2026-12-01 | [Preserving Optimizer Updates When Experts Move in MoE Training](https://arxiv.org/abs/2612.01222v2) | 2612.01222v2 | 7 |
 | 2026-11-30 | [When and Why Muon Wins: A Complexity-Theoretic Separation from SGD](https://arxiv.org/abs/2611.41906v1) | 2611.41906v1 | 13 |
 | 2026-11-30 | [Delayed Robustness Is Not Grokking](https://arxiv.org/abs/2611.41174v1) | 2611.41174v1 | 7 |
 | 2026-11-30 | [The Second-Order Coding Rate of Identification with Noiseless Feedback](https://arxiv.org/abs/2611.41107v1) | 2611.41107v1 | 6 |
@@ -58,6 +69,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-11-28 | [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](https://arxiv.org/abs/2611.38614v1) | 2611.38614v1 | 6 |
 | 2026-11-28 | [Nonlocal Mean-Field Control and Layer-Decoupled Training for Transformers](https://arxiv.org/abs/2611.38475v1) | 2611.38475v1 | 6 |
 | 2026-11-28 | [SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting](https://arxiv.org/abs/2611.38391v1) | 2611.38391v1 | 7 |
+| 2026-11-28 | [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](https://arxiv.org/abs/2611.38614v2) | 2611.38614v2 | 6 |
 | 2026-11-27 | [A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents](https://arxiv.org/abs/2611.36831v1) | 2611.36831v1 | 6 |
 | 2026-11-26 | [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](https://arxiv.org/abs/2611.36567v1) | 2611.36567v1 | 8 |
 | 2026-11-26 | [Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](https://arxiv.org/abs/2611.36343v1) | 2611.36343v1 | 9 |

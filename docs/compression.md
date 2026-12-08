@@ -28,6 +28,34 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-07 | [Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs](https://arxiv.org/abs/2612.11430v1) | 2612.11430v1 | 12 |
+| 2026-12-07 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281v1) | 2612.11281v1 | 26 |
+| 2026-12-07 | [Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators](https://arxiv.org/abs/2612.10893v1) | 2612.10893v1 | 14 |
+| 2026-12-07 | [PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting](https://arxiv.org/abs/2612.10824v1) | 2612.10824v1 | 7 |
+| 2026-12-07 | [TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs](https://arxiv.org/abs/2612.10823v1) | 2612.10823v1 | 7 |
+| 2026-12-07 | [Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning](https://arxiv.org/abs/2612.10638v1) | 2612.10638v1 | 8 |
+| 2026-12-07 | [Compression of Constant Matrix Multiplication with Column-Paired Common Subexpression-based Quantization](https://arxiv.org/abs/2612.10603v1) | 2612.10603v1 | 15 |
+| 2026-12-07 | [X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation](https://arxiv.org/abs/2612.10540v1) | 2612.10540v1 | 9 |
+| 2026-12-07 | [Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults](https://arxiv.org/abs/2612.10436v1) | 2612.10436v1 | 6 |
+| 2026-12-07 | [Text-Residual Visual Token Pruning for Efficient Vision-Language Models via Reinforcement Learning](https://arxiv.org/abs/2612.10406v1) | 2612.10406v1 | 7 |
+| 2026-12-07 | [GRGreP: Pruning Gene Modification Strategies for Growth-Coupled Production via Tseitin Transformation and Rank-Guided Greedy Search](https://arxiv.org/abs/2612.10363v1) | 2612.10363v1 | 6 |
+| 2026-12-07 | [How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning](https://arxiv.org/abs/2612.10361v1) | 2612.10361v1 | 6 |
+| 2026-12-07 | [Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models](https://arxiv.org/abs/2612.10185v1) | 2612.10185v1 | 11 |
+| 2026-12-06 | [GALA: Global Amortized Latent Attention for KV Cache Compression](https://arxiv.org/abs/2612.10105v1) | 2612.10105v1 | 7 |
+| 2026-12-06 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](https://arxiv.org/abs/2612.10086v1) | 2612.10086v1 | 6 |
+| 2026-12-06 | [Multiplicative decomposition theorem via deformation quantizations](https://arxiv.org/abs/2612.10076v1) | 2612.10076v1 | 6 |
+| 2026-12-06 | [A Graphical Framework for Knowledge Exchange Between Humans and Neural Networks](https://arxiv.org/abs/2612.09996v1) | 2612.09996v1 | 7 |
+| 2026-12-06 | [MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment](https://arxiv.org/abs/2612.09934v1) | 2612.09934v1 | 13 |
+| 2026-12-06 | [ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://arxiv.org/abs/2612.09708v1) | 2612.09708v1 | 6 |
+| 2026-12-06 | [UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning](https://arxiv.org/abs/2612.09590v1) | 2612.09590v1 | 7 |
+| 2026-12-06 | [Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.09348v1) | 2612.09348v1 | 8 |
+| 2026-12-05 | [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](https://arxiv.org/abs/2612.09163v1) | 2612.09163v1 | 7 |
+| 2026-12-05 | [Emptying Input Columns at a Fixed Weight Count: A Pre-Specified Placebo Test in Pruned Transformer Encoders](https://arxiv.org/abs/2612.09092v1) | 2612.09092v1 | 6 |
+| 2026-12-05 | [Fair Image Classifiers Under Unknown Distribution Shifts](https://arxiv.org/abs/2612.09088v1) | 2612.09088v1 | 7 |
+| 2026-12-05 | [LLMGD: Compressing LLMs with Layerwise Geodesic Distances](https://arxiv.org/abs/2612.09079v1) | 2612.09079v1 | 12 |
+| 2026-12-05 | [SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.08880v1) | 2612.08880v1 | 6 |
+| 2026-12-05 | [Narrowing LLM Capabilities: Principles, Trade-Offs and Safety](https://arxiv.org/abs/2612.08716v1) | 2612.08716v1 | 7 |
+| 2026-12-05 | [DiSteal: Evaluating Unauthorised Distillation and Its Defences](https://arxiv.org/abs/2612.08698v1) | 2612.08698v1 | 10 |
 | 2026-12-04 | [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](https://arxiv.org/abs/2612.07885v1) | 2612.07885v1 | 14 |
 | 2026-12-04 | [Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization](https://arxiv.org/abs/2612.07670v1) | 2612.07670v1 | 7 |
 | 2026-12-04 | [Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64](https://arxiv.org/abs/2612.07540v1) | 2612.07540v1 | 13 |
@@ -37,6 +65,7 @@
 | 2026-12-04 | [From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge](https://arxiv.org/abs/2612.06692v1) | 2612.06692v1 | 16 |
 | 2026-12-04 | [Strict quantizations from deformations of operator algebras](https://arxiv.org/abs/2612.06680v1) | 2612.06680v1 | 6 |
 | 2026-12-04 | [Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization](https://arxiv.org/abs/2612.06673v1) | 2612.06673v1 | 6 |
+| 2026-12-04 | [When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation](https://arxiv.org/abs/2612.08185v1) | 2612.08185v1 | 10 |
 | 2026-12-03 | [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](https://arxiv.org/abs/2612.04850v1) | 2612.04850v1 | 10 |
 | 2026-12-03 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304v1) | 2612.06304v1 | 7 |
 | 2026-12-03 | [Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs](https://arxiv.org/abs/2612.06203v1) | 2612.06203v1 | 7 |
@@ -50,6 +79,8 @@
 | 2026-12-03 | [JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05108v1) | 2612.05108v1 | 6 |
 | 2026-12-03 | [A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier](https://arxiv.org/abs/2612.04985v1) | 2612.04985v1 | 7 |
 | 2026-12-03 | [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518v1) | 2612.06518v1 | 6 |
+| 2026-12-03 | [E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search](https://arxiv.org/abs/2612.06162v2) | 2612.06162v2 | 7 |
+| 2026-12-03 | [RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs](https://arxiv.org/abs/2612.06109v2) | 2612.06109v2 | 6 |
 | 2026-12-02 | [Toward Klein-Gordon Quantization in Teleparallel Gravity with a Coframe-Spin-Connection Pair](https://arxiv.org/abs/2612.04636v1) | 2612.04636v1 | 6 |
 | 2026-12-02 | [FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration](https://arxiv.org/abs/2612.04332v1) | 2612.04332v1 | 7 |
 | 2026-12-02 | [Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization](https://arxiv.org/abs/2612.04275v1) | 2612.04275v1 | 6 |
@@ -72,6 +103,7 @@
 | 2026-12-02 | [Oracle inequalities for honest trees and honest forests and the implications for pruning](https://arxiv.org/abs/2612.02974v1) | 2612.02974v1 | 6 |
 | 2026-12-02 | [Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?](https://arxiv.org/abs/2612.03585v2) | 2612.03585v2 | 9 |
 | 2026-12-02 | [Supporting Time Series and Tabular Foundation Models in BigQuery](https://arxiv.org/abs/2612.03125v2) | 2612.03125v2 | 9 |
+| 2026-12-02 | [Supporting Time Series and Tabular Foundation Models in BigQuery](https://arxiv.org/abs/2612.03125v3) | 2612.03125v3 | 9 |
 | 2026-12-01 | [STORK: STeps Or Reduced-precision Kernels?](https://arxiv.org/abs/2612.02199v1) | 2612.02199v1 | 18 |
 | 2026-12-01 | [SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing](https://arxiv.org/abs/2612.02106v1) | 2612.02106v1 | 6 |
 | 2026-12-01 | [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891v1) | 2612.01891v1 | 15 |
@@ -96,6 +128,10 @@
 | 2026-12-01 | [Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection](https://arxiv.org/abs/2612.02787v1) | 2612.02787v1 | 15 |
 | 2026-12-01 | [The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning](https://arxiv.org/abs/2612.02719v1) | 2612.02719v1 | 6 |
 | 2026-12-01 | [Flux Quantization of the Complete Massive Type IIA Hierarchy from M-Theory](https://arxiv.org/abs/2612.02591v1) | 2612.02591v1 | 6 |
+| 2026-12-01 | [The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning](https://arxiv.org/abs/2612.02719v2) | 2612.02719v2 | 6 |
+| 2026-12-01 | [STORK: STeps Or Reduced-precision Kernels?](https://arxiv.org/abs/2612.02199v2) | 2612.02199v2 | 18 |
+| 2026-12-01 | [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891v2) | 2612.01891v2 | 15 |
+| 2026-12-01 | [On the interaction of knowledge distillation and network growth](https://arxiv.org/abs/2612.01595v2) | 2612.01595v2 | 10 |
 | 2026-11-30 | [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893v1) | 2611.41893v1 | 7 |
 | 2026-11-30 | [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603v1) | 2611.41603v1 | 13 |
 | 2026-11-30 | [OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation](https://arxiv.org/abs/2611.41533v1) | 2611.41533v1 | 10 |
@@ -115,6 +151,9 @@
 | 2026-11-30 | [Quantization Everywhere with Rotated Fourier Surrogate](https://arxiv.org/abs/2612.00568v1) | 2612.00568v1 | 11 |
 | 2026-11-30 | [Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study](https://arxiv.org/abs/2612.00510v1) | 2612.00510v1 | 6 |
 | 2026-11-30 | [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603v2) | 2611.41603v2 | 13 |
+| 2026-11-30 | [Quantization Everywhere with Rotated Fourier Surrogate](https://arxiv.org/abs/2612.00568v2) | 2612.00568v2 | 11 |
+| 2026-11-30 | [Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation](https://arxiv.org/abs/2612.10506v1) | 2612.10506v1 | 32 |
+| 2026-11-30 | [Distributional Fidelity Matters: Recovering Low-Bit Diffusion Generators](https://arxiv.org/abs/2612.08127v1) | 2612.08127v1 | 8 |
 | 2026-11-29 | [Decoupled Coarse-to-Fine Learning for Modulo Signal Recovery](https://arxiv.org/abs/2611.39909v1) | 2611.39909v1 | 9 |
 | 2026-11-29 | [One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL](https://arxiv.org/abs/2611.39859v1) | 2611.39859v1 | 8 |
 | 2026-11-29 | [DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller](https://arxiv.org/abs/2611.39696v1) | 2611.39696v1 | 19 |
@@ -223,6 +262,8 @@
 | 2026-11-23 | [GUI-Q: Task-Sensitive Granularity and Relation-Preserving Quantization for GUI Agents](https://arxiv.org/abs/2611.30170v2) | 2611.30170v2 | 15 |
 | 2026-11-23 | [Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models](https://arxiv.org/abs/2611.30195v3) | 2611.30195v3 | 11 |
 | 2026-11-23 | [Reproducible by Seed? Not on GPUs: Batch-Dependent Non-Determinism in Text-to-Image Models](https://arxiv.org/abs/2611.30545v3) | 2611.30545v3 | 8 |
+| 2026-11-23 | [Training-Free Progressive LLM Quantization via Gaussian-Motivated Residual-Sign Refinement](https://arxiv.org/abs/2611.31089v2) | 2611.31089v2 | 7 |
+| 2026-11-23 | [Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models](https://arxiv.org/abs/2611.30178v2) | 2611.30178v2 | 13 |
 | 2026-11-22 | [Interface currents of magnetized differential systems: quantization and bulk-interface correspondence](https://arxiv.org/abs/2611.29719v1) | 2611.29719v1 | 6 |
 | 2026-11-22 | [MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification](https://arxiv.org/abs/2611.29690v1) | 2611.29690v1 | 7 |
 | 2026-11-22 | [Estimating Silenced Tokens in Quantized LLMs](https://arxiv.org/abs/2611.29536v1) | 2611.29536v1 | 8 |
@@ -235,6 +276,7 @@
 | 2026-11-21 | [Bridging Teacher-Student Capability Gaps with Recurrent Computation](https://arxiv.org/abs/2611.28603v1) | 2611.28603v1 | 7 |
 | 2026-11-21 | [The abc index: Exact Retrieval for Learned Sparse Representations](https://arxiv.org/abs/2611.28555v1) | 2611.28555v1 | 7 |
 | 2026-11-21 | [Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation](https://arxiv.org/abs/2611.28502v1) | 2611.28502v1 | 12 |
+| 2026-11-21 | [Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation](https://arxiv.org/abs/2611.28502v2) | 2611.28502v2 | 12 |
 | 2026-11-20 | [Model Carving: Training Transformers That Optimize Their Own Topology](https://arxiv.org/abs/2611.27962v1) | 2611.27962v1 | 7 |
 | 2026-11-20 | [QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers](https://arxiv.org/abs/2611.27901v1) | 2611.27901v1 | 14 |
 | 2026-11-20 | [Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization](https://arxiv.org/abs/2611.27445v1) | 2611.27445v1 | 10 |

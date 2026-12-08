@@ -43,6 +43,16 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-07 | [Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill](https://arxiv.org/abs/2612.11674v1) | 2612.11674v1 | 6 |
+| 2026-12-07 | [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](https://arxiv.org/abs/2612.11484v1) | 2612.11484v1 | 6 |
+| 2026-12-06 | [Tessera: Composing Structured Sparse Attention with Calibrated Coverage for Long-Context Prefilling](https://arxiv.org/abs/2612.10092v1) | 2612.10092v1 | 9 |
+| 2026-12-06 | [Training at Long Context via an Adaptive-Size Refreshable Memory](https://arxiv.org/abs/2612.10052v1) | 2612.10052v1 | 7 |
+| 2026-12-06 | [Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention](https://arxiv.org/abs/2612.09983v1) | 2612.09983v1 | 7 |
+| 2026-12-06 | [MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](https://arxiv.org/abs/2612.09588v1) | 2612.09588v1 | 8 |
+| 2026-12-05 | [TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets](https://arxiv.org/abs/2612.09221v1) | 2612.09221v1 | 6 |
+| 2026-12-05 | [Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs](https://arxiv.org/abs/2612.09048v1) | 2612.09048v1 | 9 |
+| 2026-12-05 | [GlanceAttn: Glance-Compensated Sparse Attention for Fast and Accurate Video Diffusion](https://arxiv.org/abs/2612.08952v1) | 2612.08952v1 | 6 |
+| 2026-12-05 | [Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention](https://arxiv.org/abs/2612.08728v1) | 2612.08728v1 | 6 |
 | 2026-12-04 | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395v1) | 2612.07395v1 | 11 |
 | 2026-12-04 | [Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention](https://arxiv.org/abs/2612.06913v1) | 2612.06913v1 | 6 |
 | 2026-12-03 | [Not Every Token Deserves Softmax](https://arxiv.org/abs/2612.06276v1) | 2612.06276v1 | 8 |

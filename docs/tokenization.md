@@ -25,9 +25,17 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-07 | [SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi](https://arxiv.org/abs/2612.11651v1) | 2612.11651v1 | 7 |
+| 2026-12-07 | [Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation](https://arxiv.org/abs/2612.11146v1) | 2612.11146v1 | 8 |
+| 2026-12-06 | [SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions](https://arxiv.org/abs/2612.10113v1) | 2612.10113v1 | 6 |
+| 2026-12-06 | [An Outdated Tokenizer Setting Overstates RMU Unlearning on Tiny Aya](https://arxiv.org/abs/2612.10024v1) | 2612.10024v1 | 6 |
+| 2026-12-06 | [Lord of the Rigs: One Tokenizer to Drive Them All](https://arxiv.org/abs/2612.09726v1) | 2612.09726v1 | 6 |
+| 2026-12-06 | [TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization](https://arxiv.org/abs/2612.09675v1) | 2612.09675v1 | 8 |
+| 2026-12-05 | [PAT: Popularity-Aware Tokenization for Generative Recommendation](https://arxiv.org/abs/2612.08742v1) | 2612.08742v1 | 10 |
 | 2026-12-04 | [RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders](https://arxiv.org/abs/2612.07777v1) | 2612.07777v1 | 8 |
 | 2026-12-04 | [Tokenization Renormalization Group](https://arxiv.org/abs/2612.07659v1) | 2612.07659v1 | 12 |
 | 2026-12-04 | [MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels](https://arxiv.org/abs/2612.06667v1) | 2612.06667v1 | 6 |
+| 2026-12-04 | [Governing Model Weight Files: Identity, Declared Edits, Revision Records and a Runtime Watch](https://arxiv.org/abs/2612.08178v1) | 2612.08178v1 | 6 |
 | 2026-12-03 | [A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding](https://arxiv.org/abs/2612.04878v1) | 2612.04878v1 | 6 |
 | 2026-12-03 | [ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?](https://arxiv.org/abs/2612.06314v1) | 2612.06314v1 | 7 |
 | 2026-12-03 | [Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection](https://arxiv.org/abs/2612.06476v1) | 2612.06476v1 | 6 |
@@ -36,6 +44,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-12-01 | [Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization](https://arxiv.org/abs/2612.01596v1) | 2612.01596v1 | 10 |
 | 2026-12-01 | [Residual Ordered Action Tokenization](https://arxiv.org/abs/2612.00919v1) | 2612.00919v1 | 12 |
 | 2026-12-01 | [Equal Importance, Not Equal Area: Quantile Tokenization for Vision Backbones](https://arxiv.org/abs/2612.00817v1) | 2612.00817v1 | 12 |
+| 2026-12-01 | [Residual Ordered Action Tokenization](https://arxiv.org/abs/2612.00919v2) | 2612.00919v2 | 12 |
 | 2026-11-30 | [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](https://arxiv.org/abs/2611.41578v1) | 2611.41578v1 | 6 |
 | 2026-11-30 | [Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers](https://arxiv.org/abs/2611.41556v1) | 2611.41556v1 | 6 |
 | 2026-11-30 | [SAT: Structure-Aligned Tokenization with Chemical Knowledge for Explainable SMILES Language Models](https://arxiv.org/abs/2611.41215v1) | 2611.41215v1 | 10 |
@@ -104,6 +113,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-10 | [Inherited Weights: Measuring the Tokenization Premium and the Sovereignty Cost of Language Models for the Global South](https://arxiv.org/abs/2611.13441v1) | 2611.13441v1 | 12 |
 | 2026-11-10 | [What Do Tokenizer Comparisons Measure? Disentangling Granularity, Root Assignment, and Word-Level Readout across Amharic and Hausa](https://arxiv.org/abs/2611.14818v1) | 2611.14818v1 | 8 |
 | 2026-11-10 | [One Byte, One Token: Byteifying a 27B Hybrid-Attention LLM with Self-Generated Data](https://arxiv.org/abs/2611.13607v2) | 2611.13607v2 | 16 |
+| 2026-11-10 | [ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models](https://arxiv.org/abs/2611.14035v2) | 2611.14035v2 | 7 |
 | 2026-11-09 | [Adapting Small Language Models to Romanized Nepali: Tokenizer Fertility, Reference Likelihood, and Generation Metrics](https://arxiv.org/abs/2611.12628v1) | 2611.12628v1 | 6 |
 | 2026-11-09 | [Phrase-Level Speculative Decoding on a Frozen Target](https://arxiv.org/abs/2611.12464v1) | 2611.12464v1 | 8 |
 | 2026-11-09 | [dNaViT: Discrete Codes are General-Purpose Visual Representations](https://arxiv.org/abs/2611.12426v1) | 2611.12426v1 | 6 |

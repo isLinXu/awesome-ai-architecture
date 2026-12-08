@@ -33,6 +33,9 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-07 | [Revealing Object Localization Mechanisms via Implicit Coordinates and Scale in LVLMs](https://arxiv.org/abs/2612.10504v1) | 2612.10504v1 | 10 |
+| 2026-12-06 | [ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders](https://arxiv.org/abs/2612.09748v1) | 2612.09748v1 | 8 |
+| 2026-12-06 | [SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion](https://arxiv.org/abs/2612.09512v1) | 2612.09512v1 | 8 |
 | 2026-12-03 | [Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models](https://arxiv.org/abs/2612.06572v1) | 2612.06572v1 | 13 |
 | 2026-12-01 | [A Hands-On Introduction to Modern Decoder-Only Transformers](https://arxiv.org/abs/2612.01682v1) | 2612.01682v1 | 14 |
 | 2026-12-01 | [Convolutional Dynamic Rotary Positional Encoding](https://arxiv.org/abs/2612.00675v1) | 2612.00675v1 | 16 |

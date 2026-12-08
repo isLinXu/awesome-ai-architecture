@@ -30,6 +30,20 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-07 | [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015v1) | 2612.11015v1 | 6 |
+| 2026-12-07 | [The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference](https://arxiv.org/abs/2612.10721v1) | 2612.10721v1 | 10 |
+| 2026-12-07 | [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10513v1) | 2612.10513v1 | 6 |
+| 2026-12-07 | [Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10463v1) | 2612.10463v1 | 6 |
+| 2026-12-07 | [How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects](https://arxiv.org/abs/2612.10301v1) | 2612.10301v1 | 6 |
+| 2026-12-06 | [CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement](https://arxiv.org/abs/2612.09817v1) | 2612.09817v1 | 6 |
+| 2026-12-06 | [Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation](https://arxiv.org/abs/2612.09674v1) | 2612.09674v1 | 6 |
+| 2026-12-06 | [FedIDEALS: Federated Inferred-Domain Expert Routing with Branch-Specific Adaptive Layer-Wise Scaling](https://arxiv.org/abs/2612.09461v1) | 2612.09461v1 | 11 |
+| 2026-12-05 | [Dhīr: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs](https://arxiv.org/abs/2612.09052v1) | 2612.09052v1 | 8 |
+| 2026-12-05 | [ET-IEU: Entropy-Tempered Intrinsic Expert Uncertainty for Routing in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.08911v1) | 2612.08911v1 | 9 |
+| 2026-12-05 | [Scale, Timing, and Structure Outside the Experts: Auditing Expert Specialisation in a Financial Mixture-of-Experts](https://arxiv.org/abs/2612.08821v1) | 2612.08821v1 | 8 |
+| 2026-12-05 | [RouteUp: Routing-Aligned Upcycling of Diffusion Transformers into Mixture-of-Experts Models for Visual Generation](https://arxiv.org/abs/2612.08704v1) | 2612.08704v1 | 7 |
+| 2026-12-05 | [SN-Bridge: Stabilizing Off-Policy LLM Reinforcement Learning via Joint Self-Normalization](https://arxiv.org/abs/2612.08480v1) | 2612.08480v1 | 8 |
+| 2026-12-05 | [GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies](https://arxiv.org/abs/2612.08445v1) | 2612.08445v1 | 10 |
 | 2026-12-04 | [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450v1) | 2612.07450v1 | 6 |
 | 2026-12-04 | [One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection](https://arxiv.org/abs/2612.07101v1) | 2612.07101v1 | 12 |
 | 2026-12-04 | [Learning Token-Population Geometry for Sparse Mixture-of-Experts](https://arxiv.org/abs/2612.07026v1) | 2612.07026v1 | 13 |
@@ -58,6 +72,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-11-30 | [Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening](https://arxiv.org/abs/2611.41303v1) | 2611.41303v1 | 6 |
 | 2026-11-30 | [Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects](https://arxiv.org/abs/2611.40384v1) | 2611.40384v1 | 6 |
 | 2026-11-30 | [InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence](https://arxiv.org/abs/2611.41324v2) | 2611.41324v2 | 9 |
+| 2026-11-30 | [InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence](https://arxiv.org/abs/2611.41324v3) | 2611.41324v3 | 9 |
 | 2026-11-29 | [Insect-inspired Distributed Reinforcement Learning for Active Flow Control](https://arxiv.org/abs/2611.40075v1) | 2611.40075v1 | 8 |
 | 2026-11-27 | [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](https://arxiv.org/abs/2611.37751v1) | 2611.37751v1 | 10 |
 | 2026-11-27 | [ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference](https://arxiv.org/abs/2611.36930v1) | 2611.36930v1 | 11 |
@@ -90,11 +105,13 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-11-19 | [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://arxiv.org/abs/2611.26835v1) | 2611.26835v1 | 6 |
 | 2026-11-19 | [Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models](https://arxiv.org/abs/2611.26835v2) | 2611.26835v2 | 6 |
 | 2026-11-19 | [RouteVerify: Routing Interventions for Step-Level Verification in Mixture-of-Experts Models](https://arxiv.org/abs/2611.25780v2) | 2611.25780v2 | 8 |
+| 2026-11-19 | [RouteVerify: Routing Interventions for Step-Level Verification in Mixture-of-Experts Models](https://arxiv.org/abs/2611.25780v3) | 2611.25780v3 | 8 |
 | 2026-11-18 | [Harvesting Expert-Parallel Bubbles for Fine-Tuning](https://arxiv.org/abs/2611.24496v1) | 2611.24496v1 | 10 |
 | 2026-11-18 | [Plug-and-Play Multi-Licensee Robust Watermarking for Mixture-of-Experts LLMs](https://arxiv.org/abs/2611.23838v1) | 2611.23838v1 | 8 |
 | 2026-11-17 | [ReMoE: An Interpretable Mixture-of-Experts Framework for Human Mobility Recovery Forecasting Across Disasters](https://arxiv.org/abs/2611.22133v1) | 2611.22133v1 | 8 |
 | 2026-11-17 | [What MoE Routing Controls: Causal Interventions on Expert Trajectories](https://arxiv.org/abs/2611.22120v1) | 2611.22120v1 | 6 |
 | 2026-11-17 | [AllotNet: an Interpretable Mixture-of-Experts Choice Model for Moral Judgement in Humanitarian Aid Allocation, Validated against a Planted Synthetic Population](https://arxiv.org/abs/2611.23474v1) | 2611.23474v1 | 6 |
+| 2026-11-17 | [What MoE Routing Controls: Causal Interventions on Expert Trajectories](https://arxiv.org/abs/2611.22120v2) | 2611.22120v2 | 6 |
 | 2026-11-16 | [ProSE: Probing Reconstruction Error for Semantic-guided Expert Skipping in MoE-MLLMs](https://arxiv.org/abs/2611.20885v1) | 2611.20885v1 | 8 |
 | 2026-11-16 | [UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization](https://arxiv.org/abs/2611.20767v1) | 2611.20767v1 | 8 |
 | 2026-11-16 | [ParGLU: Partial Gating Improves Language Modeling in MoE Transformers](https://arxiv.org/abs/2611.20663v1) | 2611.20663v1 | 8 |
