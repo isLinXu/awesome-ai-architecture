@@ -29,6 +29,9 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-08 | [Order, Exposure, or Support? Disentangling Curriculum Effects on Grokking](https://arxiv.org/abs/2612.13412v1) | 2612.13412v1 | 8 |
+| 2026-12-08 | [From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks](https://arxiv.org/abs/2612.13175v1) | 2612.13175v1 | 6 |
+| 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v1) | 2612.12284v1 | 9 |
 | 2026-12-07 | [Correcting AdamW Momentum with Feed-Forward Output Displacements](https://arxiv.org/abs/2612.11502v1) | 2612.11502v1 | 8 |
 | 2026-12-07 | [Directional Rank Conditions and Multiplier-Independent Second-Order Optimality in Nonlinear Programming](https://arxiv.org/abs/2612.11373v1) | 2612.11373v1 | 6 |
 | 2026-12-07 | [Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR](https://arxiv.org/abs/2612.11064v1) | 2612.11064v1 | 7 |
@@ -51,6 +54,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-02 | [TorchTangents: An Accessible Bridge for Architecture-Preconditioned Optimizers](https://arxiv.org/abs/2612.03000v1) | 2612.03000v1 | 15 |
 | 2026-12-02 | [What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers](https://arxiv.org/abs/2612.02912v1) | 2612.02912v1 | 7 |
 | 2026-12-02 | [An Efficient, Universal and Scalable Quantum Circuit Optimizer](https://arxiv.org/abs/2612.04231v2) | 2612.04231v2 | 6 |
+| 2026-12-02 | [MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost](https://arxiv.org/abs/2612.03706v2) | 2612.03706v2 | 7 |
 | 2026-12-01 | [Do Causal-Inspired Optimizers Improve Optimization Quality and Consistency? A Negative Result in Software Optimization](https://arxiv.org/abs/2612.02408v1) | 2612.02408v1 | 6 |
 | 2026-12-01 | [On fast hyperparameter transfer across width and training horizon](https://arxiv.org/abs/2612.01449v1) | 2612.01449v1 | 11 |
 | 2026-12-01 | [Preserving Optimizer Updates When Experts Move in MoE Training](https://arxiv.org/abs/2612.01222v1) | 2612.01222v1 | 7 |

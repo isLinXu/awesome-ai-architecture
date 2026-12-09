@@ -30,11 +30,17 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-08 | [How Predictable Is Expert Routing in MoE Models?](https://arxiv.org/abs/2612.13265v1) | 2612.13265v1 | 13 |
+| 2026-12-08 | [FacetMoE: Rethinking MoE Training for Fine-Grained Experts](https://arxiv.org/abs/2612.12992v1) | 2612.12992v1 | 6 |
+| 2026-12-08 | [Do Mixture-of-Experts Transformers Repair Routing Errors?](https://arxiv.org/abs/2612.12529v1) | 2612.12529v1 | 8 |
+| 2026-12-08 | [DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection](https://arxiv.org/abs/2612.12477v1) | 2612.12477v1 | 6 |
+| 2026-12-08 | [Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing](https://arxiv.org/abs/2612.12350v1) | 2612.12350v1 | 10 |
 | 2026-12-07 | [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015v1) | 2612.11015v1 | 6 |
 | 2026-12-07 | [The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference](https://arxiv.org/abs/2612.10721v1) | 2612.10721v1 | 10 |
 | 2026-12-07 | [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10513v1) | 2612.10513v1 | 6 |
 | 2026-12-07 | [Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10463v1) | 2612.10463v1 | 6 |
 | 2026-12-07 | [How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects](https://arxiv.org/abs/2612.10301v1) | 2612.10301v1 | 6 |
+| 2026-12-07 | [Three Million Models Are Not Three Million Compilation Problems](https://arxiv.org/abs/2612.12042v1) | 2612.12042v1 | 8 |
 | 2026-12-06 | [CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement](https://arxiv.org/abs/2612.09817v1) | 2612.09817v1 | 6 |
 | 2026-12-06 | [Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation](https://arxiv.org/abs/2612.09674v1) | 2612.09674v1 | 6 |
 | 2026-12-06 | [FedIDEALS: Federated Inferred-Domain Expert Routing with Branch-Specific Adaptive Layer-Wise Scaling](https://arxiv.org/abs/2612.09461v1) | 2612.09461v1 | 11 |

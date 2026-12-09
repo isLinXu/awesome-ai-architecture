@@ -47,6 +47,7 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-08 | [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](https://arxiv.org/abs/2612.12722v1) | 2612.12722v1 | 6 |
 | 2026-11-28 | [A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators](https://arxiv.org/abs/2611.38777v1) | 2611.38777v1 | 6 |
 | 2026-11-19 | [AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling](https://arxiv.org/abs/2611.26106v1) | 2611.26106v1 | 12 |
 | 2026-11-13 | [NVFP4-MLA: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention](https://arxiv.org/abs/2611.18972v1) | 2611.18972v1 | 14 |

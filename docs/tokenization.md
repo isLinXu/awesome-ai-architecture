@@ -25,8 +25,11 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-08 | [Syllable-based Tokenization Improves Robustness for Atypical Speech](https://arxiv.org/abs/2612.12935v1) | 2612.12935v1 | 16 |
+| 2026-12-08 | [Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions](https://arxiv.org/abs/2612.12440v1) | 2612.12440v1 | 10 |
 | 2026-12-07 | [SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi](https://arxiv.org/abs/2612.11651v1) | 2612.11651v1 | 7 |
 | 2026-12-07 | [Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation](https://arxiv.org/abs/2612.11146v1) | 2612.11146v1 | 8 |
+| 2026-12-07 | [Tokenized Neural Fields: Structured Representations of Continuous Signals](https://arxiv.org/abs/2612.12185v1) | 2612.12185v1 | 6 |
 | 2026-12-06 | [SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions](https://arxiv.org/abs/2612.10113v1) | 2612.10113v1 | 6 |
 | 2026-12-06 | [An Outdated Tokenizer Setting Overstates RMU Unlearning on Tiny Aya](https://arxiv.org/abs/2612.10024v1) | 2612.10024v1 | 6 |
 | 2026-12-06 | [Lord of the Rigs: One Tokenizer to Drive Them All](https://arxiv.org/abs/2612.09726v1) | 2612.09726v1 | 6 |
@@ -69,6 +72,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-25 | [ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models](https://arxiv.org/abs/2611.33761v1) | 2611.33761v1 | 6 |
 | 2026-11-25 | [SEEL: Towards End-to-End 3D Sign Generation with Language Models](https://arxiv.org/abs/2611.33588v1) | 2611.33588v1 | 8 |
 | 2026-11-25 | [PenGPT: A Generative Transformer for Handwriting and Sketches](https://arxiv.org/abs/2611.38036v1) | 2611.38036v1 | 8 |
+| 2026-11-25 | [PenGPT: A Generative Transformer for Handwriting and Sketches](https://arxiv.org/abs/2611.38036v2) | 2611.38036v2 | 8 |
 | 2026-11-24 | [What If Chinese Were Latinized? A Counterfactual Study of Input Representation, Tokenization, and Language Modeling](https://arxiv.org/abs/2611.32525v1) | 2611.32525v1 | 13 |
 | 2026-11-24 | [Benchmarking Protein Structure Tokenizers as Generation Targets for Language Models](https://arxiv.org/abs/2611.32168v1) | 2611.32168v1 | 6 |
 | 2026-11-24 | [Byte Patches versus BPE at Matched Data: A Matched-Twin Comparison at 350M Parameters](https://arxiv.org/abs/2611.31790v1) | 2611.31790v1 | 21 |
@@ -83,7 +87,9 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-22 | [BQDNA: Multi-Head Binary Spherical Quantization for Genomic Sequence Modeling](https://arxiv.org/abs/2611.29395v1) | 2611.29395v1 | 6 |
 | 2026-11-22 | [PrimiTok: Learning to Diversify and Allocate Primitives for Visual Tokenization](https://arxiv.org/abs/2611.29311v1) | 2611.29311v1 | 11 |
 | 2026-11-22 | [Unleashing the Value of Raw Point Clouds for 3D Understanding with LLMs](https://arxiv.org/abs/2611.29194v1) | 2611.29194v1 | 6 |
+| 2026-11-22 | [APPv2: Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and Hull Pressure](https://arxiv.org/abs/2612.11789v1) | 2612.11789v1 | 9 |
 | 2026-11-21 | [NAT: Scaling Causal Neural Action Tokenizers Across Embodiments](https://arxiv.org/abs/2611.28873v1) | 2611.28873v1 | 10 |
+| 2026-11-21 | [fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija](https://arxiv.org/abs/2612.11785v1) | 2612.11785v1 | 8 |
 | 2026-11-20 | [How Many Bytes Has a BPE Model Seen? Estimating Byte-Token Exposure in Pretraining from Corpus Statistics and Embedding Norms](https://arxiv.org/abs/2611.27506v1) | 2611.27506v1 | 10 |
 | 2026-11-20 | [Alignment without Transfer: Tokenization Impacts Cross-lingual Representations during Multilingual Language Model Pretraining](https://arxiv.org/abs/2611.27491v1) | 2611.27491v1 | 12 |
 | 2026-11-20 | [How Far Does Lossless Re-tokenization Move an RLVR Update?](https://arxiv.org/abs/2611.27083v1) | 2611.27083v1 | 6 |
@@ -91,6 +97,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-18 | [SIGNTOK: A Text-Aligned Continuous Pose Tokenizer for Sign Language Generation](https://arxiv.org/abs/2611.23944v1) | 2611.23944v1 | 6 |
 | 2026-11-18 | [SIGNTOK: A Text-Aligned Continuous Pose Tokenizer for Sign Language Generation](https://arxiv.org/abs/2611.23944v2) | 2611.23944v2 | 6 |
 | 2026-11-17 | [BiCAT: Bimanual Coordination Action Tokenization](https://arxiv.org/abs/2611.23499v1) | 2611.23499v1 | 10 |
+| 2026-11-17 | [The block-level entropy production of language models: tokenization dependence and a comparison with masked diffusion models](https://arxiv.org/abs/2611.23049v4) | 2611.23049v4 | 6 |
 | 2026-11-15 | [FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages](https://arxiv.org/abs/2611.20216v1) | 2611.20216v1 | 18 |
 | 2026-11-15 | [A Corpus-Driven SentencePiece Unigram Tokenizer for Sindhi: Design and Benchmark Against Fourteen Existing Tokenizers](https://arxiv.org/abs/2611.20126v1) | 2611.20126v1 | 8 |
 | 2026-11-15 | [The Vocabulary Tax: Safely Trimming Unused Tokens from LLMs for On-Device Use](https://arxiv.org/abs/2611.19913v1) | 2611.19913v1 | 10 |
@@ -114,6 +121,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-10 | [What Do Tokenizer Comparisons Measure? Disentangling Granularity, Root Assignment, and Word-Level Readout across Amharic and Hausa](https://arxiv.org/abs/2611.14818v1) | 2611.14818v1 | 8 |
 | 2026-11-10 | [One Byte, One Token: Byteifying a 27B Hybrid-Attention LLM with Self-Generated Data](https://arxiv.org/abs/2611.13607v2) | 2611.13607v2 | 16 |
 | 2026-11-10 | [ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models](https://arxiv.org/abs/2611.14035v2) | 2611.14035v2 | 7 |
+| 2026-11-10 | [ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models](https://arxiv.org/abs/2611.14035v3) | 2611.14035v3 | 7 |
 | 2026-11-09 | [Adapting Small Language Models to Romanized Nepali: Tokenizer Fertility, Reference Likelihood, and Generation Metrics](https://arxiv.org/abs/2611.12628v1) | 2611.12628v1 | 6 |
 | 2026-11-09 | [Phrase-Level Speculative Decoding on a Frozen Target](https://arxiv.org/abs/2611.12464v1) | 2611.12464v1 | 8 |
 | 2026-11-09 | [dNaViT: Discrete Codes are General-Purpose Visual Representations](https://arxiv.org/abs/2611.12426v1) | 2611.12426v1 | 6 |

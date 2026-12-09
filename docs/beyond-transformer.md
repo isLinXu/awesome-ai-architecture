@@ -37,8 +37,10 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-08 | [MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks](https://arxiv.org/abs/2612.13492v1) | 2612.13492v1 | 6 |
 | 2026-12-07 | [Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers](https://arxiv.org/abs/2612.11251v1) | 2612.11251v1 | 6 |
 | 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v1) | 2612.10663v1 | 6 |
+| 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v2) | 2612.10663v2 | 6 |
 | 2026-12-06 | [Center-Based Predictive Information for Pruning and Explainability of Mamba-Based EEG Classifiers: A Case Study on Depression Detection](https://arxiv.org/abs/2612.10062v1) | 2612.10062v1 | 6 |
 | 2026-12-06 | [DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration](https://arxiv.org/abs/2612.09680v1) | 2612.09680v1 | 6 |
 | 2026-12-05 | [Region-aware Hilbert-ordered Vision Mamba for radiology report generation](https://arxiv.org/abs/2612.08974v1) | 2612.08974v1 | 6 |

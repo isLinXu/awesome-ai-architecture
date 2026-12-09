@@ -129061,6 +129061,264 @@
       "category": "compression",
       "published": "2026-11-21",
       "score": 12
+    },
+    "2612.12722v1": {
+      "title": "A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs",
+      "category": "attention-variants",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.12939v1": {
+      "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.12344v1": {
+      "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation",
+      "category": "efficient-attention",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.13092v1": {
+      "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+      "category": "position-normalization",
+      "published": "2026-12-08",
+      "score": 7
+    },
+    "2612.13265v1": {
+      "title": "How Predictable Is Expert Routing in MoE Models?",
+      "category": "ffn-moe",
+      "published": "2026-12-08",
+      "score": 13
+    },
+    "2612.12992v1": {
+      "title": "FacetMoE: Rethinking MoE Training for Fine-Grained Experts",
+      "category": "ffn-moe",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.12529v1": {
+      "title": "Do Mixture-of-Experts Transformers Repair Routing Errors?",
+      "category": "ffn-moe",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.12477v1": {
+      "title": "DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection",
+      "category": "ffn-moe",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.12350v1": {
+      "title": "Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing",
+      "category": "ffn-moe",
+      "published": "2026-12-08",
+      "score": 10
+    },
+    "2612.12042v1": {
+      "title": "Three Million Models Are Not Three Million Compilation Problems",
+      "category": "ffn-moe",
+      "published": "2026-12-07",
+      "score": 8
+    },
+    "2612.13492v1": {
+      "title": "MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks",
+      "category": "beyond-transformer",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.10663v2": {
+      "title": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+      "category": "beyond-transformer",
+      "published": "2026-12-07",
+      "score": 6
+    },
+    "2611.20003v2": {
+      "title": "LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports",
+      "category": "landmark-models",
+      "published": "2026-11-15",
+      "score": 8
+    },
+    "2612.12935v1": {
+      "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+      "category": "tokenization",
+      "published": "2026-12-08",
+      "score": 16
+    },
+    "2612.12440v1": {
+      "title": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions",
+      "category": "tokenization",
+      "published": "2026-12-08",
+      "score": 10
+    },
+    "2612.12185v1": {
+      "title": "Tokenized Neural Fields: Structured Representations of Continuous Signals",
+      "category": "tokenization",
+      "published": "2026-12-07",
+      "score": 6
+    },
+    "2611.38036v2": {
+      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "category": "tokenization",
+      "published": "2026-11-25",
+      "score": 8
+    },
+    "2612.11789v1": {
+      "title": "APPv2: Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and Hull Pressure",
+      "category": "tokenization",
+      "published": "2026-11-22",
+      "score": 9
+    },
+    "2612.11785v1": {
+      "title": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+      "category": "tokenization",
+      "published": "2026-11-21",
+      "score": 8
+    },
+    "2611.23049v4": {
+      "title": "The block-level entropy production of language models: tokenization dependence and a comparison with masked diffusion models",
+      "category": "tokenization",
+      "published": "2026-11-17",
+      "score": 6
+    },
+    "2611.14035v3": {
+      "title": "ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models",
+      "category": "tokenization",
+      "published": "2026-11-10",
+      "score": 7
+    },
+    "2612.13412v1": {
+      "title": "Order, Exposure, or Support? Disentangling Curriculum Effects on Grokking",
+      "category": "optimizers",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.13175v1": {
+      "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+      "category": "optimizers",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.12284v1": {
+      "title": "The Nature of Optimization in Deep Learning",
+      "category": "optimizers",
+      "published": "2026-12-08",
+      "score": 9
+    },
+    "2612.03706v2": {
+      "title": "MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost",
+      "category": "optimizers",
+      "published": "2026-12-02",
+      "score": 7
+    },
+    "2612.13625v1": {
+      "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.13444v1": {
+      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 7
+    },
+    "2612.13263v1": {
+      "title": "VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.12981v1": {
+      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.12977v1": {
+      "title": "A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 15
+    },
+    "2612.12957v1": {
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 9
+    },
+    "2612.12635v1": {
+      "title": "Quantized Models That Think Too Long: A Think-Budget Remedy for Speedup Dilution",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 9
+    },
+    "2612.12571v1": {
+      "title": "Query-Aware Layer Pruning for On-Device Video VLMs",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 9
+    },
+    "2612.12523v1": {
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 10
+    },
+    "2612.12491v1": {
+      "title": "Shortening Reasoning Traces in Quantized Models via Risk-Adaptive Probe Scheduling",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.12385v1": {
+      "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 10
+    },
+    "2612.12340v1": {
+      "title": "Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.12081v1": {
+      "title": "Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100",
+      "category": "compression",
+      "published": "2026-12-07",
+      "score": 7
+    },
+    "2612.12060v1": {
+      "title": "CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation",
+      "category": "compression",
+      "published": "2026-12-07",
+      "score": 11
+    },
+    "2612.11997v1": {
+      "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
+      "category": "compression",
+      "published": "2026-12-07",
+      "score": 15
+    },
+    "2612.11878v1": {
+      "title": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
+      "category": "compression",
+      "published": "2026-12-07",
+      "score": 7
+    },
+    "2612.10436v2": {
+      "title": "Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults",
+      "category": "compression",
+      "published": "2026-12-07",
+      "score": 6
+    },
+    "2612.08575v2": {
+      "title": "Evaluating and Controlling Query-Encoder Updates for a Fixed Image Index",
+      "category": "compression",
+      "published": "2026-12-05",
+      "score": 7
     }
   }
 }

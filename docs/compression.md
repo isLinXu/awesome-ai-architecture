@@ -28,6 +28,18 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-08 | [FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning](https://arxiv.org/abs/2612.13625v1) | 2612.13625v1 | 8 |
+| 2026-12-08 | [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](https://arxiv.org/abs/2612.13444v1) | 2612.13444v1 | 7 |
+| 2026-12-08 | [VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits](https://arxiv.org/abs/2612.13263v1) | 2612.13263v1 | 8 |
+| 2026-12-08 | [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981v1) | 2612.12981v1 | 6 |
+| 2026-12-08 | [A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing](https://arxiv.org/abs/2612.12977v1) | 2612.12977v1 | 15 |
+| 2026-12-08 | [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](https://arxiv.org/abs/2612.12957v1) | 2612.12957v1 | 9 |
+| 2026-12-08 | [Quantized Models That Think Too Long: A Think-Budget Remedy for Speedup Dilution](https://arxiv.org/abs/2612.12635v1) | 2612.12635v1 | 9 |
+| 2026-12-08 | [Query-Aware Layer Pruning for On-Device Video VLMs](https://arxiv.org/abs/2612.12571v1) | 2612.12571v1 | 9 |
+| 2026-12-08 | [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523v1) | 2612.12523v1 | 10 |
+| 2026-12-08 | [Shortening Reasoning Traces in Quantized Models via Risk-Adaptive Probe Scheduling](https://arxiv.org/abs/2612.12491v1) | 2612.12491v1 | 6 |
+| 2026-12-08 | [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385v1) | 2612.12385v1 | 10 |
+| 2026-12-08 | [Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning](https://arxiv.org/abs/2612.12340v1) | 2612.12340v1 | 8 |
 | 2026-12-07 | [Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs](https://arxiv.org/abs/2612.11430v1) | 2612.11430v1 | 12 |
 | 2026-12-07 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281v1) | 2612.11281v1 | 26 |
 | 2026-12-07 | [Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators](https://arxiv.org/abs/2612.10893v1) | 2612.10893v1 | 14 |
@@ -41,6 +53,11 @@
 | 2026-12-07 | [GRGreP: Pruning Gene Modification Strategies for Growth-Coupled Production via Tseitin Transformation and Rank-Guided Greedy Search](https://arxiv.org/abs/2612.10363v1) | 2612.10363v1 | 6 |
 | 2026-12-07 | [How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning](https://arxiv.org/abs/2612.10361v1) | 2612.10361v1 | 6 |
 | 2026-12-07 | [Compressed Yet More Agreeable? Evaluating and Understanding Impact of Quantization on Sycophancy in Large Language Models](https://arxiv.org/abs/2612.10185v1) | 2612.10185v1 | 11 |
+| 2026-12-07 | [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](https://arxiv.org/abs/2612.12081v1) | 2612.12081v1 | 7 |
+| 2026-12-07 | [CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation](https://arxiv.org/abs/2612.12060v1) | 2612.12060v1 | 11 |
+| 2026-12-07 | [How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination](https://arxiv.org/abs/2612.11997v1) | 2612.11997v1 | 15 |
+| 2026-12-07 | [PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks](https://arxiv.org/abs/2612.11878v1) | 2612.11878v1 | 7 |
+| 2026-12-07 | [Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults](https://arxiv.org/abs/2612.10436v2) | 2612.10436v2 | 6 |
 | 2026-12-06 | [GALA: Global Amortized Latent Attention for KV Cache Compression](https://arxiv.org/abs/2612.10105v1) | 2612.10105v1 | 7 |
 | 2026-12-06 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](https://arxiv.org/abs/2612.10086v1) | 2612.10086v1 | 6 |
 | 2026-12-06 | [Multiplicative decomposition theorem via deformation quantizations](https://arxiv.org/abs/2612.10076v1) | 2612.10076v1 | 6 |
@@ -56,6 +73,7 @@
 | 2026-12-05 | [SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.08880v1) | 2612.08880v1 | 6 |
 | 2026-12-05 | [Narrowing LLM Capabilities: Principles, Trade-Offs and Safety](https://arxiv.org/abs/2612.08716v1) | 2612.08716v1 | 7 |
 | 2026-12-05 | [DiSteal: Evaluating Unauthorised Distillation and Its Defences](https://arxiv.org/abs/2612.08698v1) | 2612.08698v1 | 10 |
+| 2026-12-05 | [Evaluating and Controlling Query-Encoder Updates for a Fixed Image Index](https://arxiv.org/abs/2612.08575v2) | 2612.08575v2 | 7 |
 | 2026-12-04 | [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](https://arxiv.org/abs/2612.07885v1) | 2612.07885v1 | 14 |
 | 2026-12-04 | [Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization](https://arxiv.org/abs/2612.07670v1) | 2612.07670v1 | 7 |
 | 2026-12-04 | [Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64](https://arxiv.org/abs/2612.07540v1) | 2612.07540v1 | 13 |
