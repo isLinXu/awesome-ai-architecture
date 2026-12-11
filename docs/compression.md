@@ -28,6 +28,33 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-10 | [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](https://arxiv.org/abs/2612.17189v1) | 2612.17189v1 | 6 |
+| 2026-12-10 | [Gabor transform on the two-sphere: covariant positive quantization and optimal windows](https://arxiv.org/abs/2612.17140v1) | 2612.17140v1 | 6 |
+| 2026-12-10 | [Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors](https://arxiv.org/abs/2612.16873v1) | 2612.16873v1 | 7 |
+| 2026-12-10 | [Failure Channel Exclusion is All Network Pruning Methods Need](https://arxiv.org/abs/2612.16624v1) | 2612.16624v1 | 6 |
+| 2026-12-10 | [Modular quantization, Floquet CFT and gravity in (A)dS](https://arxiv.org/abs/2612.16545v1) | 2612.16545v1 | 7 |
+| 2026-12-10 | [Outlier-Preserved Quantization for Speculative Decoding](https://arxiv.org/abs/2612.16478v1) | 2612.16478v1 | 6 |
+| 2026-12-10 | [Accurate Rounding Needn't Be Slow: FastRound for Post-Training Quantization of Vision Transformers](https://arxiv.org/abs/2612.16476v1) | 2612.16476v1 | 15 |
+| 2026-12-10 | [Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](https://arxiv.org/abs/2612.16389v1) | 2612.16389v1 | 8 |
+| 2026-12-10 | [Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference](https://arxiv.org/abs/2612.16326v1) | 2612.16326v1 | 10 |
+| 2026-12-10 | [ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference](https://arxiv.org/abs/2612.16186v1) | 2612.16186v1 | 8 |
+| 2026-12-10 | [Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation](https://arxiv.org/abs/2612.15967v1) | 2612.15967v1 | 10 |
+| 2026-12-10 | [LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine](https://arxiv.org/abs/2612.15928v1) | 2612.15928v1 | 7 |
+| 2026-12-09 | [Latent Quantization and Entropy Coding for CSI Feedback in Time-Varying Massive MIMO](https://arxiv.org/abs/2612.15879v1) | 2612.15879v1 | 16 |
+| 2026-12-09 | [Healing Unlocks Deep Cross-Layer KV Cache Compression](https://arxiv.org/abs/2612.15818v1) | 2612.15818v1 | 7 |
+| 2026-12-09 | [SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation](https://arxiv.org/abs/2612.15740v1) | 2612.15740v1 | 7 |
+| 2026-12-09 | [Flux quantization of multiple M5 branes](https://arxiv.org/abs/2612.15657v1) | 2612.15657v1 | 6 |
+| 2026-12-09 | [Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://arxiv.org/abs/2612.15426v1) | 2612.15426v1 | 6 |
+| 2026-12-09 | [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](https://arxiv.org/abs/2612.15379v1) | 2612.15379v1 | 11 |
+| 2026-12-09 | [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336v1) | 2612.15336v1 | 7 |
+| 2026-12-09 | [Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?](https://arxiv.org/abs/2612.15303v1) | 2612.15303v1 | 12 |
+| 2026-12-09 | [CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning](https://arxiv.org/abs/2612.14972v2) | 2612.14972v2 | 9 |
+| 2026-12-09 | [Lock the Start, Soften the Rest: Split-Position Knowledge Distillation for Input-Free Continual Learning](https://arxiv.org/abs/2612.14931v1) | 2612.14931v1 | 10 |
+| 2026-12-09 | [Armint: Efficient INT8 Transformer Training on LineShine's Many-Core Armv9 CPUs](https://arxiv.org/abs/2612.14517v1) | 2612.14517v1 | 10 |
+| 2026-12-09 | [REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models](https://arxiv.org/abs/2612.14464v1) | 2612.14464v1 | 6 |
+| 2026-12-09 | [CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation](https://arxiv.org/abs/2612.14442v1) | 2612.14442v1 | 10 |
+| 2026-12-09 | [Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization](https://arxiv.org/abs/2612.14305v1) | 2612.14305v1 | 8 |
+| 2026-12-09 | [AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference](https://arxiv.org/abs/2612.14279v1) | 2612.14279v1 | 7 |
 | 2026-12-08 | [FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning](https://arxiv.org/abs/2612.13625v1) | 2612.13625v1 | 8 |
 | 2026-12-08 | [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](https://arxiv.org/abs/2612.13444v1) | 2612.13444v1 | 7 |
 | 2026-12-08 | [VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits](https://arxiv.org/abs/2612.13263v1) | 2612.13263v1 | 8 |
@@ -40,6 +67,8 @@
 | 2026-12-08 | [Shortening Reasoning Traces in Quantized Models via Risk-Adaptive Probe Scheduling](https://arxiv.org/abs/2612.12491v1) | 2612.12491v1 | 6 |
 | 2026-12-08 | [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385v1) | 2612.12385v1 | 10 |
 | 2026-12-08 | [Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning](https://arxiv.org/abs/2612.12340v1) | 2612.12340v1 | 8 |
+| 2026-12-08 | [Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations](https://arxiv.org/abs/2612.14033v2) | 2612.14033v2 | 11 |
+| 2026-12-08 | [Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models](https://arxiv.org/abs/2612.13983v1) | 2612.13983v1 | 8 |
 | 2026-12-07 | [Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs](https://arxiv.org/abs/2612.11430v1) | 2612.11430v1 | 12 |
 | 2026-12-07 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281v1) | 2612.11281v1 | 26 |
 | 2026-12-07 | [Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators](https://arxiv.org/abs/2612.10893v1) | 2612.10893v1 | 14 |
@@ -84,6 +113,7 @@
 | 2026-12-04 | [Strict quantizations from deformations of operator algebras](https://arxiv.org/abs/2612.06680v1) | 2612.06680v1 | 6 |
 | 2026-12-04 | [Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization](https://arxiv.org/abs/2612.06673v1) | 2612.06673v1 | 6 |
 | 2026-12-04 | [When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation](https://arxiv.org/abs/2612.08185v1) | 2612.08185v1 | 10 |
+| 2026-12-04 | [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](https://arxiv.org/abs/2612.07885v2) | 2612.07885v2 | 14 |
 | 2026-12-03 | [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](https://arxiv.org/abs/2612.04850v1) | 2612.04850v1 | 10 |
 | 2026-12-03 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304v1) | 2612.06304v1 | 7 |
 | 2026-12-03 | [Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs](https://arxiv.org/abs/2612.06203v1) | 2612.06203v1 | 7 |
@@ -99,6 +129,7 @@
 | 2026-12-03 | [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518v1) | 2612.06518v1 | 6 |
 | 2026-12-03 | [E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search](https://arxiv.org/abs/2612.06162v2) | 2612.06162v2 | 7 |
 | 2026-12-03 | [RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs](https://arxiv.org/abs/2612.06109v2) | 2612.06109v2 | 6 |
+| 2026-12-03 | [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](https://arxiv.org/abs/2612.04850v2) | 2612.04850v2 | 10 |
 | 2026-12-02 | [Toward Klein-Gordon Quantization in Teleparallel Gravity with a Coframe-Spin-Connection Pair](https://arxiv.org/abs/2612.04636v1) | 2612.04636v1 | 6 |
 | 2026-12-02 | [FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration](https://arxiv.org/abs/2612.04332v1) | 2612.04332v1 | 7 |
 | 2026-12-02 | [Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization](https://arxiv.org/abs/2612.04275v1) | 2612.04275v1 | 6 |
@@ -233,6 +264,7 @@
 | 2026-11-25 | [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924v2) | 2611.34924v2 | 6 |
 | 2026-11-25 | [Real-Time Hybrid Performance-MIDI-to-Score Transcription with Offline-to-Online Knowledge Distillation](https://arxiv.org/abs/2611.38049v1) | 2611.38049v1 | 10 |
 | 2026-11-25 | [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924v3) | 2611.34924v3 | 6 |
+| 2026-11-25 | [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924v4) | 2611.34924v4 | 6 |
 | 2026-11-24 | [Shifter Quantization: Compact Representations for Native Integer Computation](https://arxiv.org/abs/2611.33080v1) | 2611.33080v1 | 18 |
 | 2026-11-24 | [Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?](https://arxiv.org/abs/2611.33031v1) | 2611.33031v1 | 10 |
 | 2026-11-24 | [MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions](https://arxiv.org/abs/2611.32873v1) | 2611.32873v1 | 15 |

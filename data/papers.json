@@ -129319,6 +129319,540 @@
       "category": "compression",
       "published": "2026-12-05",
       "score": 7
+    },
+    "2611.39694v2": {
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "category": "attention-variants",
+      "published": "2026-11-29",
+      "score": 7
+    },
+    "2612.16864v1": {
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-10",
+      "score": 10
+    },
+    "2612.16349v1": {
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "category": "efficient-attention",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.16070v1": {
+      "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+      "category": "efficient-attention",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.16055v1": {
+      "title": "CanonSparse: Replaying Sparse Computation Patterns for Efficient Long-Context Reinforcement Learning",
+      "category": "efficient-attention",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.15731v1": {
+      "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+      "category": "efficient-attention",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.15728v1": {
+      "title": "SparseHBF: Efficient KV Management for Native Sparse Attention on High-Bandwidth Flash",
+      "category": "efficient-attention",
+      "published": "2026-12-09",
+      "score": 14
+    },
+    "2612.15197v1": {
+      "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
+      "category": "efficient-attention",
+      "published": "2026-12-09",
+      "score": 10
+    },
+    "2612.14543v1": {
+      "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+      "category": "efficient-attention",
+      "published": "2026-12-09",
+      "score": 9
+    },
+    "2612.14422v1": {
+      "title": "Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration",
+      "category": "efficient-attention",
+      "published": "2026-12-09",
+      "score": 12
+    },
+    "2612.14231v1": {
+      "title": "QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation",
+      "category": "efficient-attention",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.13790v1": {
+      "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+      "category": "efficient-attention",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.13771v1": {
+      "title": "Async Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-03",
+      "score": 10
+    },
+    "2612.05921v2": {
+      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "category": "efficient-attention",
+      "published": "2026-12-03",
+      "score": 12
+    },
+    "2612.05460v2": {
+      "title": "Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling",
+      "category": "efficient-attention",
+      "published": "2026-12-03",
+      "score": 7
+    },
+    "2611.33691v2": {
+      "title": "L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention",
+      "category": "efficient-attention",
+      "published": "2026-11-25",
+      "score": 7
+    },
+    "2612.15158v1": {
+      "title": "RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing",
+      "category": "position-normalization",
+      "published": "2026-12-09",
+      "score": 12
+    },
+    "2612.14880v1": {
+      "title": "Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model",
+      "category": "position-normalization",
+      "published": "2026-12-09",
+      "score": 8
+    },
+    "2612.14777v1": {
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "category": "position-normalization",
+      "published": "2026-12-09",
+      "score": 10
+    },
+    "2612.16587v1": {
+      "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+      "category": "ffn-moe",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2612.16088v1": {
+      "title": "Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference",
+      "category": "ffn-moe",
+      "published": "2026-12-10",
+      "score": 10
+    },
+    "2612.15161v1": {
+      "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
+      "category": "ffn-moe",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.14224v1": {
+      "title": "Is Bias-Free Architecture Really Free?",
+      "category": "ffn-moe",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.05919v2": {
+      "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+      "category": "ffn-moe",
+      "published": "2026-12-03",
+      "score": 10
+    },
+    "2612.15938v1": {
+      "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-10",
+      "score": 18
+    },
+    "2612.15153v1": {
+      "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
+      "category": "beyond-transformer",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.14907v1": {
+      "title": "RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation",
+      "category": "beyond-transformer",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.14895v1": {
+      "title": "BeamMamba: Multi-Scale State Space Modeling for Efficient Wi-Fi Beamforming Feedback Classification",
+      "category": "beyond-transformer",
+      "published": "2026-12-09",
+      "score": 18
+    },
+    "2612.14817v1": {
+      "title": "SRNLJSCC: Adaptive Deep Joint Source-Channel Coding with Self-Referential Nested Learning",
+      "category": "beyond-transformer",
+      "published": "2026-12-09",
+      "score": 8
+    },
+    "2612.14177v1": {
+      "title": "Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell",
+      "category": "beyond-transformer",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.10663v3": {
+      "title": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+      "category": "beyond-transformer",
+      "published": "2026-12-07",
+      "score": 6
+    },
+    "2612.16153v1": {
+      "title": "Scaling laws are not universal for glucose foundation models",
+      "category": "landmark-models",
+      "published": "2026-12-10",
+      "score": 12
+    },
+    "2611.34575v2": {
+      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+      "category": "landmark-models",
+      "published": "2026-11-25",
+      "score": 9
+    },
+    "2612.17316v1": {
+      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+      "category": "tokenization",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2612.16905v1": {
+      "title": "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization",
+      "category": "tokenization",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2612.16900v1": {
+      "title": "From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC",
+      "category": "tokenization",
+      "published": "2026-12-10",
+      "score": 10
+    },
+    "2612.16676v1": {
+      "title": "TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting",
+      "category": "tokenization",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.14240v1": {
+      "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+      "category": "tokenization",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.14019v1": {
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+      "category": "tokenization",
+      "published": "2026-12-08",
+      "score": 6
+    },
+    "2612.13913v1": {
+      "title": "High-Fertility Languages Reason in Compressed, Load-Bearing Chains",
+      "category": "tokenization",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.17260v1": {
+      "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 12
+    },
+    "2612.17227v1": {
+      "title": "The numerical optimizer's ADAM",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.16785v1": {
+      "title": "Optimizer State as Implicit Protection Against Catastrophic Forgetting",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 15
+    },
+    "2612.16710v1": {
+      "title": "Marc: Compressing Residuals While Preserving Weighted Residual Energy",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 10
+    },
+    "2612.16354v1": {
+      "title": "HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.16121v1": {
+      "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 11
+    },
+    "2612.15946v1": {
+      "title": "Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.15448v1": {
+      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "category": "optimizers",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.15387v1": {
+      "title": "Unlocking Pretrained Optimizers for Constrained Black-Box Optimization",
+      "category": "optimizers",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.14865v1": {
+      "title": "VFA: Variance-Feedback Accelerator",
+      "category": "optimizers",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.14697v1": {
+      "title": "Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework",
+      "category": "optimizers",
+      "published": "2026-12-09",
+      "score": 8
+    },
+    "2612.14387v1": {
+      "title": "The Implicit Bias of Normalized Momentum Mirror Descent for Separable Linear Classification",
+      "category": "optimizers",
+      "published": "2026-12-09",
+      "score": 12
+    },
+    "2612.14341v1": {
+      "title": "Minimax Optimal Coherent Imaging via Preconditioned Gradient Descent",
+      "category": "optimizers",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.14041v2": {
+      "title": "FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation",
+      "category": "optimizers",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.14031v1": {
+      "title": "Gradient Descent Convergence and Second-Order Analysis of the Sliced-Wasserstein Distance",
+      "category": "optimizers",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.12284v3": {
+      "title": "The Nature of Optimization in Deep Learning",
+      "category": "optimizers",
+      "published": "2026-12-08",
+      "score": 9
+    },
+    "2611.39391v2": {
+      "title": "Neural Differential Flatness with Learned Inverse Mappings for Feasible Trajectory Optimization",
+      "category": "optimizers",
+      "published": "2026-11-29",
+      "score": 6
+    },
+    "2612.17189v1": {
+      "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.17140v1": {
+      "title": "Gabor transform on the two-sphere: covariant positive quantization and optimal windows",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.16873v1": {
+      "title": "Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.16624v1": {
+      "title": "Failure Channel Exclusion is All Network Pruning Methods Need",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.16545v1": {
+      "title": "Modular quantization, Floquet CFT and gravity in (A)dS",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.16478v1": {
+      "title": "Outlier-Preserved Quantization for Speculative Decoding",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.16476v1": {
+      "title": "Accurate Rounding Needn't Be Slow: FastRound for Post-Training Quantization of Vision Transformers",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 15
+    },
+    "2612.16389v1": {
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2612.16326v1": {
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 10
+    },
+    "2612.16186v1": {
+      "title": "ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2612.15967v1": {
+      "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 10
+    },
+    "2612.15928v1": {
+      "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.15879v1": {
+      "title": "Latent Quantization and Entropy Coding for CSI Feedback in Time-Varying Massive MIMO",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 16
+    },
+    "2612.15818v1": {
+      "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.15740v1": {
+      "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.15657v1": {
+      "title": "Flux quantization of multiple M5 branes",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.15426v1": {
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.15379v1": {
+      "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 11
+    },
+    "2612.15336v1": {
+      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.15303v1": {
+      "title": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 12
+    },
+    "2612.14972v2": {
+      "title": "CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 9
+    },
+    "2612.14931v1": {
+      "title": "Lock the Start, Soften the Rest: Split-Position Knowledge Distillation for Input-Free Continual Learning",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 10
+    },
+    "2612.14517v1": {
+      "title": "Armint: Efficient INT8 Transformer Training on LineShine's Many-Core Armv9 CPUs",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 10
+    },
+    "2612.14464v1": {
+      "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.14442v1": {
+      "title": "CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 10
+    },
+    "2612.14305v1": {
+      "title": "Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 8
+    },
+    "2612.14279v1": {
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.14033v2": {
+      "title": "Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 11
+    },
+    "2612.13983v1": {
+      "title": "Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models",
+      "category": "compression",
+      "published": "2026-12-08",
+      "score": 8
+    },
+    "2612.07885v2": {
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "category": "compression",
+      "published": "2026-12-04",
+      "score": 14
+    },
+    "2612.04850v2": {
+      "title": "CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization",
+      "category": "compression",
+      "published": "2026-12-03",
+      "score": 10
+    },
+    "2611.34924v4": {
+      "title": "An algebraic quantization of gravity from the null cone",
+      "category": "compression",
+      "published": "2026-11-25",
+      "score": 6
     }
   }
 }

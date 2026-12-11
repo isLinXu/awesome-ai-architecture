@@ -30,6 +30,10 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-10 | [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](https://arxiv.org/abs/2612.16587v1) | 2612.16587v1 | 8 |
+| 2026-12-10 | [Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](https://arxiv.org/abs/2612.16088v1) | 2612.16088v1 | 10 |
+| 2026-12-09 | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161v1) | 2612.15161v1 | 6 |
+| 2026-12-09 | [Is Bias-Free Architecture Really Free?](https://arxiv.org/abs/2612.14224v1) | 2612.14224v1 | 6 |
 | 2026-12-08 | [How Predictable Is Expert Routing in MoE Models?](https://arxiv.org/abs/2612.13265v1) | 2612.13265v1 | 13 |
 | 2026-12-08 | [FacetMoE: Rethinking MoE Training for Fine-Grained Experts](https://arxiv.org/abs/2612.12992v1) | 2612.12992v1 | 6 |
 | 2026-12-08 | [Do Mixture-of-Experts Transformers Repair Routing Errors?](https://arxiv.org/abs/2612.12529v1) | 2612.12529v1 | 8 |
@@ -60,6 +64,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-12-03 | [Generative Multi-Label Image Classification Using a Fixed-Routing Mixture of Experts](https://arxiv.org/abs/2612.05171v1) | 2612.05171v1 | 12 |
 | 2026-12-03 | [Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts](https://arxiv.org/abs/2612.06549v1) | 2612.06549v1 | 7 |
 | 2026-12-03 | [Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference](https://arxiv.org/abs/2612.06435v1) | 2612.06435v1 | 8 |
+| 2026-12-03 | [On the role of Learning Rate in a Mixture-of-Experts ResNets](https://arxiv.org/abs/2612.05919v2) | 2612.05919v2 | 10 |
 | 2026-12-02 | [Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights](https://arxiv.org/abs/2612.04520v1) | 2612.04520v1 | 6 |
 | 2026-12-02 | [HealthRouter: Routing Each Image to the Right Collection of Expert Models](https://arxiv.org/abs/2612.03678v1) | 2612.03678v1 | 7 |
 | 2026-12-02 | [Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay](https://arxiv.org/abs/2612.03361v1) | 2612.03361v1 | 8 |

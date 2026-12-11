@@ -29,9 +29,25 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-10 | [PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training](https://arxiv.org/abs/2612.17260v1) | 2612.17260v1 | 12 |
+| 2026-12-10 | [The numerical optimizer's ADAM](https://arxiv.org/abs/2612.17227v1) | 2612.17227v1 | 7 |
+| 2026-12-10 | [Optimizer State as Implicit Protection Against Catastrophic Forgetting](https://arxiv.org/abs/2612.16785v1) | 2612.16785v1 | 15 |
+| 2026-12-10 | [Marc: Compressing Residuals While Preserving Weighted Residual Energy](https://arxiv.org/abs/2612.16710v1) | 2612.16710v1 | 10 |
+| 2026-12-10 | [HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates](https://arxiv.org/abs/2612.16354v1) | 2612.16354v1 | 7 |
+| 2026-12-10 | [Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective](https://arxiv.org/abs/2612.16121v1) | 2612.16121v1 | 11 |
+| 2026-12-10 | [Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method](https://arxiv.org/abs/2612.15946v1) | 2612.15946v1 | 6 |
+| 2026-12-09 | [Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization](https://arxiv.org/abs/2612.15448v1) | 2612.15448v1 | 7 |
+| 2026-12-09 | [Unlocking Pretrained Optimizers for Constrained Black-Box Optimization](https://arxiv.org/abs/2612.15387v1) | 2612.15387v1 | 6 |
+| 2026-12-09 | [VFA: Variance-Feedback Accelerator](https://arxiv.org/abs/2612.14865v1) | 2612.14865v1 | 7 |
+| 2026-12-09 | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](https://arxiv.org/abs/2612.14697v1) | 2612.14697v1 | 8 |
+| 2026-12-09 | [The Implicit Bias of Normalized Momentum Mirror Descent for Separable Linear Classification](https://arxiv.org/abs/2612.14387v1) | 2612.14387v1 | 12 |
+| 2026-12-09 | [Minimax Optimal Coherent Imaging via Preconditioned Gradient Descent](https://arxiv.org/abs/2612.14341v1) | 2612.14341v1 | 6 |
 | 2026-12-08 | [Order, Exposure, or Support? Disentangling Curriculum Effects on Grokking](https://arxiv.org/abs/2612.13412v1) | 2612.13412v1 | 8 |
 | 2026-12-08 | [From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks](https://arxiv.org/abs/2612.13175v1) | 2612.13175v1 | 6 |
 | 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v1) | 2612.12284v1 | 9 |
+| 2026-12-08 | [FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation](https://arxiv.org/abs/2612.14041v2) | 2612.14041v2 | 8 |
+| 2026-12-08 | [Gradient Descent Convergence and Second-Order Analysis of the Sliced-Wasserstein Distance](https://arxiv.org/abs/2612.14031v1) | 2612.14031v1 | 8 |
+| 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v3) | 2612.12284v3 | 9 |
 | 2026-12-07 | [Correcting AdamW Momentum with Feed-Forward Output Displacements](https://arxiv.org/abs/2612.11502v1) | 2612.11502v1 | 8 |
 | 2026-12-07 | [Directional Rank Conditions and Multiplier-Independent Second-Order Optimality in Nonlinear Programming](https://arxiv.org/abs/2612.11373v1) | 2612.11373v1 | 6 |
 | 2026-12-07 | [Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR](https://arxiv.org/abs/2612.11064v1) | 2612.11064v1 | 7 |
@@ -70,6 +86,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-11-30 | [Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold](https://arxiv.org/abs/2612.00236v1) | 2612.00236v1 | 8 |
 | 2026-11-29 | [A Primer on Matrix Subspace Optimization](https://arxiv.org/abs/2611.39535v1) | 2611.39535v1 | 9 |
 | 2026-11-29 | [Neural Differential Flatness with Learned Inverse Mappings for Feasible Trajectory Optimization](https://arxiv.org/abs/2611.39391v1) | 2611.39391v1 | 6 |
+| 2026-11-29 | [Neural Differential Flatness with Learned Inverse Mappings for Feasible Trajectory Optimization](https://arxiv.org/abs/2611.39391v2) | 2611.39391v2 | 6 |
 | 2026-11-28 | [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](https://arxiv.org/abs/2611.38614v1) | 2611.38614v1 | 6 |
 | 2026-11-28 | [Nonlocal Mean-Field Control and Layer-Decoupled Training for Transformers](https://arxiv.org/abs/2611.38475v1) | 2611.38475v1 | 6 |
 | 2026-11-28 | [SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting](https://arxiv.org/abs/2611.38391v1) | 2611.38391v1 | 7 |

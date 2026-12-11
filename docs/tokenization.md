@@ -25,8 +25,15 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-10 | [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](https://arxiv.org/abs/2612.17316v1) | 2612.17316v1 | 8 |
+| 2026-12-10 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905v1) | 2612.16905v1 | 8 |
+| 2026-12-10 | [From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC](https://arxiv.org/abs/2612.16900v1) | 2612.16900v1 | 10 |
+| 2026-12-10 | [TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting](https://arxiv.org/abs/2612.16676v1) | 2612.16676v1 | 6 |
+| 2026-12-09 | [SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale](https://arxiv.org/abs/2612.14240v1) | 2612.14240v1 | 6 |
 | 2026-12-08 | [Syllable-based Tokenization Improves Robustness for Atypical Speech](https://arxiv.org/abs/2612.12935v1) | 2612.12935v1 | 16 |
 | 2026-12-08 | [Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions](https://arxiv.org/abs/2612.12440v1) | 2612.12440v1 | 10 |
+| 2026-12-08 | [KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression](https://arxiv.org/abs/2612.14019v1) | 2612.14019v1 | 6 |
+| 2026-12-08 | [High-Fertility Languages Reason in Compressed, Load-Bearing Chains](https://arxiv.org/abs/2612.13913v1) | 2612.13913v1 | 8 |
 | 2026-12-07 | [SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi](https://arxiv.org/abs/2612.11651v1) | 2612.11651v1 | 7 |
 | 2026-12-07 | [Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation](https://arxiv.org/abs/2612.11146v1) | 2612.11146v1 | 8 |
 | 2026-12-07 | [Tokenized Neural Fields: Structured Representations of Continuous Signals](https://arxiv.org/abs/2612.12185v1) | 2612.12185v1 | 6 |

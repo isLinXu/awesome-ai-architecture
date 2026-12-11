@@ -37,10 +37,17 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-10 | [Recurrent Vision in Parallel: Spectral Convolutional State Space Models](https://arxiv.org/abs/2612.15938v1) | 2612.15938v1 | 18 |
+| 2026-12-09 | [RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition](https://arxiv.org/abs/2612.15153v1) | 2612.15153v1 | 6 |
+| 2026-12-09 | [RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation](https://arxiv.org/abs/2612.14907v1) | 2612.14907v1 | 6 |
+| 2026-12-09 | [BeamMamba: Multi-Scale State Space Modeling for Efficient Wi-Fi Beamforming Feedback Classification](https://arxiv.org/abs/2612.14895v1) | 2612.14895v1 | 18 |
+| 2026-12-09 | [SRNLJSCC: Adaptive Deep Joint Source-Channel Coding with Self-Referential Nested Learning](https://arxiv.org/abs/2612.14817v1) | 2612.14817v1 | 8 |
+| 2026-12-09 | [Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell](https://arxiv.org/abs/2612.14177v1) | 2612.14177v1 | 7 |
 | 2026-12-08 | [MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks](https://arxiv.org/abs/2612.13492v1) | 2612.13492v1 | 6 |
 | 2026-12-07 | [Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers](https://arxiv.org/abs/2612.11251v1) | 2612.11251v1 | 6 |
 | 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v1) | 2612.10663v1 | 6 |
 | 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v2) | 2612.10663v2 | 6 |
+| 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v3) | 2612.10663v3 | 6 |
 | 2026-12-06 | [Center-Based Predictive Information for Pruning and Explainability of Mamba-Based EEG Classifiers: A Case Study on Depression Detection](https://arxiv.org/abs/2612.10062v1) | 2612.10062v1 | 6 |
 | 2026-12-06 | [DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration](https://arxiv.org/abs/2612.09680v1) | 2612.09680v1 | 6 |
 | 2026-12-05 | [Region-aware Hilbert-ordered Vision Mamba for radiology report generation](https://arxiv.org/abs/2612.08974v1) | 2612.08974v1 | 6 |

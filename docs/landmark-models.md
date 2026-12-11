@@ -30,6 +30,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-10 | [Scaling laws are not universal for glucose foundation models](https://arxiv.org/abs/2612.16153v1) | 2612.16153v1 | 12 |
 | 2026-12-06 | [On Approximating Universal Representations with Local Orthogonal Atlases](https://arxiv.org/abs/2612.09518v1) | 2612.09518v1 | 9 |
 | 2026-12-03 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v1) | 2612.06223v1 | 9 |
 | 2026-12-03 | [The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization](https://arxiv.org/abs/2612.05476v1) | 2612.05476v1 | 8 |
@@ -43,6 +44,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 | 2026-11-26 | [Universal scaling law](https://arxiv.org/abs/2611.35517v1) | 2611.35517v1 | 12 |
 | 2026-11-26 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](https://arxiv.org/abs/2611.35966v2) | 2611.35966v2 | 11 |
 | 2026-11-25 | [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575v1) | 2611.34575v1 | 9 |
+| 2026-11-25 | [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575v2) | 2611.34575v2 | 9 |
 | 2026-11-19 | [MatVerse: A Foundation Model for Materials Science](https://arxiv.org/abs/2611.25651v1) | 2611.25651v1 | 11 |
 | 2026-11-18 | [Towards Reliable Scaling Laws for Tabular Foundation Models](https://arxiv.org/abs/2611.24214v1) | 2611.24214v1 | 14 |
 | 2026-11-17 | [Scaling Laws for Vision-Language Fusion](https://arxiv.org/abs/2611.22351v1) | 2611.22351v1 | 10 |
