@@ -33,6 +33,9 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-11 | [Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models](https://arxiv.org/abs/2612.18626v1) | 2612.18626v1 | 8 |
+| 2026-12-11 | [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](https://arxiv.org/abs/2612.18111v1) | 2612.18111v1 | 8 |
+| 2026-12-11 | [Code$\times$KT: A Unified Framework for Programming Knowledge Tracing by Bridging Code Semantics and Collaborative Signals](https://arxiv.org/abs/2612.18091v1) | 2612.18091v1 | 10 |
 | 2026-12-09 | [RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1) | 2612.15158v1 | 12 |
 | 2026-12-09 | [Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model](https://arxiv.org/abs/2612.14880v1) | 2612.14880v1 | 8 |
 | 2026-12-09 | [Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777v1) | 2612.14777v1 | 10 |

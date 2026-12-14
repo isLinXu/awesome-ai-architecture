@@ -129853,6 +129853,336 @@
       "category": "compression",
       "published": "2026-11-25",
       "score": 6
+    },
+    "2612.17856v1": {
+      "title": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+      "category": "efficient-attention",
+      "published": "2026-12-11",
+      "score": 8
+    },
+    "2612.17562v1": {
+      "title": "Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement",
+      "category": "efficient-attention",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.08952v2": {
+      "title": "GlanceAttn: Glance-Compensated Sparse Attention for Video Diffusion",
+      "category": "efficient-attention",
+      "published": "2026-12-05",
+      "score": 6
+    },
+    "2612.18626v1": {
+      "title": "Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models",
+      "category": "position-normalization",
+      "published": "2026-12-11",
+      "score": 8
+    },
+    "2612.18111v1": {
+      "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+      "category": "position-normalization",
+      "published": "2026-12-11",
+      "score": 8
+    },
+    "2612.18091v1": {
+      "title": "Code$\\times$KT: A Unified Framework for Programming Knowledge Tracing by Bridging Code Semantics and Collaborative Signals",
+      "category": "position-normalization",
+      "published": "2026-12-11",
+      "score": 10
+    },
+    "2612.18876v1": {
+      "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
+      "category": "ffn-moe",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.18623v1": {
+      "title": "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials",
+      "category": "ffn-moe",
+      "published": "2026-12-11",
+      "score": 25
+    },
+    "2612.18621v1": {
+      "title": "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection",
+      "category": "ffn-moe",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.18311v1": {
+      "title": "Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router",
+      "category": "ffn-moe",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.18252v1": {
+      "title": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
+      "category": "ffn-moe",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.18209v1": {
+      "title": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
+      "category": "ffn-moe",
+      "published": "2026-12-11",
+      "score": 12
+    },
+    "2612.17604v1": {
+      "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+      "category": "ffn-moe",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.16587v2": {
+      "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+      "category": "ffn-moe",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2611.37751v2": {
+      "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architecture",
+      "category": "ffn-moe",
+      "published": "2026-11-27",
+      "score": 10
+    },
+    "2612.18308v1": {
+      "title": "FlowMamba: Efficient and High-Fidelity Packet Attribute Generation for Network Flow Synthesis",
+      "category": "beyond-transformer",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.18170v1": {
+      "title": "TAMCAR-Morph: A Temporal-Context-Aware Mamba-Based Framework for Deformable Cardiac MRI Registration",
+      "category": "beyond-transformer",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.17970v1": {
+      "title": "Removing Position Bias in Decision Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-11",
+      "score": 10
+    },
+    "2612.10663v4": {
+      "title": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+      "category": "beyond-transformer",
+      "published": "2026-12-07",
+      "score": 6
+    },
+    "2612.18699v1": {
+      "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+      "category": "landmark-models",
+      "published": "2026-12-11",
+      "score": 10
+    },
+    "2612.17911v1": {
+      "title": "Two-Stage Manifold Condensation and Re-Expansion: A Geometric Account of Emergence in Pre-Training",
+      "category": "landmark-models",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.17848v1": {
+      "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+      "category": "landmark-models",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.19027v1": {
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "category": "tokenization",
+      "published": "2026-12-11",
+      "score": 11
+    },
+    "2612.18774v1": {
+      "title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+      "category": "tokenization",
+      "published": "2026-12-11",
+      "score": 10
+    },
+    "2612.18040v1": {
+      "title": "Learning Stable Visual Tokens for Predictive Robot Control",
+      "category": "tokenization",
+      "published": "2026-12-11",
+      "score": 8
+    },
+    "2612.17639v1": {
+      "title": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
+      "category": "tokenization",
+      "published": "2026-12-10",
+      "score": 9
+    },
+    "2611.41578v4": {
+      "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+      "category": "tokenization",
+      "published": "2026-11-30",
+      "score": 6
+    },
+    "2612.18800v1": {
+      "title": "Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss",
+      "category": "optimizers",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.18251v1": {
+      "title": "On Policy Gradient Dynamics in Linear Quadratic Games",
+      "category": "optimizers",
+      "published": "2026-12-11",
+      "score": 8
+    },
+    "2612.17997v1": {
+      "title": "The Power of Memory: Memory-Computation Tradeoffs in Semi-Amortized Parametric Optimization",
+      "category": "optimizers",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.17944v1": {
+      "title": "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective",
+      "category": "optimizers",
+      "published": "2026-12-11",
+      "score": 9
+    },
+    "2612.17841v1": {
+      "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+      "category": "optimizers",
+      "published": "2026-12-11",
+      "score": 9
+    },
+    "2612.17796v1": {
+      "title": "Multiobjective Optimizations of a Rectilinear 6D Ionization Cooling Channel for a Muon Collider",
+      "category": "optimizers",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.17786v1": {
+      "title": "Do Dead Units Stay Dead? A Unit-Level Study of Loss of Plasticity",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.17758v1": {
+      "title": "Second-Order Rigid-Body Dynamics Derivatives: A Recursive Method for the Vector-Tensor Product",
+      "category": "optimizers",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.18958v1": {
+      "title": "Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.18764v1": {
+      "title": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 10
+    },
+    "2612.18674v1": {
+      "title": "SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.18616v1": {
+      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.18502v1": {
+      "title": "Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 18
+    },
+    "2612.18461v1": {
+      "title": "TBDM: Temporal Boundary Distillation Module for Surgical Gesture Segmentation",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 8
+    },
+    "2612.18253v1": {
+      "title": "Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 9
+    },
+    "2612.18138v1": {
+      "title": "Budget-Constrained Pruning through a Bilevel Continuous Relaxation",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.18124v1": {
+      "title": "CardKS: Residual Key-Structure Modeling for Long-Horizon Decisions",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 6
+    },
+    "2612.17917v1": {
+      "title": "QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.17862v1": {
+      "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 16
+    },
+    "2612.17810v1": {
+      "title": "LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.17790v1": {
+      "title": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+      "category": "compression",
+      "published": "2026-12-11",
+      "score": 7
+    },
+    "2612.17707v1": {
+      "title": "DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.17684v1": {
+      "title": "Precoding Matrix Indicator Optimization for Non-Orthogonal Beam Bases in MIMO Systems",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.17676v1": {
+      "title": "Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 6
+    },
+    "2612.17631v1": {
+      "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 9
+    },
+    "2612.17569v1": {
+      "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 7
+    },
+    "2612.18591v1": {
+      "title": "Bias in Quantized MLLMs: Abstention Shifts and Output Instability",
+      "category": "compression",
+      "published": "2026-12-09",
+      "score": 7
+    },
+    "2612.09088v2": {
+      "title": "Fair Image Classifiers Under Unknown Distribution Shifts",
+      "category": "compression",
+      "published": "2026-12-05",
+      "score": 7
     }
   }
 }

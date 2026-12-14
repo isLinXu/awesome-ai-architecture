@@ -30,8 +30,16 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-11 | [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876v1) | 2612.18876v1 | 6 |
+| 2026-12-11 | [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2612.18623v1) | 2612.18623v1 | 25 |
+| 2026-12-11 | [DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection](https://arxiv.org/abs/2612.18621v1) | 2612.18621v1 | 6 |
+| 2026-12-11 | [Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router](https://arxiv.org/abs/2612.18311v1) | 2612.18311v1 | 7 |
+| 2026-12-11 | [DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models](https://arxiv.org/abs/2612.18252v1) | 2612.18252v1 | 6 |
+| 2026-12-11 | [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](https://arxiv.org/abs/2612.18209v1) | 2612.18209v1 | 12 |
 | 2026-12-10 | [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](https://arxiv.org/abs/2612.16587v1) | 2612.16587v1 | 8 |
 | 2026-12-10 | [Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](https://arxiv.org/abs/2612.16088v1) | 2612.16088v1 | 10 |
+| 2026-12-10 | [Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss](https://arxiv.org/abs/2612.17604v1) | 2612.17604v1 | 7 |
+| 2026-12-10 | [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](https://arxiv.org/abs/2612.16587v2) | 2612.16587v2 | 8 |
 | 2026-12-09 | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161v1) | 2612.15161v1 | 6 |
 | 2026-12-09 | [Is Bias-Free Architecture Really Free?](https://arxiv.org/abs/2612.14224v1) | 2612.14224v1 | 6 |
 | 2026-12-08 | [How Predictable Is Expert Routing in MoE Models?](https://arxiv.org/abs/2612.13265v1) | 2612.13265v1 | 13 |
@@ -87,6 +95,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-11-29 | [Insect-inspired Distributed Reinforcement Learning for Active Flow Control](https://arxiv.org/abs/2611.40075v1) | 2611.40075v1 | 8 |
 | 2026-11-27 | [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](https://arxiv.org/abs/2611.37751v1) | 2611.37751v1 | 10 |
 | 2026-11-27 | [ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference](https://arxiv.org/abs/2611.36930v1) | 2611.36930v1 | 11 |
+| 2026-11-27 | [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architecture](https://arxiv.org/abs/2611.37751v2) | 2611.37751v2 | 10 |
 | 2026-11-26 | [Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not](https://arxiv.org/abs/2611.36726v1) | 2611.36726v1 | 14 |
 | 2026-11-26 | [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](https://arxiv.org/abs/2611.36634v1) | 2611.36634v1 | 6 |
 | 2026-11-26 | [KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models](https://arxiv.org/abs/2611.36547v1) | 2611.36547v1 | 6 |

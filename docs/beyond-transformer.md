@@ -37,6 +37,9 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-11 | [FlowMamba: Efficient and High-Fidelity Packet Attribute Generation for Network Flow Synthesis](https://arxiv.org/abs/2612.18308v1) | 2612.18308v1 | 6 |
+| 2026-12-11 | [TAMCAR-Morph: A Temporal-Context-Aware Mamba-Based Framework for Deformable Cardiac MRI Registration](https://arxiv.org/abs/2612.18170v1) | 2612.18170v1 | 6 |
+| 2026-12-11 | [Removing Position Bias in Decision Models](https://arxiv.org/abs/2612.17970v1) | 2612.17970v1 | 10 |
 | 2026-12-10 | [Recurrent Vision in Parallel: Spectral Convolutional State Space Models](https://arxiv.org/abs/2612.15938v1) | 2612.15938v1 | 18 |
 | 2026-12-09 | [RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition](https://arxiv.org/abs/2612.15153v1) | 2612.15153v1 | 6 |
 | 2026-12-09 | [RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation](https://arxiv.org/abs/2612.14907v1) | 2612.14907v1 | 6 |
@@ -48,6 +51,7 @@
 | 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v1) | 2612.10663v1 | 6 |
 | 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v2) | 2612.10663v2 | 6 |
 | 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v3) | 2612.10663v3 | 6 |
+| 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v4) | 2612.10663v4 | 6 |
 | 2026-12-06 | [Center-Based Predictive Information for Pruning and Explainability of Mamba-Based EEG Classifiers: A Case Study on Depression Detection](https://arxiv.org/abs/2612.10062v1) | 2612.10062v1 | 6 |
 | 2026-12-06 | [DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration](https://arxiv.org/abs/2612.09680v1) | 2612.09680v1 | 6 |
 | 2026-12-05 | [Region-aware Hilbert-ordered Vision Mamba for radiology report generation](https://arxiv.org/abs/2612.08974v1) | 2612.08974v1 | 6 |

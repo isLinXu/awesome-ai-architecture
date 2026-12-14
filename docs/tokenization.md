@@ -25,10 +25,14 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-11 | [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027v1) | 2612.19027v1 | 11 |
+| 2026-12-11 | [The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs](https://arxiv.org/abs/2612.18774v1) | 2612.18774v1 | 10 |
+| 2026-12-11 | [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040v1) | 2612.18040v1 | 8 |
 | 2026-12-10 | [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](https://arxiv.org/abs/2612.17316v1) | 2612.17316v1 | 8 |
 | 2026-12-10 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905v1) | 2612.16905v1 | 8 |
 | 2026-12-10 | [From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC](https://arxiv.org/abs/2612.16900v1) | 2612.16900v1 | 10 |
 | 2026-12-10 | [TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting](https://arxiv.org/abs/2612.16676v1) | 2612.16676v1 | 6 |
+| 2026-12-10 | [Luxical 2.0: Upgraded Lexical-Dense Embeddings](https://arxiv.org/abs/2612.17639v1) | 2612.17639v1 | 9 |
 | 2026-12-09 | [SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale](https://arxiv.org/abs/2612.14240v1) | 2612.14240v1 | 6 |
 | 2026-12-08 | [Syllable-based Tokenization Improves Robustness for Atypical Speech](https://arxiv.org/abs/2612.12935v1) | 2612.12935v1 | 16 |
 | 2026-12-08 | [Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions](https://arxiv.org/abs/2612.12440v1) | 2612.12440v1 | 10 |
@@ -62,6 +66,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-11-30 | [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](https://arxiv.org/abs/2611.41578v2) | 2611.41578v2 | 6 |
 | 2026-11-30 | [Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs](https://arxiv.org/abs/2612.00074v1) | 2612.00074v1 | 10 |
 | 2026-11-30 | [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](https://arxiv.org/abs/2611.41578v3) | 2611.41578v3 | 6 |
+| 2026-11-30 | [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](https://arxiv.org/abs/2611.41578v4) | 2611.41578v4 | 6 |
 | 2026-11-29 | [DFTNet: Deep Fourier Tokenization and Routing Codebook for Universal and Generalizable Time Series Forecasting](https://arxiv.org/abs/2611.39783v1) | 2611.39783v1 | 6 |
 | 2026-11-29 | [Offline Cross-Tokenizer Distillation on a UTF-8 Byte Clock at Zero Teacher VRAM](https://arxiv.org/abs/2611.39489v1) | 2611.39489v1 | 10 |
 | 2026-11-29 | [Retokenization Reveals the Gap Between Semantics and Behavior](https://arxiv.org/abs/2611.39274v1) | 2611.39274v1 | 8 |

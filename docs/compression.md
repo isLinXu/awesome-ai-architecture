@@ -28,6 +28,19 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-11 | [Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models](https://arxiv.org/abs/2612.18958v1) | 2612.18958v1 | 6 |
+| 2026-12-11 | [Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers](https://arxiv.org/abs/2612.18764v1) | 2612.18764v1 | 10 |
+| 2026-12-11 | [SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models](https://arxiv.org/abs/2612.18674v1) | 2612.18674v1 | 6 |
+| 2026-12-11 | [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](https://arxiv.org/abs/2612.18616v1) | 2612.18616v1 | 7 |
+| 2026-12-11 | [Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization](https://arxiv.org/abs/2612.18502v1) | 2612.18502v1 | 18 |
+| 2026-12-11 | [TBDM: Temporal Boundary Distillation Module for Surgical Gesture Segmentation](https://arxiv.org/abs/2612.18461v1) | 2612.18461v1 | 8 |
+| 2026-12-11 | [Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition](https://arxiv.org/abs/2612.18253v1) | 2612.18253v1 | 9 |
+| 2026-12-11 | [Budget-Constrained Pruning through a Bilevel Continuous Relaxation](https://arxiv.org/abs/2612.18138v1) | 2612.18138v1 | 7 |
+| 2026-12-11 | [CardKS: Residual Key-Structure Modeling for Long-Horizon Decisions](https://arxiv.org/abs/2612.18124v1) | 2612.18124v1 | 6 |
+| 2026-12-11 | [QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs](https://arxiv.org/abs/2612.17917v1) | 2612.17917v1 | 7 |
+| 2026-12-11 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](https://arxiv.org/abs/2612.17862v1) | 2612.17862v1 | 16 |
+| 2026-12-11 | [LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning](https://arxiv.org/abs/2612.17810v1) | 2612.17810v1 | 7 |
+| 2026-12-11 | [UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management](https://arxiv.org/abs/2612.17790v1) | 2612.17790v1 | 7 |
 | 2026-12-10 | [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](https://arxiv.org/abs/2612.17189v1) | 2612.17189v1 | 6 |
 | 2026-12-10 | [Gabor transform on the two-sphere: covariant positive quantization and optimal windows](https://arxiv.org/abs/2612.17140v1) | 2612.17140v1 | 6 |
 | 2026-12-10 | [Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors](https://arxiv.org/abs/2612.16873v1) | 2612.16873v1 | 7 |
@@ -40,6 +53,11 @@
 | 2026-12-10 | [ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference](https://arxiv.org/abs/2612.16186v1) | 2612.16186v1 | 8 |
 | 2026-12-10 | [Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation](https://arxiv.org/abs/2612.15967v1) | 2612.15967v1 | 10 |
 | 2026-12-10 | [LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine](https://arxiv.org/abs/2612.15928v1) | 2612.15928v1 | 7 |
+| 2026-12-10 | [DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning](https://arxiv.org/abs/2612.17707v1) | 2612.17707v1 | 7 |
+| 2026-12-10 | [Precoding Matrix Indicator Optimization for Non-Orthogonal Beam Bases in MIMO Systems](https://arxiv.org/abs/2612.17684v1) | 2612.17684v1 | 6 |
+| 2026-12-10 | [Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization](https://arxiv.org/abs/2612.17676v1) | 2612.17676v1 | 6 |
+| 2026-12-10 | [Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment](https://arxiv.org/abs/2612.17631v1) | 2612.17631v1 | 9 |
+| 2026-12-10 | [Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning](https://arxiv.org/abs/2612.17569v1) | 2612.17569v1 | 7 |
 | 2026-12-09 | [Latent Quantization and Entropy Coding for CSI Feedback in Time-Varying Massive MIMO](https://arxiv.org/abs/2612.15879v1) | 2612.15879v1 | 16 |
 | 2026-12-09 | [Healing Unlocks Deep Cross-Layer KV Cache Compression](https://arxiv.org/abs/2612.15818v1) | 2612.15818v1 | 7 |
 | 2026-12-09 | [SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation](https://arxiv.org/abs/2612.15740v1) | 2612.15740v1 | 7 |
@@ -55,6 +73,7 @@
 | 2026-12-09 | [CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation](https://arxiv.org/abs/2612.14442v1) | 2612.14442v1 | 10 |
 | 2026-12-09 | [Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization](https://arxiv.org/abs/2612.14305v1) | 2612.14305v1 | 8 |
 | 2026-12-09 | [AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference](https://arxiv.org/abs/2612.14279v1) | 2612.14279v1 | 7 |
+| 2026-12-09 | [Bias in Quantized MLLMs: Abstention Shifts and Output Instability](https://arxiv.org/abs/2612.18591v1) | 2612.18591v1 | 7 |
 | 2026-12-08 | [FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning](https://arxiv.org/abs/2612.13625v1) | 2612.13625v1 | 8 |
 | 2026-12-08 | [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](https://arxiv.org/abs/2612.13444v1) | 2612.13444v1 | 7 |
 | 2026-12-08 | [VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits](https://arxiv.org/abs/2612.13263v1) | 2612.13263v1 | 8 |
@@ -103,6 +122,7 @@
 | 2026-12-05 | [Narrowing LLM Capabilities: Principles, Trade-Offs and Safety](https://arxiv.org/abs/2612.08716v1) | 2612.08716v1 | 7 |
 | 2026-12-05 | [DiSteal: Evaluating Unauthorised Distillation and Its Defences](https://arxiv.org/abs/2612.08698v1) | 2612.08698v1 | 10 |
 | 2026-12-05 | [Evaluating and Controlling Query-Encoder Updates for a Fixed Image Index](https://arxiv.org/abs/2612.08575v2) | 2612.08575v2 | 7 |
+| 2026-12-05 | [Fair Image Classifiers Under Unknown Distribution Shifts](https://arxiv.org/abs/2612.09088v2) | 2612.09088v2 | 7 |
 | 2026-12-04 | [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](https://arxiv.org/abs/2612.07885v1) | 2612.07885v1 | 14 |
 | 2026-12-04 | [Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization](https://arxiv.org/abs/2612.07670v1) | 2612.07670v1 | 7 |
 | 2026-12-04 | [Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64](https://arxiv.org/abs/2612.07540v1) | 2612.07540v1 | 13 |

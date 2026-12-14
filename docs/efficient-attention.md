@@ -43,10 +43,12 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-11 | [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856v1) | 2612.17856v1 | 8 |
 | 2026-12-10 | [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](https://arxiv.org/abs/2612.16864v1) | 2612.16864v1 | 10 |
 | 2026-12-10 | [Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](https://arxiv.org/abs/2612.16349v1) | 2612.16349v1 | 6 |
 | 2026-12-10 | [FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks](https://arxiv.org/abs/2612.16070v1) | 2612.16070v1 | 6 |
 | 2026-12-10 | [CanonSparse: Replaying Sparse Computation Patterns for Efficient Long-Context Reinforcement Learning](https://arxiv.org/abs/2612.16055v1) | 2612.16055v1 | 7 |
+| 2026-12-10 | [Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement](https://arxiv.org/abs/2612.17562v1) | 2612.17562v1 | 6 |
 | 2026-12-09 | [HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference](https://arxiv.org/abs/2612.15731v1) | 2612.15731v1 | 6 |
 | 2026-12-09 | [SparseHBF: Efficient KV Management for Native Sparse Attention on High-Bandwidth Flash](https://arxiv.org/abs/2612.15728v1) | 2612.15728v1 | 14 |
 | 2026-12-09 | [UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v1) | 2612.15197v1 | 10 |
@@ -66,6 +68,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-05 | [Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs](https://arxiv.org/abs/2612.09048v1) | 2612.09048v1 | 9 |
 | 2026-12-05 | [GlanceAttn: Glance-Compensated Sparse Attention for Fast and Accurate Video Diffusion](https://arxiv.org/abs/2612.08952v1) | 2612.08952v1 | 6 |
 | 2026-12-05 | [Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention](https://arxiv.org/abs/2612.08728v1) | 2612.08728v1 | 6 |
+| 2026-12-05 | [GlanceAttn: Glance-Compensated Sparse Attention for Video Diffusion](https://arxiv.org/abs/2612.08952v2) | 2612.08952v2 | 6 |
 | 2026-12-04 | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395v1) | 2612.07395v1 | 11 |
 | 2026-12-04 | [Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention](https://arxiv.org/abs/2612.06913v1) | 2612.06913v1 | 6 |
 | 2026-12-03 | [Not Every Token Deserves Softmax](https://arxiv.org/abs/2612.06276v1) | 2612.06276v1 | 8 |
