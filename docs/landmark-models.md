@@ -30,9 +30,11 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-14 | [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](https://arxiv.org/abs/2612.22658v1) | 2612.22658v1 | 11 |
 | 2026-12-11 | [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](https://arxiv.org/abs/2612.18699v1) | 2612.18699v1 | 10 |
 | 2026-12-11 | [Two-Stage Manifold Condensation and Re-Expansion: A Geometric Account of Emergence in Pre-Training](https://arxiv.org/abs/2612.17911v1) | 2612.17911v1 | 7 |
 | 2026-12-11 | [ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848v1) | 2612.17848v1 | 7 |
+| 2026-12-11 | [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](https://arxiv.org/abs/2612.18699v2) | 2612.18699v2 | 10 |
 | 2026-12-10 | [Scaling laws are not universal for glucose foundation models](https://arxiv.org/abs/2612.16153v1) | 2612.16153v1 | 12 |
 | 2026-12-06 | [On Approximating Universal Representations with Local Orthogonal Atlases](https://arxiv.org/abs/2612.09518v1) | 2612.09518v1 | 9 |
 | 2026-12-03 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223v1) | 2612.06223v1 | 9 |

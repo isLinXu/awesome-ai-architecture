@@ -43,6 +43,16 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-14 | [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714v1) | 2612.22714v1 | 6 |
+| 2026-12-14 | [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](https://arxiv.org/abs/2612.22688v1) | 2612.22688v1 | 10 |
+| 2026-12-14 | [BCA: Bidirectional Causal Attention](https://arxiv.org/abs/2612.22625v1) | 2612.22625v1 | 8 |
+| 2026-12-14 | [Tight VC-Dimension Bounds for Delta Linear Attention](https://arxiv.org/abs/2612.22274v1) | 2612.22274v1 | 6 |
+| 2026-12-14 | [SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation](https://arxiv.org/abs/2612.22110v1) | 2612.22110v1 | 8 |
+| 2026-12-14 | [Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits](https://arxiv.org/abs/2612.21735v1) | 2612.21735v1 | 6 |
+| 2026-12-14 | [Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers](https://arxiv.org/abs/2612.21712v1) | 2612.21712v1 | 6 |
+| 2026-12-14 | [Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference](https://arxiv.org/abs/2612.21620v1) | 2612.21620v1 | 9 |
+| 2026-12-14 | [Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding](https://arxiv.org/abs/2612.21489v1) | 2612.21489v1 | 11 |
+| 2026-12-12 | [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852v1) | 2612.19852v1 | 8 |
 | 2026-12-11 | [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856v1) | 2612.17856v1 | 8 |
 | 2026-12-10 | [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](https://arxiv.org/abs/2612.16864v1) | 2612.16864v1 | 10 |
 | 2026-12-10 | [Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](https://arxiv.org/abs/2612.16349v1) | 2612.16349v1 | 6 |
@@ -55,6 +65,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-09 | [Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU](https://arxiv.org/abs/2612.14543v1) | 2612.14543v1 | 9 |
 | 2026-12-09 | [Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration](https://arxiv.org/abs/2612.14422v1) | 2612.14422v1 | 12 |
 | 2026-12-09 | [QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation](https://arxiv.org/abs/2612.14231v1) | 2612.14231v1 | 6 |
+| 2026-12-09 | [UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v2) | 2612.15197v2 | 10 |
 | 2026-12-08 | [Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention](https://arxiv.org/abs/2612.12939v1) | 2612.12939v1 | 6 |
 | 2026-12-08 | [StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation](https://arxiv.org/abs/2612.12344v1) | 2612.12344v1 | 6 |
 | 2026-12-08 | [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](https://arxiv.org/abs/2612.13790v1) | 2612.13790v1 | 6 |

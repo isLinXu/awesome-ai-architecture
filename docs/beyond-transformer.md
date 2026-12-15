@@ -37,6 +37,13 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-14 | [Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs](https://arxiv.org/abs/2612.22581v1) | 2612.22581v1 | 10 |
+| 2026-12-14 | [Mamba-TADL: Long-Term Temporal Audio Description Localization](https://arxiv.org/abs/2612.22496v1) | 2612.22496v1 | 6 |
+| 2026-12-14 | [MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences](https://arxiv.org/abs/2612.22444v1) | 2612.22444v1 | 6 |
+| 2026-12-14 | [Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse](https://arxiv.org/abs/2612.21828v1) | 2612.21828v1 | 10 |
+| 2026-12-13 | [AU-MambaFER: Anatomically Grounded Prototypes with Mamba Temporal Modeling for Imbalanced Dynamic Facial Expression Recognition](https://arxiv.org/abs/2612.20571v1) | 2612.20571v1 | 10 |
+| 2026-12-12 | [MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments](https://arxiv.org/abs/2612.20047v1) | 2612.20047v1 | 6 |
+| 2026-12-12 | [SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion](https://arxiv.org/abs/2612.19797v1) | 2612.19797v1 | 6 |
 | 2026-12-11 | [FlowMamba: Efficient and High-Fidelity Packet Attribute Generation for Network Flow Synthesis](https://arxiv.org/abs/2612.18308v1) | 2612.18308v1 | 6 |
 | 2026-12-11 | [TAMCAR-Morph: A Temporal-Context-Aware Mamba-Based Framework for Deformable Cardiac MRI Registration](https://arxiv.org/abs/2612.18170v1) | 2612.18170v1 | 6 |
 | 2026-12-11 | [Removing Position Bias in Decision Models](https://arxiv.org/abs/2612.17970v1) | 2612.17970v1 | 10 |
@@ -46,6 +53,7 @@
 | 2026-12-09 | [BeamMamba: Multi-Scale State Space Modeling for Efficient Wi-Fi Beamforming Feedback Classification](https://arxiv.org/abs/2612.14895v1) | 2612.14895v1 | 18 |
 | 2026-12-09 | [SRNLJSCC: Adaptive Deep Joint Source-Channel Coding with Self-Referential Nested Learning](https://arxiv.org/abs/2612.14817v1) | 2612.14817v1 | 8 |
 | 2026-12-09 | [Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell](https://arxiv.org/abs/2612.14177v1) | 2612.14177v1 | 7 |
+| 2026-12-09 | [RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition](https://arxiv.org/abs/2612.15153v2) | 2612.15153v2 | 6 |
 | 2026-12-08 | [MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks](https://arxiv.org/abs/2612.13492v1) | 2612.13492v1 | 6 |
 | 2026-12-07 | [Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers](https://arxiv.org/abs/2612.11251v1) | 2612.11251v1 | 6 |
 | 2026-12-07 | [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](https://arxiv.org/abs/2612.10663v1) | 2612.10663v1 | 6 |
@@ -55,6 +63,7 @@
 | 2026-12-06 | [Center-Based Predictive Information for Pruning and Explainability of Mamba-Based EEG Classifiers: A Case Study on Depression Detection](https://arxiv.org/abs/2612.10062v1) | 2612.10062v1 | 6 |
 | 2026-12-06 | [DirMamba: Structure-Guided Directional Mamba with Uncertainty Cues for All-in-One Image Restoration](https://arxiv.org/abs/2612.09680v1) | 2612.09680v1 | 6 |
 | 2026-12-05 | [Region-aware Hilbert-ordered Vision Mamba for radiology report generation](https://arxiv.org/abs/2612.08974v1) | 2612.08974v1 | 6 |
+| 2026-12-05 | [UC-DiffuMambaNet: a diffusion-aware Mamba--attention network for Mayo endoscopic severity grading in ulcerative colitis](https://arxiv.org/abs/2612.19125v1) | 2612.19125v1 | 6 |
 | 2026-12-04 | [Flow Equivariant State Space Model](https://arxiv.org/abs/2612.07622v1) | 2612.07622v1 | 16 |
 | 2026-12-04 | [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](https://arxiv.org/abs/2612.07005v1) | 2612.07005v1 | 6 |
 | 2026-12-03 | [Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid](https://arxiv.org/abs/2612.04818v1) | 2612.04818v1 | 6 |

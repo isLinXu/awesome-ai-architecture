@@ -25,9 +25,17 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-14 | [ADEPT: Robust Generative Depth Estimation from Any Depth Prompt](https://arxiv.org/abs/2612.21774v1) | 2612.21774v1 | 6 |
+| 2026-12-13 | [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875v1) | 2612.20875v1 | 7 |
+| 2026-12-13 | [DIFF-AE: Filling the Detail Gap in Visual Tokenizers with Diffusion Decoding](https://arxiv.org/abs/2612.20848v1) | 2612.20848v1 | 6 |
+| 2026-12-13 | [Named Entity Recognition for Saraiki with Multilingual Transformers](https://arxiv.org/abs/2612.20648v1) | 2612.20648v1 | 8 |
+| 2026-12-12 | [Ariadne: Discrete Tokenization for the Physical Sciences on Arbitrary Domains](https://arxiv.org/abs/2612.19893v1) | 2612.19893v1 | 14 |
+| 2026-12-12 | [Anatomy-Guided Tokenization for 3D Medical Vision-Language Learning](https://arxiv.org/abs/2612.19862v1) | 2612.19862v1 | 8 |
+| 2026-12-12 | [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690v1) | 2612.19690v1 | 8 |
 | 2026-12-11 | [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027v1) | 2612.19027v1 | 11 |
 | 2026-12-11 | [The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs](https://arxiv.org/abs/2612.18774v1) | 2612.18774v1 | 10 |
 | 2026-12-11 | [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040v1) | 2612.18040v1 | 8 |
+| 2026-12-11 | [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040v2) | 2612.18040v2 | 8 |
 | 2026-12-10 | [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](https://arxiv.org/abs/2612.17316v1) | 2612.17316v1 | 8 |
 | 2026-12-10 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905v1) | 2612.16905v1 | 8 |
 | 2026-12-10 | [From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC](https://arxiv.org/abs/2612.16900v1) | 2612.16900v1 | 10 |

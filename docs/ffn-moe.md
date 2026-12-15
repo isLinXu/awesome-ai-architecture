@@ -30,16 +30,23 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-14 | [M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](https://arxiv.org/abs/2612.21671v1) | 2612.21671v1 | 8 |
+| 2026-12-13 | [Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs](https://arxiv.org/abs/2612.21007v1) | 2612.21007v1 | 8 |
+| 2026-12-13 | [AttestMoE: Adaptive and Efficient Attestation Framework for Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.20456v1) | 2612.20456v1 | 6 |
+| 2026-12-12 | [Enhancing RT-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition](https://arxiv.org/abs/2612.20065v1) | 2612.20065v1 | 7 |
+| 2026-12-12 | [Hard Cases Need More Experts: Boundary-Aware MoE for Action Quality Assessment](https://arxiv.org/abs/2612.19629v1) | 2612.19629v1 | 6 |
 | 2026-12-11 | [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](https://arxiv.org/abs/2612.18876v1) | 2612.18876v1 | 6 |
 | 2026-12-11 | [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2612.18623v1) | 2612.18623v1 | 25 |
 | 2026-12-11 | [DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection](https://arxiv.org/abs/2612.18621v1) | 2612.18621v1 | 6 |
 | 2026-12-11 | [Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router](https://arxiv.org/abs/2612.18311v1) | 2612.18311v1 | 7 |
 | 2026-12-11 | [DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models](https://arxiv.org/abs/2612.18252v1) | 2612.18252v1 | 6 |
 | 2026-12-11 | [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](https://arxiv.org/abs/2612.18209v1) | 2612.18209v1 | 12 |
+| 2026-12-11 | [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](https://arxiv.org/abs/2612.19204v1) | 2612.19204v1 | 6 |
 | 2026-12-10 | [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](https://arxiv.org/abs/2612.16587v1) | 2612.16587v1 | 8 |
 | 2026-12-10 | [Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](https://arxiv.org/abs/2612.16088v1) | 2612.16088v1 | 10 |
 | 2026-12-10 | [Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss](https://arxiv.org/abs/2612.17604v1) | 2612.17604v1 | 7 |
 | 2026-12-10 | [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](https://arxiv.org/abs/2612.16587v2) | 2612.16587v2 | 8 |
+| 2026-12-10 | [CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design](https://arxiv.org/abs/2612.19180v1) | 2612.19180v1 | 6 |
 | 2026-12-09 | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161v1) | 2612.15161v1 | 6 |
 | 2026-12-09 | [Is Bias-Free Architecture Really Free?](https://arxiv.org/abs/2612.14224v1) | 2612.14224v1 | 6 |
 | 2026-12-08 | [How Predictable Is Expert Routing in MoE Models?](https://arxiv.org/abs/2612.13265v1) | 2612.13265v1 | 13 |

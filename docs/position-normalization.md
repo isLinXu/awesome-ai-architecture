@@ -33,6 +33,10 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-12 | [One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning](https://arxiv.org/abs/2612.20186v1) | 2612.20186v1 | 6 |
+| 2026-12-12 | [Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV](https://arxiv.org/abs/2612.19709v1) | 2612.19709v1 | 12 |
+| 2026-12-12 | [CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming](https://arxiv.org/abs/2612.19702v1) | 2612.19702v1 | 6 |
+| 2026-12-12 | [CapKV: Caption-Indexed Sparse Visual KV Memory for Streaming Video Understanding](https://arxiv.org/abs/2612.19683v1) | 2612.19683v1 | 10 |
 | 2026-12-11 | [Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models](https://arxiv.org/abs/2612.18626v1) | 2612.18626v1 | 8 |
 | 2026-12-11 | [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](https://arxiv.org/abs/2612.18111v1) | 2612.18111v1 | 8 |
 | 2026-12-11 | [Code$\times$KT: A Unified Framework for Programming Knowledge Tracing by Bridging Code Semantics and Collaborative Signals](https://arxiv.org/abs/2612.18091v1) | 2612.18091v1 | 10 |
@@ -47,6 +51,7 @@
 | 2026-12-01 | [A Hands-On Introduction to Modern Decoder-Only Transformers](https://arxiv.org/abs/2612.01682v1) | 2612.01682v1 | 14 |
 | 2026-12-01 | [Convolutional Dynamic Rotary Positional Encoding](https://arxiv.org/abs/2612.00675v1) | 2612.00675v1 | 16 |
 | 2026-12-01 | [Identifiability of LLaMA-style decoders](https://arxiv.org/abs/2612.02679v1) | 2612.02679v1 | 11 |
+| 2026-12-01 | [Skip-RoPE: understanding long-range genomic interactions using skip-wise training](https://arxiv.org/abs/2612.19110v1) | 2612.19110v1 | 16 |
 | 2026-11-30 | [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](https://arxiv.org/abs/2611.40349v1) | 2611.40349v1 | 7 |
 | 2026-11-30 | [Revisiting Rotary Frequencies for Multi-View Attention](https://arxiv.org/abs/2612.00223v1) | 2612.00223v1 | 8 |
 | 2026-11-29 | [Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision](https://arxiv.org/abs/2611.39341v1) | 2611.39341v1 | 7 |

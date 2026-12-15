@@ -29,6 +29,18 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-14 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](https://arxiv.org/abs/2612.22663v1) | 2612.22663v1 | 6 |
+| 2026-12-14 | [Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training](https://arxiv.org/abs/2612.22083v1) | 2612.22083v1 | 8 |
+| 2026-12-14 | [On Learning Rates and Convergence of Muon via Integral Quadratic Constraints](https://arxiv.org/abs/2612.21726v1) | 2612.21726v1 | 13 |
+| 2026-12-14 | [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437v1) | 2612.21437v1 | 8 |
+| 2026-12-13 | [Learning While Searching: Optimizer-Agnostic Online Surrogates for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2612.21237v1) | 2612.21237v1 | 7 |
+| 2026-12-13 | [Practical Implications of Softmax and Cross-Entropy Numerical Issues](https://arxiv.org/abs/2612.21198v1) | 2612.21198v1 | 7 |
+| 2026-12-13 | [The Capacity-Achieving Input of Peak-Limited Gaussian Channels: Certified Transition Maps and Second-Order Transitions](https://arxiv.org/abs/2612.20881v1) | 2612.20881v1 | 6 |
+| 2026-12-13 | [Sharpness-Regularized Gradient Descent: A Framework that Explicitly Promotes Flatness --- at No Additional Cost](https://arxiv.org/abs/2612.20657v1) | 2612.20657v1 | 7 |
+| 2026-12-13 | [Marc: Preserving Adaptive Updates with Limited Optimizer State](https://arxiv.org/abs/2612.20521v1) | 2612.20521v1 | 11 |
+| 2026-12-13 | [Safe Gradient Flows for Mean-Covariance Optimization](https://arxiv.org/abs/2612.20354v1) | 2612.20354v1 | 6 |
+| 2026-12-12 | [Algebraic Decomposition of the Fisher Matrix: Where Kronecker Approximations Lose Information](https://arxiv.org/abs/2612.20195v1) | 2612.20195v1 | 9 |
+| 2026-12-12 | [Shaping Gradient Feedback through Parameter Interventions for Language Model Pretraining](https://arxiv.org/abs/2612.20176v1) | 2612.20176v1 | 9 |
 | 2026-12-11 | [Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss](https://arxiv.org/abs/2612.18800v1) | 2612.18800v1 | 6 |
 | 2026-12-11 | [On Policy Gradient Dynamics in Linear Quadratic Games](https://arxiv.org/abs/2612.18251v1) | 2612.18251v1 | 8 |
 | 2026-12-11 | [The Power of Memory: Memory-Computation Tradeoffs in Semi-Amortized Parametric Optimization](https://arxiv.org/abs/2612.17997v1) | 2612.17997v1 | 6 |
@@ -50,12 +62,14 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-09 | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](https://arxiv.org/abs/2612.14697v1) | 2612.14697v1 | 8 |
 | 2026-12-09 | [The Implicit Bias of Normalized Momentum Mirror Descent for Separable Linear Classification](https://arxiv.org/abs/2612.14387v1) | 2612.14387v1 | 12 |
 | 2026-12-09 | [Minimax Optimal Coherent Imaging via Preconditioned Gradient Descent](https://arxiv.org/abs/2612.14341v1) | 2612.14341v1 | 6 |
+| 2026-12-09 | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](https://arxiv.org/abs/2612.14697v2) | 2612.14697v2 | 8 |
 | 2026-12-08 | [Order, Exposure, or Support? Disentangling Curriculum Effects on Grokking](https://arxiv.org/abs/2612.13412v1) | 2612.13412v1 | 8 |
 | 2026-12-08 | [From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks](https://arxiv.org/abs/2612.13175v1) | 2612.13175v1 | 6 |
 | 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v1) | 2612.12284v1 | 9 |
 | 2026-12-08 | [FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation](https://arxiv.org/abs/2612.14041v2) | 2612.14041v2 | 8 |
 | 2026-12-08 | [Gradient Descent Convergence and Second-Order Analysis of the Sliced-Wasserstein Distance](https://arxiv.org/abs/2612.14031v1) | 2612.14031v1 | 8 |
 | 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v3) | 2612.12284v3 | 9 |
+| 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v4) | 2612.12284v4 | 9 |
 | 2026-12-07 | [Correcting AdamW Momentum with Feed-Forward Output Displacements](https://arxiv.org/abs/2612.11502v1) | 2612.11502v1 | 8 |
 | 2026-12-07 | [Directional Rank Conditions and Multiplier-Independent Second-Order Optimality in Nonlinear Programming](https://arxiv.org/abs/2612.11373v1) | 2612.11373v1 | 6 |
 | 2026-12-07 | [Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR](https://arxiv.org/abs/2612.11064v1) | 2612.11064v1 | 7 |
@@ -68,6 +82,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-04 | [Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents](https://arxiv.org/abs/2612.08318v1) | 2612.08318v1 | 6 |
 | 2026-12-03 | [The Edge of Stability Modifies Non-Euclidean Mirror Descent Geometries](https://arxiv.org/abs/2612.04880v1) | 2612.04880v1 | 7 |
 | 2026-12-03 | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](https://arxiv.org/abs/2612.05420v1) | 2612.05420v1 | 6 |
+| 2026-12-03 | [Second-order classical capacity of several classes of quantum channels](https://arxiv.org/abs/2612.05246v2) | 2612.05246v2 | 7 |
 | 2026-12-02 | [Native Autoregressive Few-step Video Diffusion Model](https://arxiv.org/abs/2612.04334v1) | 2612.04334v1 | 9 |
 | 2026-12-02 | [AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT](https://arxiv.org/abs/2612.03732v1) | 2612.03732v1 | 6 |
 | 2026-12-02 | [MS-SR1: Self-Consistent Field Optimization with Second-Order Robustness at First-Order Cost](https://arxiv.org/abs/2612.03706v1) | 2612.03706v1 | 7 |
