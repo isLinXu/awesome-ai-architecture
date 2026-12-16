@@ -43,6 +43,12 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-15 | [Randomized Spot Checks Certify Sparse Attention on Any Prompt Stream](https://arxiv.org/abs/2612.23953v1) | 2612.23953v1 | 6 |
+| 2026-12-15 | [Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing](https://arxiv.org/abs/2612.23940v1) | 2612.23940v1 | 6 |
+| 2026-12-15 | [Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention](https://arxiv.org/abs/2612.23927v1) | 2612.23927v1 | 7 |
+| 2026-12-15 | [Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention](https://arxiv.org/abs/2612.23910v1) | 2612.23910v1 | 6 |
+| 2026-12-15 | [Rebase, Don't Re-Anchor: Exact Route Reuse for Long-Context Decoding without Full Rescoring](https://arxiv.org/abs/2612.23896v1) | 2612.23896v1 | 7 |
+| 2026-12-15 | [CoPI: Efficient Near-State Replay for Speculative Decoding with Linear Attention](https://arxiv.org/abs/2612.23679v1) | 2612.23679v1 | 6 |
 | 2026-12-14 | [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714v1) | 2612.22714v1 | 6 |
 | 2026-12-14 | [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](https://arxiv.org/abs/2612.22688v1) | 2612.22688v1 | 10 |
 | 2026-12-14 | [BCA: Bidirectional Causal Attention](https://arxiv.org/abs/2612.22625v1) | 2612.22625v1 | 8 |
@@ -52,6 +58,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-14 | [Reusing Sparse Attention Routes Across Depth and Position with Hashed Challengers](https://arxiv.org/abs/2612.21712v1) | 2612.21712v1 | 6 |
 | 2026-12-14 | [Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference](https://arxiv.org/abs/2612.21620v1) | 2612.21620v1 | 9 |
 | 2026-12-14 | [Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding](https://arxiv.org/abs/2612.21489v1) | 2612.21489v1 | 11 |
+| 2026-12-14 | [SoloSpec: Turning Any LLM into Its Own Diffusion Drafter](https://arxiv.org/abs/2612.23239v1) | 2612.23239v1 | 6 |
 | 2026-12-12 | [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852v1) | 2612.19852v1 | 8 |
 | 2026-12-11 | [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856v1) | 2612.17856v1 | 8 |
 | 2026-12-10 | [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](https://arxiv.org/abs/2612.16864v1) | 2612.16864v1 | 10 |

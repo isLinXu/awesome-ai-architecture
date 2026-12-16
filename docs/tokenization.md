@@ -25,6 +25,12 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-15 | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092v1) | 2612.25092v1 | 14 |
+| 2026-12-15 | [ToMATOS: Tokens Meaningfully Aligned to Object Semantics](https://arxiv.org/abs/2612.24770v1) | 2612.24770v1 | 10 |
+| 2026-12-15 | [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502v1) | 2612.24502v1 | 10 |
+| 2026-12-15 | [NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions](https://arxiv.org/abs/2612.23873v1) | 2612.23873v1 | 6 |
+| 2026-12-15 | [Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes](https://arxiv.org/abs/2612.23719v1) | 2612.23719v1 | 10 |
+| 2026-12-15 | [InDIM: Compact Encoders for Indian Languages](https://arxiv.org/abs/2612.23664v1) | 2612.23664v1 | 7 |
 | 2026-12-14 | [ADEPT: Robust Generative Depth Estimation from Any Depth Prompt](https://arxiv.org/abs/2612.21774v1) | 2612.21774v1 | 6 |
 | 2026-12-13 | [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875v1) | 2612.20875v1 | 7 |
 | 2026-12-13 | [DIFF-AE: Filling the Detail Gap in Visual Tokenizers with Diffusion Decoding](https://arxiv.org/abs/2612.20848v1) | 2612.20848v1 | 6 |

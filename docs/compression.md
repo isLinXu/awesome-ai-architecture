@@ -28,6 +28,23 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-15 | [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](https://arxiv.org/abs/2612.25139v1) | 2612.25139v1 | 6 |
+| 2026-12-15 | [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643v1) | 2612.24643v1 | 6 |
+| 2026-12-15 | [Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning](https://arxiv.org/abs/2612.24602v1) | 2612.24602v1 | 6 |
+| 2026-12-15 | [SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning](https://arxiv.org/abs/2612.24385v1) | 2612.24385v1 | 9 |
+| 2026-12-15 | [MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches](https://arxiv.org/abs/2612.24377v1) | 2612.24377v1 | 9 |
+| 2026-12-15 | [Accumulating Local Pruning Constraints for Exact Max-SAT](https://arxiv.org/abs/2612.24367v1) | 2612.24367v1 | 8 |
+| 2026-12-15 | [ConciseQuant: Suppressing Redundant Reflection in Post-Training Quantization for Reasoning Models](https://arxiv.org/abs/2612.24291v1) | 2612.24291v1 | 11 |
+| 2026-12-15 | [The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models](https://arxiv.org/abs/2612.24159v1) | 2612.24159v1 | 24 |
+| 2026-12-15 | [Quantization of electric charge and electrostrong interaction](https://arxiv.org/abs/2612.24052v1) | 2612.24052v1 | 6 |
+| 2026-12-15 | [SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference](https://arxiv.org/abs/2612.23894v1) | 2612.23894v1 | 6 |
+| 2026-12-15 | [Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning](https://arxiv.org/abs/2612.23864v1) | 2612.23864v1 | 11 |
+| 2026-12-15 | [Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement](https://arxiv.org/abs/2612.23843v1) | 2612.23843v1 | 7 |
+| 2026-12-15 | [Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models](https://arxiv.org/abs/2612.23758v1) | 2612.23758v1 | 18 |
+| 2026-12-15 | [Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression](https://arxiv.org/abs/2612.23595v1) | 2612.23595v1 | 9 |
+| 2026-12-15 | [Information geometry for training-free screening and retraining-free pruning of optical neural networks](https://arxiv.org/abs/2612.23576v1) | 2612.23576v1 | 8 |
+| 2026-12-15 | [Class-Preserving Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2612.23525v1) | 2612.23525v1 | 10 |
+| 2026-12-15 | [SPECTER3: Embeddings for Scientific Search and Patent Retrieval](https://arxiv.org/abs/2612.23488v1) | 2612.23488v1 | 10 |
 | 2026-12-14 | [Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT](https://arxiv.org/abs/2612.22920v1) | 2612.22920v1 | 9 |
 | 2026-12-14 | [KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents](https://arxiv.org/abs/2612.22802v1) | 2612.22802v1 | 9 |
 | 2026-12-14 | [CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363v1) | 2612.22363v1 | 6 |
@@ -45,6 +62,8 @@
 | 2026-12-14 | [Precision Complexity of Algebraic Computation: From Border Rank to Quantization and Dropout](https://arxiv.org/abs/2612.21447v1) | 2612.21447v1 | 6 |
 | 2026-12-14 | [VLE-Quant: Accurate Quantization of Vision-Language Encoders via Diversity-Aware Calibration and Representation Preservation](https://arxiv.org/abs/2612.21345v1) | 2612.21345v1 | 10 |
 | 2026-12-14 | [SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation](https://arxiv.org/abs/2612.21270v1) | 2612.21270v1 | 7 |
+| 2026-12-14 | [Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders](https://arxiv.org/abs/2612.23168v1) | 2612.23168v1 | 7 |
+| 2026-12-14 | [Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](https://arxiv.org/abs/2612.21769v2) | 2612.21769v2 | 6 |
 | 2026-12-13 | [One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2612.21026v1) | 2612.21026v1 | 6 |
 | 2026-12-13 | [Hojo-TTS-Light V2 Technical Report](https://arxiv.org/abs/2612.20795v1) | 2612.20795v1 | 7 |
 | 2026-12-13 | [Digit-Budget Quantization: Cheap Weights for Hardwired Language Models](https://arxiv.org/abs/2612.20748v1) | 2612.20748v1 | 16 |
@@ -52,6 +71,7 @@
 | 2026-12-13 | [Fisher-Hessian Based Mixed-Format Quantization](https://arxiv.org/abs/2612.20546v1) | 2612.20546v1 | 14 |
 | 2026-12-13 | [MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge](https://arxiv.org/abs/2612.20491v1) | 2612.20491v1 | 6 |
 | 2026-12-13 | [The Cost of Pruning Looped Language Models](https://arxiv.org/abs/2612.20448v1) | 2612.20448v1 | 6 |
+| 2026-12-13 | [Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression](https://arxiv.org/abs/2612.23087v1) | 2612.23087v1 | 13 |
 | 2026-12-12 | [FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling](https://arxiv.org/abs/2612.19916v1) | 2612.19916v1 | 7 |
 | 2026-12-12 | [Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing](https://arxiv.org/abs/2612.19771v1) | 2612.19771v1 | 6 |
 | 2026-12-12 | [Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer](https://arxiv.org/abs/2612.19728v1) | 2612.19728v1 | 14 |
@@ -153,6 +173,7 @@
 | 2026-12-06 | [UAVLM: Efficient Real-Time VLMs for UAVs through Content-Aware Token Pruning](https://arxiv.org/abs/2612.09590v1) | 2612.09590v1 | 7 |
 | 2026-12-06 | [Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.09348v1) | 2612.09348v1 | 8 |
 | 2026-12-06 | [MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment](https://arxiv.org/abs/2612.09934v2) | 2612.09934v2 | 13 |
+| 2026-12-06 | [Persona Lives in the Window: Activation Forgets, Text Remembers](https://arxiv.org/abs/2612.09642v2) | 2612.09642v2 | 8 |
 | 2026-12-05 | [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](https://arxiv.org/abs/2612.09163v1) | 2612.09163v1 | 7 |
 | 2026-12-05 | [Emptying Input Columns at a Fixed Weight Count: A Pre-Specified Placebo Test in Pruned Transformer Encoders](https://arxiv.org/abs/2612.09092v1) | 2612.09092v1 | 6 |
 | 2026-12-05 | [Fair Image Classifiers Under Unknown Distribution Shifts](https://arxiv.org/abs/2612.09088v1) | 2612.09088v1 | 7 |
@@ -240,6 +261,7 @@
 | 2026-12-01 | [STORK: STeps Or Reduced-precision Kernels?](https://arxiv.org/abs/2612.02199v2) | 2612.02199v2 | 18 |
 | 2026-12-01 | [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891v2) | 2612.01891v2 | 15 |
 | 2026-12-01 | [On the interaction of knowledge distillation and network growth](https://arxiv.org/abs/2612.01595v2) | 2612.01595v2 | 10 |
+| 2026-12-01 | [The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning](https://arxiv.org/abs/2612.02719v3) | 2612.02719v3 | 6 |
 | 2026-11-30 | [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893v1) | 2611.41893v1 | 7 |
 | 2026-11-30 | [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603v1) | 2611.41603v1 | 13 |
 | 2026-11-30 | [OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation](https://arxiv.org/abs/2611.41533v1) | 2611.41533v1 | 10 |

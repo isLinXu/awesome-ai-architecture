@@ -37,6 +37,9 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-15 | [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319v1) | 2612.24319v1 | 6 |
+| 2026-12-15 | [Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking](https://arxiv.org/abs/2612.24270v1) | 2612.24270v1 | 8 |
+| 2026-12-15 | [Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models](https://arxiv.org/abs/2612.23920v1) | 2612.23920v1 | 7 |
 | 2026-12-14 | [Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs](https://arxiv.org/abs/2612.22581v1) | 2612.22581v1 | 10 |
 | 2026-12-14 | [Mamba-TADL: Long-Term Temporal Audio Description Localization](https://arxiv.org/abs/2612.22496v1) | 2612.22496v1 | 6 |
 | 2026-12-14 | [MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences](https://arxiv.org/abs/2612.22444v1) | 2612.22444v1 | 6 |

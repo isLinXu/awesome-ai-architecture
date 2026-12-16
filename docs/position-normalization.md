@@ -33,6 +33,10 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-15 | [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128v1) | 2612.25128v1 | 10 |
+| 2026-12-15 | [Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective](https://arxiv.org/abs/2612.24951v1) | 2612.24951v1 | 6 |
+| 2026-12-15 | [IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition](https://arxiv.org/abs/2612.24572v1) | 2612.24572v1 | 10 |
+| 2026-12-15 | [Rigid Positional Encoding for Multi-View Transformers](https://arxiv.org/abs/2612.23668v1) | 2612.23668v1 | 6 |
 | 2026-12-12 | [One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning](https://arxiv.org/abs/2612.20186v1) | 2612.20186v1 | 6 |
 | 2026-12-12 | [Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV](https://arxiv.org/abs/2612.19709v1) | 2612.19709v1 | 12 |
 | 2026-12-12 | [CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming](https://arxiv.org/abs/2612.19702v1) | 2612.19702v1 | 6 |

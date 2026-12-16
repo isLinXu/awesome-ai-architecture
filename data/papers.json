@@ -130783,6 +130783,312 @@
       "category": "compression",
       "published": "2026-11-23",
       "score": 11
+    },
+    "2612.23953v1": {
+      "title": "Randomized Spot Checks Certify Sparse Attention on Any Prompt Stream",
+      "category": "efficient-attention",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23940v1": {
+      "title": "Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing",
+      "category": "efficient-attention",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23927v1": {
+      "title": "Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-15",
+      "score": 7
+    },
+    "2612.23910v1": {
+      "title": "Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23896v1": {
+      "title": "Rebase, Don't Re-Anchor: Exact Route Reuse for Long-Context Decoding without Full Rescoring",
+      "category": "efficient-attention",
+      "published": "2026-12-15",
+      "score": 7
+    },
+    "2612.23679v1": {
+      "title": "CoPI: Efficient Near-State Replay for Speculative Decoding with Linear Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23239v1": {
+      "title": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
+      "category": "efficient-attention",
+      "published": "2026-12-14",
+      "score": 6
+    },
+    "2612.25128v1": {
+      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "category": "position-normalization",
+      "published": "2026-12-15",
+      "score": 10
+    },
+    "2612.24951v1": {
+      "title": "Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective",
+      "category": "position-normalization",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.24572v1": {
+      "title": "IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition",
+      "category": "position-normalization",
+      "published": "2026-12-15",
+      "score": 10
+    },
+    "2612.23668v1": {
+      "title": "Rigid Positional Encoding for Multi-View Transformers",
+      "category": "position-normalization",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.24309v1": {
+      "title": "Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters",
+      "category": "ffn-moe",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.24012v1": {
+      "title": "Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters",
+      "category": "ffn-moe",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23584v1": {
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "category": "ffn-moe",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.16587v3": {
+      "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+      "category": "ffn-moe",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2612.02954v3": {
+      "title": "Beyond Routing Flips: How Numerical Mismatch Changes Learning Signals in Mixture-of-Experts Reinforcement Learning",
+      "category": "ffn-moe",
+      "published": "2026-12-02",
+      "score": 6
+    },
+    "2612.24319v1": {
+      "title": "From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.24270v1": {
+      "title": "Deep State Space Model Predictive Control for Quadrotor Trajectory Tracking",
+      "category": "beyond-transformer",
+      "published": "2026-12-15",
+      "score": 8
+    },
+    "2612.23920v1": {
+      "title": "Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-15",
+      "score": 7
+    },
+    "2612.25092v1": {
+      "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+      "category": "tokenization",
+      "published": "2026-12-15",
+      "score": 14
+    },
+    "2612.24770v1": {
+      "title": "ToMATOS: Tokens Meaningfully Aligned to Object Semantics",
+      "category": "tokenization",
+      "published": "2026-12-15",
+      "score": 10
+    },
+    "2612.24502v1": {
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "category": "tokenization",
+      "published": "2026-12-15",
+      "score": 10
+    },
+    "2612.23873v1": {
+      "title": "NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions",
+      "category": "tokenization",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23719v1": {
+      "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+      "category": "tokenization",
+      "published": "2026-12-15",
+      "score": 10
+    },
+    "2612.23664v1": {
+      "title": "InDIM: Compact Encoders for Indian Languages",
+      "category": "tokenization",
+      "published": "2026-12-15",
+      "score": 7
+    },
+    "2612.24452v1": {
+      "title": "Coupled Weight Decay Inflates Forgetting in Continual Learning",
+      "category": "optimizers",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23987v1": {
+      "title": "A Diagonalization-Based Preconditioner for Crank-Nicolson Discretized Parabolic Optimal Control Problems",
+      "category": "optimizers",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23077v1": {
+      "title": "GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution",
+      "category": "optimizers",
+      "published": "2026-12-13",
+      "score": 8
+    },
+    "2612.12284v5": {
+      "title": "The Nature of Optimization in Deep Learning",
+      "category": "optimizers",
+      "published": "2026-12-08",
+      "score": 9
+    },
+    "2612.25139v1": {
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.24643v1": {
+      "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.24602v1": {
+      "title": "Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.24385v1": {
+      "title": "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 9
+    },
+    "2612.24377v1": {
+      "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 9
+    },
+    "2612.24367v1": {
+      "title": "Accumulating Local Pruning Constraints for Exact Max-SAT",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 8
+    },
+    "2612.24291v1": {
+      "title": "ConciseQuant: Suppressing Redundant Reflection in Post-Training Quantization for Reasoning Models",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 11
+    },
+    "2612.24159v1": {
+      "title": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 24
+    },
+    "2612.24052v1": {
+      "title": "Quantization of electric charge and electrostrong interaction",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23894v1": {
+      "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 6
+    },
+    "2612.23864v1": {
+      "title": "Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 11
+    },
+    "2612.23843v1": {
+      "title": "Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 7
+    },
+    "2612.23758v1": {
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 18
+    },
+    "2612.23595v1": {
+      "title": "Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 9
+    },
+    "2612.23576v1": {
+      "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 8
+    },
+    "2612.23525v1": {
+      "title": "Class-Preserving Cross-Modal Knowledge Distillation",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 10
+    },
+    "2612.23488v1": {
+      "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+      "category": "compression",
+      "published": "2026-12-15",
+      "score": 10
+    },
+    "2612.23168v1": {
+      "title": "Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders",
+      "category": "compression",
+      "published": "2026-12-14",
+      "score": 7
+    },
+    "2612.21769v2": {
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "category": "compression",
+      "published": "2026-12-14",
+      "score": 6
+    },
+    "2612.23087v1": {
+      "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+      "category": "compression",
+      "published": "2026-12-13",
+      "score": 13
+    },
+    "2612.09642v2": {
+      "title": "Persona Lives in the Window: Activation Forgets, Text Remembers",
+      "category": "compression",
+      "published": "2026-12-06",
+      "score": 8
+    },
+    "2612.02719v3": {
+      "title": "The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 6
     }
   }
 }

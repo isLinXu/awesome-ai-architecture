@@ -29,6 +29,8 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-15 | [Coupled Weight Decay Inflates Forgetting in Continual Learning](https://arxiv.org/abs/2612.24452v1) | 2612.24452v1 | 6 |
+| 2026-12-15 | [A Diagonalization-Based Preconditioner for Crank-Nicolson Discretized Parabolic Optimal Control Problems](https://arxiv.org/abs/2612.23987v1) | 2612.23987v1 | 6 |
 | 2026-12-14 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](https://arxiv.org/abs/2612.22663v1) | 2612.22663v1 | 6 |
 | 2026-12-14 | [Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training](https://arxiv.org/abs/2612.22083v1) | 2612.22083v1 | 8 |
 | 2026-12-14 | [On Learning Rates and Convergence of Muon via Integral Quadratic Constraints](https://arxiv.org/abs/2612.21726v1) | 2612.21726v1 | 13 |
@@ -39,6 +41,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-13 | [Sharpness-Regularized Gradient Descent: A Framework that Explicitly Promotes Flatness --- at No Additional Cost](https://arxiv.org/abs/2612.20657v1) | 2612.20657v1 | 7 |
 | 2026-12-13 | [Marc: Preserving Adaptive Updates with Limited Optimizer State](https://arxiv.org/abs/2612.20521v1) | 2612.20521v1 | 11 |
 | 2026-12-13 | [Safe Gradient Flows for Mean-Covariance Optimization](https://arxiv.org/abs/2612.20354v1) | 2612.20354v1 | 6 |
+| 2026-12-13 | [GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution](https://arxiv.org/abs/2612.23077v1) | 2612.23077v1 | 8 |
 | 2026-12-12 | [Algebraic Decomposition of the Fisher Matrix: Where Kronecker Approximations Lose Information](https://arxiv.org/abs/2612.20195v1) | 2612.20195v1 | 9 |
 | 2026-12-12 | [Shaping Gradient Feedback through Parameter Interventions for Language Model Pretraining](https://arxiv.org/abs/2612.20176v1) | 2612.20176v1 | 9 |
 | 2026-12-11 | [Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss](https://arxiv.org/abs/2612.18800v1) | 2612.18800v1 | 6 |
@@ -70,6 +73,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-08 | [Gradient Descent Convergence and Second-Order Analysis of the Sliced-Wasserstein Distance](https://arxiv.org/abs/2612.14031v1) | 2612.14031v1 | 8 |
 | 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v3) | 2612.12284v3 | 9 |
 | 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v4) | 2612.12284v4 | 9 |
+| 2026-12-08 | [The Nature of Optimization in Deep Learning](https://arxiv.org/abs/2612.12284v5) | 2612.12284v5 | 9 |
 | 2026-12-07 | [Correcting AdamW Momentum with Feed-Forward Output Displacements](https://arxiv.org/abs/2612.11502v1) | 2612.11502v1 | 8 |
 | 2026-12-07 | [Directional Rank Conditions and Multiplier-Independent Second-Order Optimality in Nonlinear Programming](https://arxiv.org/abs/2612.11373v1) | 2612.11373v1 | 6 |
 | 2026-12-07 | [Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR](https://arxiv.org/abs/2612.11064v1) | 2612.11064v1 | 7 |
