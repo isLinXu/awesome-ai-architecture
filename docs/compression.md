@@ -28,6 +28,13 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-16 | [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](https://arxiv.org/abs/2612.26652v1) | 2612.26652v1 | 10 |
+| 2026-12-16 | [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488v1) | 2612.26488v1 | 6 |
+| 2026-12-16 | [Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution](https://arxiv.org/abs/2612.26217v1) | 2612.26217v1 | 9 |
+| 2026-12-16 | [DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission](https://arxiv.org/abs/2612.26169v1) | 2612.26169v1 | 6 |
+| 2026-12-16 | [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979v1) | 2612.25979v1 | 6 |
+| 2026-12-16 | [OVERTONE: Decoupling Block-Diffusion Proposals from Evolving Autoregressive Backbones](https://arxiv.org/abs/2612.25785v1) | 2612.25785v1 | 8 |
+| 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768v1) | 2612.25768v1 | 6 |
 | 2026-12-15 | [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](https://arxiv.org/abs/2612.25139v1) | 2612.25139v1 | 6 |
 | 2026-12-15 | [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643v1) | 2612.24643v1 | 6 |
 | 2026-12-15 | [Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning](https://arxiv.org/abs/2612.24602v1) | 2612.24602v1 | 6 |
@@ -130,6 +137,7 @@
 | 2026-12-09 | [AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference](https://arxiv.org/abs/2612.14279v1) | 2612.14279v1 | 7 |
 | 2026-12-09 | [Bias in Quantized MLLMs: Abstention Shifts and Output Instability](https://arxiv.org/abs/2612.18591v1) | 2612.18591v1 | 7 |
 | 2026-12-09 | [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336v2) | 2612.15336v2 | 7 |
+| 2026-12-09 | [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](https://arxiv.org/abs/2612.15379v2) | 2612.15379v2 | 11 |
 | 2026-12-08 | [FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning](https://arxiv.org/abs/2612.13625v1) | 2612.13625v1 | 8 |
 | 2026-12-08 | [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](https://arxiv.org/abs/2612.13444v1) | 2612.13444v1 | 7 |
 | 2026-12-08 | [VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits](https://arxiv.org/abs/2612.13263v1) | 2612.13263v1 | 8 |
@@ -145,6 +153,7 @@
 | 2026-12-08 | [Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations](https://arxiv.org/abs/2612.14033v2) | 2612.14033v2 | 11 |
 | 2026-12-08 | [Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models](https://arxiv.org/abs/2612.13983v1) | 2612.13983v1 | 8 |
 | 2026-12-08 | [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385v2) | 2612.12385v2 | 10 |
+| 2026-12-08 | [VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits](https://arxiv.org/abs/2612.13263v2) | 2612.13263v2 | 7 |
 | 2026-12-07 | [Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs](https://arxiv.org/abs/2612.11430v1) | 2612.11430v1 | 12 |
 | 2026-12-07 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](https://arxiv.org/abs/2612.11281v1) | 2612.11281v1 | 26 |
 | 2026-12-07 | [Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators](https://arxiv.org/abs/2612.10893v1) | 2612.10893v1 | 14 |
@@ -397,6 +406,7 @@
 | 2026-11-23 | [Training-Free Progressive LLM Quantization via Gaussian-Motivated Residual-Sign Refinement](https://arxiv.org/abs/2611.31089v2) | 2611.31089v2 | 7 |
 | 2026-11-23 | [Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models](https://arxiv.org/abs/2611.30178v2) | 2611.30178v2 | 13 |
 | 2026-11-23 | [Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models](https://arxiv.org/abs/2611.30195v4) | 2611.30195v4 | 11 |
+| 2026-11-23 | [Distillation of a Normalising Flow into a Compact Symbolic Expression for Real-Time Anomaly Detection at the LHC Level-1 Trigger](https://arxiv.org/abs/2611.30896v2) | 2611.30896v2 | 13 |
 | 2026-11-22 | [Interface currents of magnetized differential systems: quantization and bulk-interface correspondence](https://arxiv.org/abs/2611.29719v1) | 2611.29719v1 | 6 |
 | 2026-11-22 | [MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification](https://arxiv.org/abs/2611.29690v1) | 2611.29690v1 | 7 |
 | 2026-11-22 | [Estimating Silenced Tokens in Quantized LLMs](https://arxiv.org/abs/2611.29536v1) | 2611.29536v1 | 8 |
@@ -437,6 +447,7 @@
 | 2026-11-19 | [Don't Lose the Future: Latent-Aware 4-Bit Quantization of World Action Models](https://arxiv.org/abs/2611.25614v1) | 2611.25614v1 | 12 |
 | 2026-11-19 | [Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs](https://arxiv.org/abs/2611.25537v1) | 2611.25537v1 | 6 |
 | 2026-11-19 | [RoCoKV: Accelerating LLM Inference Serving through Uncertainty and Redundancy Aware KV Cache Compression](https://arxiv.org/abs/2611.25433v1) | 2611.25433v1 | 7 |
+| 2026-11-19 | [Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs](https://arxiv.org/abs/2611.25537v2) | 2611.25537v2 | 6 |
 | 2026-11-18 | [Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices](https://arxiv.org/abs/2611.24805v1) | 2611.24805v1 | 8 |
 | 2026-11-18 | [Zonotopic Analysis of Quantization Error in Neural Networks](https://arxiv.org/abs/2611.24648v1) | 2611.24648v1 | 6 |
 | 2026-11-18 | [Sparse designs via quantization of the uniform measure on high-dimensional hypercubes](https://arxiv.org/abs/2611.24507v1) | 2611.24507v1 | 9 |

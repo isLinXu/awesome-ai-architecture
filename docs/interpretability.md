@@ -25,6 +25,7 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-16 | [Generative Artificial Intelligence](https://arxiv.org/abs/2612.26960v1) | 2612.26960v1 | 7 |
 | 2026-12-13 | [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](https://arxiv.org/abs/2612.20402v1) | 2612.20402v1 | 6 |
 | 2026-11-30 | [LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics](https://arxiv.org/abs/2611.41539v1) | 2611.41539v1 | 8 |
 | 2026-11-28 | [Object Context Leaves a Halo: Probing How DINOv2 Background Tokens Depend on Nearby Objects](https://arxiv.org/abs/2611.38798v1) | 2611.38798v1 | 7 |

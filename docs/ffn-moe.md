@@ -30,9 +30,13 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-16 | [ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs](https://arxiv.org/abs/2612.27039v1) | 2612.27039v1 | 8 |
+| 2026-12-16 | [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference](https://arxiv.org/abs/2612.25731v1) | 2612.25731v1 | 8 |
 | 2026-12-15 | [Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters](https://arxiv.org/abs/2612.24309v1) | 2612.24309v1 | 6 |
 | 2026-12-15 | [Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters](https://arxiv.org/abs/2612.24012v1) | 2612.24012v1 | 6 |
 | 2026-12-15 | [A Gated MLP Is a Mixture of Rank-1 Experts](https://arxiv.org/abs/2612.23584v1) | 2612.23584v1 | 6 |
+| 2026-12-15 | [CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions](https://arxiv.org/abs/2612.25649v1) | 2612.25649v1 | 6 |
+| 2026-12-15 | [Induced Correlation Mixture-of-Experts in Federated Fusion](https://arxiv.org/abs/2612.25509v1) | 2612.25509v1 | 6 |
 | 2026-12-14 | [M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](https://arxiv.org/abs/2612.21671v1) | 2612.21671v1 | 8 |
 | 2026-12-13 | [Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs](https://arxiv.org/abs/2612.21007v1) | 2612.21007v1 | 8 |
 | 2026-12-13 | [AttestMoE: Adaptive and Efficient Attestation Framework for Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.20456v1) | 2612.20456v1 | 6 |
@@ -58,6 +62,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-12-08 | [Do Mixture-of-Experts Transformers Repair Routing Errors?](https://arxiv.org/abs/2612.12529v1) | 2612.12529v1 | 8 |
 | 2026-12-08 | [DepM$^3$: Modality-Agnostic Mixture-of-Experts with Mamba for Depression Detection](https://arxiv.org/abs/2612.12477v1) | 2612.12477v1 | 6 |
 | 2026-12-08 | [Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing](https://arxiv.org/abs/2612.12350v1) | 2612.12350v1 | 10 |
+| 2026-12-08 | [How Predictable Is Expert Routing in MoE Models?](https://arxiv.org/abs/2612.13265v2) | 2612.13265v2 | 13 |
 | 2026-12-07 | [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015v1) | 2612.11015v1 | 6 |
 | 2026-12-07 | [The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference](https://arxiv.org/abs/2612.10721v1) | 2612.10721v1 | 10 |
 | 2026-12-07 | [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10513v1) | 2612.10513v1 | 6 |

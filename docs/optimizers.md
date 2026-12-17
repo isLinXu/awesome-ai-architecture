@@ -29,6 +29,8 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-16 | [Discovery Reach and Spin Identification of Magnetic Monopoles at a Muon Collider](https://arxiv.org/abs/2612.27080v1) | 2612.27080v1 | 6 |
+| 2026-12-16 | [First-Order Optimization via Curvature Separation: Uncovering Larger Learning Rates and Sign-Based Updates for Deep Learning](https://arxiv.org/abs/2612.26282v1) | 2612.26282v1 | 14 |
 | 2026-12-15 | [Coupled Weight Decay Inflates Forgetting in Continual Learning](https://arxiv.org/abs/2612.24452v1) | 2612.24452v1 | 6 |
 | 2026-12-15 | [A Diagonalization-Based Preconditioner for Crank-Nicolson Discretized Parabolic Optimal Control Problems](https://arxiv.org/abs/2612.23987v1) | 2612.23987v1 | 6 |
 | 2026-12-14 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](https://arxiv.org/abs/2612.22663v1) | 2612.22663v1 | 6 |
@@ -42,6 +44,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-13 | [Marc: Preserving Adaptive Updates with Limited Optimizer State](https://arxiv.org/abs/2612.20521v1) | 2612.20521v1 | 11 |
 | 2026-12-13 | [Safe Gradient Flows for Mean-Covariance Optimization](https://arxiv.org/abs/2612.20354v1) | 2612.20354v1 | 6 |
 | 2026-12-13 | [GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution](https://arxiv.org/abs/2612.23077v1) | 2612.23077v1 | 8 |
+| 2026-12-13 | [GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution](https://arxiv.org/abs/2612.23077v2) | 2612.23077v2 | 8 |
 | 2026-12-12 | [Algebraic Decomposition of the Fisher Matrix: Where Kronecker Approximations Lose Information](https://arxiv.org/abs/2612.20195v1) | 2612.20195v1 | 9 |
 | 2026-12-12 | [Shaping Gradient Feedback through Parameter Interventions for Language Model Pretraining](https://arxiv.org/abs/2612.20176v1) | 2612.20176v1 | 9 |
 | 2026-12-11 | [Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss](https://arxiv.org/abs/2612.18800v1) | 2612.18800v1 | 6 |
@@ -59,6 +62,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-10 | [Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method](https://arxiv.org/abs/2612.15946v1) | 2612.15946v1 | 6 |
 | 2026-12-10 | [Do Dead Units Stay Dead? A Unit-Level Study of Loss of Plasticity](https://arxiv.org/abs/2612.17786v1) | 2612.17786v1 | 7 |
 | 2026-12-10 | [Second-Order Rigid-Body Dynamics Derivatives: A Recursive Method for the Vector-Tensor Product](https://arxiv.org/abs/2612.17758v1) | 2612.17758v1 | 6 |
+| 2026-12-10 | [Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method](https://arxiv.org/abs/2612.15946v2) | 2612.15946v2 | 6 |
 | 2026-12-09 | [Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization](https://arxiv.org/abs/2612.15448v1) | 2612.15448v1 | 7 |
 | 2026-12-09 | [Unlocking Pretrained Optimizers for Constrained Black-Box Optimization](https://arxiv.org/abs/2612.15387v1) | 2612.15387v1 | 6 |
 | 2026-12-09 | [VFA: Variance-Feedback Accelerator](https://arxiv.org/abs/2612.14865v1) | 2612.14865v1 | 7 |

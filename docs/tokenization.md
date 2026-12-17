@@ -25,6 +25,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-16 | [Implicit Neural Tokenizers](https://arxiv.org/abs/2612.26601v1) | 2612.26601v1 | 14 |
 | 2026-12-15 | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092v1) | 2612.25092v1 | 14 |
 | 2026-12-15 | [ToMATOS: Tokens Meaningfully Aligned to Object Semantics](https://arxiv.org/abs/2612.24770v1) | 2612.24770v1 | 10 |
 | 2026-12-15 | [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502v1) | 2612.24502v1 | 10 |

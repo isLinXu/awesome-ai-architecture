@@ -43,12 +43,16 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-16 | [RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution](https://arxiv.org/abs/2612.25912v1) | 2612.25912v1 | 10 |
+| 2026-12-16 | [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.25814v1) | 2612.25814v1 | 6 |
+| 2026-12-16 | [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](https://arxiv.org/abs/2612.25687v1) | 2612.25687v1 | 6 |
 | 2026-12-15 | [Randomized Spot Checks Certify Sparse Attention on Any Prompt Stream](https://arxiv.org/abs/2612.23953v1) | 2612.23953v1 | 6 |
 | 2026-12-15 | [Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing](https://arxiv.org/abs/2612.23940v1) | 2612.23940v1 | 6 |
 | 2026-12-15 | [Facet: Query-Anchored Tangent Summaries of Skipped Chunks for Long-Context Attention](https://arxiv.org/abs/2612.23927v1) | 2612.23927v1 | 7 |
 | 2026-12-15 | [Certify with Cheap Keys, Attend with Exact Ones: Shadow-Key Mass Certificates for Sparse Attention](https://arxiv.org/abs/2612.23910v1) | 2612.23910v1 | 6 |
 | 2026-12-15 | [Rebase, Don't Re-Anchor: Exact Route Reuse for Long-Context Decoding without Full Rescoring](https://arxiv.org/abs/2612.23896v1) | 2612.23896v1 | 7 |
 | 2026-12-15 | [CoPI: Efficient Near-State Replay for Speculative Decoding with Linear Attention](https://arxiv.org/abs/2612.23679v1) | 2612.23679v1 | 6 |
+| 2026-12-15 | [CoPI: Efficient Near-State Replay for Speculative Decoding with Linear Attention](https://arxiv.org/abs/2612.23679v2) | 2612.23679v2 | 6 |
 | 2026-12-14 | [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714v1) | 2612.22714v1 | 6 |
 | 2026-12-14 | [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](https://arxiv.org/abs/2612.22688v1) | 2612.22688v1 | 10 |
 | 2026-12-14 | [BCA: Bidirectional Causal Attention](https://arxiv.org/abs/2612.22625v1) | 2612.22625v1 | 8 |
@@ -66,6 +70,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-10 | [FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks](https://arxiv.org/abs/2612.16070v1) | 2612.16070v1 | 6 |
 | 2026-12-10 | [CanonSparse: Replaying Sparse Computation Patterns for Efficient Long-Context Reinforcement Learning](https://arxiv.org/abs/2612.16055v1) | 2612.16055v1 | 7 |
 | 2026-12-10 | [Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement](https://arxiv.org/abs/2612.17562v1) | 2612.17562v1 | 6 |
+| 2026-12-10 | [Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](https://arxiv.org/abs/2612.16349v2) | 2612.16349v2 | 6 |
 | 2026-12-09 | [HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference](https://arxiv.org/abs/2612.15731v1) | 2612.15731v1 | 6 |
 | 2026-12-09 | [SparseHBF: Efficient KV Management for Native Sparse Attention on High-Bandwidth Flash](https://arxiv.org/abs/2612.15728v1) | 2612.15728v1 | 14 |
 | 2026-12-09 | [UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v1) | 2612.15197v1 | 10 |
