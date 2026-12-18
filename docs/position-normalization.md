@@ -33,12 +33,16 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-17 | [PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers](https://arxiv.org/abs/2612.28346v1) | 2612.28346v1 | 6 |
+| 2026-12-17 | [PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding](https://arxiv.org/abs/2612.27824v1) | 2612.27824v1 | 8 |
 | 2026-12-16 | [Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation](https://arxiv.org/abs/2612.26243v1) | 2612.26243v1 | 18 |
 | 2026-12-16 | [Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers](https://arxiv.org/abs/2612.25899v1) | 2612.25899v1 | 6 |
+| 2026-12-16 | [Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance](https://arxiv.org/abs/2612.27635v1) | 2612.27635v1 | 12 |
 | 2026-12-15 | [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128v1) | 2612.25128v1 | 10 |
 | 2026-12-15 | [Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective](https://arxiv.org/abs/2612.24951v1) | 2612.24951v1 | 6 |
 | 2026-12-15 | [IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition](https://arxiv.org/abs/2612.24572v1) | 2612.24572v1 | 10 |
 | 2026-12-15 | [Rigid Positional Encoding for Multi-View Transformers](https://arxiv.org/abs/2612.23668v1) | 2612.23668v1 | 6 |
+| 2026-12-15 | [Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective](https://arxiv.org/abs/2612.24951v2) | 2612.24951v2 | 6 |
 | 2026-12-12 | [One Learning Rate, Many Positional Steps: Position-Aware RoPE Preconditioning](https://arxiv.org/abs/2612.20186v1) | 2612.20186v1 | 6 |
 | 2026-12-12 | [Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV](https://arxiv.org/abs/2612.19709v1) | 2612.19709v1 | 12 |
 | 2026-12-12 | [CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming](https://arxiv.org/abs/2612.19702v1) | 2612.19702v1 | 6 |
@@ -49,6 +53,7 @@
 | 2026-12-09 | [RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1) | 2612.15158v1 | 12 |
 | 2026-12-09 | [Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model](https://arxiv.org/abs/2612.14880v1) | 2612.14880v1 | 8 |
 | 2026-12-09 | [Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777v1) | 2612.14777v1 | 10 |
+| 2026-12-09 | [Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777v2) | 2612.14777v2 | 10 |
 | 2026-12-08 | [Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M](https://arxiv.org/abs/2612.13092v1) | 2612.13092v1 | 7 |
 | 2026-12-07 | [Revealing Object Localization Mechanisms via Implicit Coordinates and Scale in LVLMs](https://arxiv.org/abs/2612.10504v1) | 2612.10504v1 | 10 |
 | 2026-12-06 | [ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders](https://arxiv.org/abs/2612.09748v1) | 2612.09748v1 | 8 |

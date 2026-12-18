@@ -25,7 +25,18 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-17 | [Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](https://arxiv.org/abs/2612.29421v1) | 2612.29421v1 | 6 |
+| 2026-12-17 | [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://arxiv.org/abs/2612.28897v1) | 2612.28897v1 | 7 |
+| 2026-12-17 | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](https://arxiv.org/abs/2612.28884v1) | 2612.28884v1 | 14 |
+| 2026-12-17 | [Towards a Universal Optical Foundation Model for Earth Observation](https://arxiv.org/abs/2612.28858v1) | 2612.28858v1 | 11 |
+| 2026-12-17 | [MolToken: Scaling a Molecular Foundation Model with Unified Graph Tokenization across Chemical and Biological Space](https://arxiv.org/abs/2612.28622v1) | 2612.28622v1 | 10 |
+| 2026-12-17 | [Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking](https://arxiv.org/abs/2612.28607v1) | 2612.28607v1 | 9 |
+| 2026-12-17 | [Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding](https://arxiv.org/abs/2612.28536v1) | 2612.28536v1 | 8 |
+| 2026-12-17 | [From Linguistic Information Density to Pretraining Efficiency: Evidence from Chinese-English Parallel Texts](https://arxiv.org/abs/2612.28351v1) | 2612.28351v1 | 12 |
+| 2026-12-17 | [Control-Aware Tokenization for Video World Models of Physical Interaction](https://arxiv.org/abs/2612.28335v1) | 2612.28335v1 | 10 |
+| 2026-12-17 | [IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation](https://arxiv.org/abs/2612.28156v1) | 2612.28156v1 | 8 |
 | 2026-12-16 | [Implicit Neural Tokenizers](https://arxiv.org/abs/2612.26601v1) | 2612.26601v1 | 14 |
+| 2026-12-16 | [MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages](https://arxiv.org/abs/2612.27322v1) | 2612.27322v1 | 8 |
 | 2026-12-15 | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092v1) | 2612.25092v1 | 14 |
 | 2026-12-15 | [ToMATOS: Tokens Meaningfully Aligned to Object Semantics](https://arxiv.org/abs/2612.24770v1) | 2612.24770v1 | 10 |
 | 2026-12-15 | [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502v1) | 2612.24502v1 | 10 |

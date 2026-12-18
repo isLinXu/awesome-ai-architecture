@@ -29,8 +29,18 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-17 | [ReAdam: Reformulating Adam for Low-bit Quantization](https://arxiv.org/abs/2612.29311v1) | 2612.29311v1 | 11 |
+| 2026-12-17 | [Quantum Interior Point Methods for Second-Order Cone Optimization Problems](https://arxiv.org/abs/2612.29163v1) | 2612.29163v1 | 7 |
+| 2026-12-17 | [NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization](https://arxiv.org/abs/2612.29053v1) | 2612.29053v1 | 9 |
+| 2026-12-17 | [Order-Invariant Online Learning Forces an Exponential Family](https://arxiv.org/abs/2612.28764v1) | 2612.28764v1 | 7 |
+| 2026-12-17 | [FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms](https://arxiv.org/abs/2612.28684v1) | 2612.28684v1 | 14 |
+| 2026-12-17 | [Tangent Geometry Structures Fine-Tuning Forgetting](https://arxiv.org/abs/2612.28623v1) | 2612.28623v1 | 9 |
+| 2026-12-17 | [Multiple Shooting for Gradient-Based Planning with World Models](https://arxiv.org/abs/2612.27954v1) | 2612.27954v1 | 9 |
 | 2026-12-16 | [Discovery Reach and Spin Identification of Magnetic Monopoles at a Muon Collider](https://arxiv.org/abs/2612.27080v1) | 2612.27080v1 | 6 |
 | 2026-12-16 | [First-Order Optimization via Curvature Separation: Uncovering Larger Learning Rates and Sign-Based Updates for Deep Learning](https://arxiv.org/abs/2612.26282v1) | 2612.26282v1 | 14 |
+| 2026-12-16 | [Online Subspace Tracking for Kronecker Preconditioners: Partial-Refresh SOAP and Low-Rank Coupled KL-Shampoo](https://arxiv.org/abs/2612.27616v1) | 2612.27616v1 | 17 |
+| 2026-12-16 | [The CRB--Rate Region of MIMO Integrated Sensing and Communication: Exact Structure and Second-Order Asymptotics in the Coherence Length](https://arxiv.org/abs/2612.27528v1) | 2612.27528v1 | 6 |
+| 2026-12-16 | [On Target Update Schedules in Q-learning Under Independent and Markovian Sampling](https://arxiv.org/abs/2612.27450v1) | 2612.27450v1 | 6 |
 | 2026-12-15 | [Coupled Weight Decay Inflates Forgetting in Continual Learning](https://arxiv.org/abs/2612.24452v1) | 2612.24452v1 | 6 |
 | 2026-12-15 | [A Diagonalization-Based Preconditioner for Crank-Nicolson Discretized Parabolic Optimal Control Problems](https://arxiv.org/abs/2612.23987v1) | 2612.23987v1 | 6 |
 | 2026-12-14 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](https://arxiv.org/abs/2612.22663v1) | 2612.22663v1 | 6 |

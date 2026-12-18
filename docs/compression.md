@@ -28,6 +28,15 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-17 | [In-Context Learning as a Rehearsal of Recovery for Depth Pruning](https://arxiv.org/abs/2612.29360v1) | 2612.29360v1 | 6 |
+| 2026-12-17 | [SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](https://arxiv.org/abs/2612.29124v1) | 2612.29124v1 | 6 |
+| 2026-12-17 | [Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition](https://arxiv.org/abs/2612.28813v1) | 2612.28813v1 | 6 |
+| 2026-12-17 | [Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models](https://arxiv.org/abs/2612.28714v1) | 2612.28714v1 | 8 |
+| 2026-12-17 | [On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs](https://arxiv.org/abs/2612.28663v1) | 2612.28663v1 | 15 |
+| 2026-12-17 | [GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435v1) | 2612.28435v1 | 8 |
+| 2026-12-17 | [FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression](https://arxiv.org/abs/2612.28182v1) | 2612.28182v1 | 8 |
+| 2026-12-17 | [Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning](https://arxiv.org/abs/2612.28168v1) | 2612.28168v1 | 11 |
+| 2026-12-17 | [What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models](https://arxiv.org/abs/2612.27951v1) | 2612.27951v1 | 7 |
 | 2026-12-16 | [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](https://arxiv.org/abs/2612.26652v1) | 2612.26652v1 | 10 |
 | 2026-12-16 | [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488v1) | 2612.26488v1 | 6 |
 | 2026-12-16 | [Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution](https://arxiv.org/abs/2612.26217v1) | 2612.26217v1 | 9 |
@@ -35,6 +44,8 @@
 | 2026-12-16 | [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979v1) | 2612.25979v1 | 6 |
 | 2026-12-16 | [OVERTONE: Decoupling Block-Diffusion Proposals from Evolving Autoregressive Backbones](https://arxiv.org/abs/2612.25785v1) | 2612.25785v1 | 8 |
 | 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768v1) | 2612.25768v1 | 6 |
+| 2026-12-16 | [HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory](https://arxiv.org/abs/2612.27603v1) | 2612.27603v1 | 6 |
+| 2026-12-16 | [Model Compression and Inference Acceleration for Large Language Models: A Survey](https://arxiv.org/abs/2612.27335v1) | 2612.27335v1 | 12 |
 | 2026-12-15 | [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](https://arxiv.org/abs/2612.25139v1) | 2612.25139v1 | 6 |
 | 2026-12-15 | [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643v1) | 2612.24643v1 | 6 |
 | 2026-12-15 | [Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning](https://arxiv.org/abs/2612.24602v1) | 2612.24602v1 | 6 |
@@ -293,6 +304,7 @@
 | 2026-11-30 | [Quantization Everywhere with Rotated Fourier Surrogate](https://arxiv.org/abs/2612.00568v2) | 2612.00568v2 | 11 |
 | 2026-11-30 | [Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation](https://arxiv.org/abs/2612.10506v1) | 2612.10506v1 | 32 |
 | 2026-11-30 | [Distributional Fidelity Matters: Recovering Low-Bit Diffusion Generators](https://arxiv.org/abs/2612.08127v1) | 2612.08127v1 | 8 |
+| 2026-11-30 | [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893v2) | 2611.41893v2 | 7 |
 | 2026-11-29 | [Decoupled Coarse-to-Fine Learning for Modulo Signal Recovery](https://arxiv.org/abs/2611.39909v1) | 2611.39909v1 | 9 |
 | 2026-11-29 | [One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL](https://arxiv.org/abs/2611.39859v1) | 2611.39859v1 | 8 |
 | 2026-11-29 | [DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller](https://arxiv.org/abs/2611.39696v1) | 2611.39696v1 | 19 |
