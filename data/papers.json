@@ -131575,6 +131575,252 @@
       "category": "compression",
       "published": "2026-11-30",
       "score": 7
+    },
+    "2612.30758v1": {
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30355v1": {
+      "title": "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging",
+      "category": "efficient-attention",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30315v1": {
+      "title": "MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-18",
+      "score": 12
+    },
+    "2612.30145v1": {
+      "title": "NuFormer 2.0: The next generation of finance foundation models",
+      "category": "efficient-attention",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.29854v1": {
+      "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
+      "category": "ffn-moe",
+      "published": "2026-12-18",
+      "score": 8
+    },
+    "2612.29764v1": {
+      "title": "How Many Adapters Does a Mixture-of-Experts Model Need? Shared Expert Adapters for Efficient Tuning and Multi-Tenant Serving",
+      "category": "ffn-moe",
+      "published": "2026-12-17",
+      "score": 8
+    },
+    "2612.29763v1": {
+      "title": "Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling",
+      "category": "ffn-moe",
+      "published": "2026-12-17",
+      "score": 8
+    },
+    "2612.28906v2": {
+      "title": "How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits",
+      "category": "ffn-moe",
+      "published": "2026-12-17",
+      "score": 16
+    },
+    "2612.29460v1": {
+      "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+      "category": "ffn-moe",
+      "published": "2026-12-17",
+      "score": 7
+    },
+    "2612.31011v1": {
+      "title": "FAHA-SR: A Frequency-Aware Hybrid Attention Framework For Efficient Image Super-Resolution",
+      "category": "beyond-transformer",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.29580v1": {
+      "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-17",
+      "score": 11
+    },
+    "2612.26960v2": {
+      "title": "Generative Artificial Intelligence",
+      "category": "interpretability",
+      "published": "2026-12-16",
+      "score": 7
+    },
+    "2612.30310v1": {
+      "title": "PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models",
+      "category": "tokenization",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30152v1": {
+      "title": "Generative Routing Networks for Image Tokenization and Generation",
+      "category": "tokenization",
+      "published": "2026-12-18",
+      "score": 10
+    },
+    "2612.16905v2": {
+      "title": "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization",
+      "category": "tokenization",
+      "published": "2026-12-10",
+      "score": 8
+    },
+    "2612.31010v1": {
+      "title": "Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains",
+      "category": "optimizers",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30934v1": {
+      "title": "GLOO: Hyperparameter-Free Regularization via Geometric Leave-One-Out and Layer-Wise Renormalization Group",
+      "category": "optimizers",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30121v1": {
+      "title": "A second-order decoupled finite element method for Navier-Stokes with optimal fully discrete error estimates for both velocity and pressure",
+      "category": "optimizers",
+      "published": "2026-12-18",
+      "score": 7
+    },
+    "2612.29715v1": {
+      "title": "Optimizers through the Lens of Fixed-Point Iterations",
+      "category": "optimizers",
+      "published": "2026-12-17",
+      "score": 8
+    },
+    "2612.24224v2": {
+      "title": "A Faster Algorithm and a Lower Bound for Computing Gram Matrices",
+      "category": "optimizers",
+      "published": "2026-12-15",
+      "score": 12
+    },
+    "2612.20881v2": {
+      "title": "The Capacity-Achieving Input of Peak-Limited Gaussian Channels: Certified Transition Maps and Second-Order Transitions",
+      "category": "optimizers",
+      "published": "2026-12-13",
+      "score": 6
+    },
+    "2612.31221v1": {
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 8
+    },
+    "2612.31127v1": {
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 7
+    },
+    "2612.31117v1": {
+      "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 10
+    },
+    "2612.31103v1": {
+      "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 8
+    },
+    "2612.31065v1": {
+      "title": "Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30664v1": {
+      "title": "A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30649v1": {
+      "title": "Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 8
+    },
+    "2612.30579v1": {
+      "title": "Learning the Optimized Transformer Structure from Generalized Residual Constrained Training",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30433v1": {
+      "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30324v1": {
+      "title": "SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 7
+    },
+    "2612.30238v1": {
+      "title": "BBQ: Regularizing Binary Scalar Quantization via Batch Normalization",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 6
+    },
+    "2612.30187v1": {
+      "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 7
+    },
+    "2612.30101v1": {
+      "title": "LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization",
+      "category": "compression",
+      "published": "2026-12-18",
+      "score": 8
+    },
+    "2612.29796v1": {
+      "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning",
+      "category": "compression",
+      "published": "2026-12-17",
+      "score": 8
+    },
+    "2612.29759v1": {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "category": "compression",
+      "published": "2026-12-17",
+      "score": 6
+    },
+    "2612.29741v1": {
+      "title": "A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ",
+      "category": "compression",
+      "published": "2026-12-17",
+      "score": 7
+    },
+    "2612.29673v1": {
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "category": "compression",
+      "published": "2026-12-17",
+      "score": 6
+    },
+    "2612.29664v1": {
+      "title": "Optimum-Path Forest-Guided Initialization for Dynamic Sparse Restricted Boltzmann Machines",
+      "category": "compression",
+      "published": "2026-12-17",
+      "score": 8
+    },
+    "2612.26217v2": {
+      "title": "Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution",
+      "category": "compression",
+      "published": "2026-12-16",
+      "score": 9
+    },
+    "2612.17631v2": {
+      "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+      "category": "compression",
+      "published": "2026-12-10",
+      "score": 9
     }
   }
 }

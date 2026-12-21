@@ -28,6 +28,19 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-18 | [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](https://arxiv.org/abs/2612.31221v1) | 2612.31221v1 | 8 |
+| 2026-12-18 | [CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions](https://arxiv.org/abs/2612.31127v1) | 2612.31127v1 | 7 |
+| 2026-12-18 | [Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator](https://arxiv.org/abs/2612.31117v1) | 2612.31117v1 | 10 |
+| 2026-12-18 | [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103v1) | 2612.31103v1 | 8 |
+| 2026-12-18 | [Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning](https://arxiv.org/abs/2612.31065v1) | 2612.31065v1 | 6 |
+| 2026-12-18 | [A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning](https://arxiv.org/abs/2612.30664v1) | 2612.30664v1 | 6 |
+| 2026-12-18 | [Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights](https://arxiv.org/abs/2612.30649v1) | 2612.30649v1 | 8 |
+| 2026-12-18 | [Learning the Optimized Transformer Structure from Generalized Residual Constrained Training](https://arxiv.org/abs/2612.30579v1) | 2612.30579v1 | 6 |
+| 2026-12-18 | [VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](https://arxiv.org/abs/2612.30433v1) | 2612.30433v1 | 6 |
+| 2026-12-18 | [SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding](https://arxiv.org/abs/2612.30324v1) | 2612.30324v1 | 7 |
+| 2026-12-18 | [BBQ: Regularizing Binary Scalar Quantization via Batch Normalization](https://arxiv.org/abs/2612.30238v1) | 2612.30238v1 | 6 |
+| 2026-12-18 | [VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting](https://arxiv.org/abs/2612.30187v1) | 2612.30187v1 | 7 |
+| 2026-12-18 | [LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization](https://arxiv.org/abs/2612.30101v1) | 2612.30101v1 | 8 |
 | 2026-12-17 | [In-Context Learning as a Rehearsal of Recovery for Depth Pruning](https://arxiv.org/abs/2612.29360v1) | 2612.29360v1 | 6 |
 | 2026-12-17 | [SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](https://arxiv.org/abs/2612.29124v1) | 2612.29124v1 | 6 |
 | 2026-12-17 | [Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition](https://arxiv.org/abs/2612.28813v1) | 2612.28813v1 | 6 |
@@ -37,6 +50,11 @@
 | 2026-12-17 | [FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression](https://arxiv.org/abs/2612.28182v1) | 2612.28182v1 | 8 |
 | 2026-12-17 | [Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning](https://arxiv.org/abs/2612.28168v1) | 2612.28168v1 | 11 |
 | 2026-12-17 | [What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models](https://arxiv.org/abs/2612.27951v1) | 2612.27951v1 | 7 |
+| 2026-12-17 | [Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning](https://arxiv.org/abs/2612.29796v1) | 2612.29796v1 | 8 |
+| 2026-12-17 | [Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759v1) | 2612.29759v1 | 6 |
+| 2026-12-17 | [A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ](https://arxiv.org/abs/2612.29741v1) | 2612.29741v1 | 7 |
+| 2026-12-17 | [SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference](https://arxiv.org/abs/2612.29673v1) | 2612.29673v1 | 6 |
+| 2026-12-17 | [Optimum-Path Forest-Guided Initialization for Dynamic Sparse Restricted Boltzmann Machines](https://arxiv.org/abs/2612.29664v1) | 2612.29664v1 | 8 |
 | 2026-12-16 | [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](https://arxiv.org/abs/2612.26652v1) | 2612.26652v1 | 10 |
 | 2026-12-16 | [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488v1) | 2612.26488v1 | 6 |
 | 2026-12-16 | [Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution](https://arxiv.org/abs/2612.26217v1) | 2612.26217v1 | 9 |
@@ -46,6 +64,7 @@
 | 2026-12-16 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](https://arxiv.org/abs/2612.25768v1) | 2612.25768v1 | 6 |
 | 2026-12-16 | [HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory](https://arxiv.org/abs/2612.27603v1) | 2612.27603v1 | 6 |
 | 2026-12-16 | [Model Compression and Inference Acceleration for Large Language Models: A Survey](https://arxiv.org/abs/2612.27335v1) | 2612.27335v1 | 12 |
+| 2026-12-16 | [Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution](https://arxiv.org/abs/2612.26217v2) | 2612.26217v2 | 9 |
 | 2026-12-15 | [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](https://arxiv.org/abs/2612.25139v1) | 2612.25139v1 | 6 |
 | 2026-12-15 | [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643v1) | 2612.24643v1 | 6 |
 | 2026-12-15 | [Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning](https://arxiv.org/abs/2612.24602v1) | 2612.24602v1 | 6 |
@@ -131,6 +150,7 @@
 | 2026-12-10 | [Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment](https://arxiv.org/abs/2612.17631v1) | 2612.17631v1 | 9 |
 | 2026-12-10 | [Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning](https://arxiv.org/abs/2612.17569v1) | 2612.17569v1 | 7 |
 | 2026-12-10 | [DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning](https://arxiv.org/abs/2612.17707v2) | 2612.17707v2 | 7 |
+| 2026-12-10 | [Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment](https://arxiv.org/abs/2612.17631v2) | 2612.17631v2 | 9 |
 | 2026-12-09 | [Latent Quantization and Entropy Coding for CSI Feedback in Time-Varying Massive MIMO](https://arxiv.org/abs/2612.15879v1) | 2612.15879v1 | 16 |
 | 2026-12-09 | [Healing Unlocks Deep Cross-Layer KV Cache Compression](https://arxiv.org/abs/2612.15818v1) | 2612.15818v1 | 7 |
 | 2026-12-09 | [SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation](https://arxiv.org/abs/2612.15740v1) | 2612.15740v1 | 7 |

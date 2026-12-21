@@ -43,6 +43,10 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-18 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758v1) | 2612.30758v1 | 6 |
+| 2026-12-18 | [Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging](https://arxiv.org/abs/2612.30355v1) | 2612.30355v1 | 6 |
+| 2026-12-18 | [MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention](https://arxiv.org/abs/2612.30315v1) | 2612.30315v1 | 12 |
+| 2026-12-18 | [NuFormer 2.0: The next generation of finance foundation models](https://arxiv.org/abs/2612.30145v1) | 2612.30145v1 | 6 |
 | 2026-12-17 | [FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding](https://arxiv.org/abs/2612.28739v1) | 2612.28739v1 | 6 |
 | 2026-12-17 | [On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score](https://arxiv.org/abs/2612.28503v1) | 2612.28503v1 | 8 |
 | 2026-12-17 | [Composable and Exact Context Parallelism for Million-Token LLM Training](https://arxiv.org/abs/2612.28227v1) | 2612.28227v1 | 8 |

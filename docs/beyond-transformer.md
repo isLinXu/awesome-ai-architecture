@@ -37,6 +37,8 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-18 | [FAHA-SR: A Frequency-Aware Hybrid Attention Framework For Efficient Image Super-Resolution](https://arxiv.org/abs/2612.31011v1) | 2612.31011v1 | 6 |
+| 2026-12-17 | [Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models](https://arxiv.org/abs/2612.29580v1) | 2612.29580v1 | 11 |
 | 2026-12-16 | [AquaMamba: Physics-Guided Residual Learning for Underwater Image Enhancement](https://arxiv.org/abs/2612.26991v1) | 2612.26991v1 | 10 |
 | 2026-12-16 | [Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons](https://arxiv.org/abs/2612.27501v1) | 2612.27501v1 | 6 |
 | 2026-12-15 | [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319v1) | 2612.24319v1 | 6 |

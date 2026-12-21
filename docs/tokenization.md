@@ -25,6 +25,8 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-18 | [PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models](https://arxiv.org/abs/2612.30310v1) | 2612.30310v1 | 6 |
+| 2026-12-18 | [Generative Routing Networks for Image Tokenization and Generation](https://arxiv.org/abs/2612.30152v1) | 2612.30152v1 | 10 |
 | 2026-12-17 | [Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](https://arxiv.org/abs/2612.29421v1) | 2612.29421v1 | 6 |
 | 2026-12-17 | [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://arxiv.org/abs/2612.28897v1) | 2612.28897v1 | 7 |
 | 2026-12-17 | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](https://arxiv.org/abs/2612.28884v1) | 2612.28884v1 | 14 |
@@ -59,6 +61,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-12-10 | [From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC](https://arxiv.org/abs/2612.16900v1) | 2612.16900v1 | 10 |
 | 2026-12-10 | [TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting](https://arxiv.org/abs/2612.16676v1) | 2612.16676v1 | 6 |
 | 2026-12-10 | [Luxical 2.0: Upgraded Lexical-Dense Embeddings](https://arxiv.org/abs/2612.17639v1) | 2612.17639v1 | 9 |
+| 2026-12-10 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905v2) | 2612.16905v2 | 8 |
 | 2026-12-09 | [SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale](https://arxiv.org/abs/2612.14240v1) | 2612.14240v1 | 6 |
 | 2026-12-08 | [Syllable-based Tokenization Improves Robustness for Atypical Speech](https://arxiv.org/abs/2612.12935v1) | 2612.12935v1 | 16 |
 | 2026-12-08 | [Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions](https://arxiv.org/abs/2612.12440v1) | 2612.12440v1 | 10 |
