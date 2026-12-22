@@ -43,10 +43,16 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-21 | [Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors](https://arxiv.org/abs/2612.34744v1) | 2612.34744v1 | 6 |
+| 2026-12-21 | [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](https://arxiv.org/abs/2612.34146v1) | 2612.34146v1 | 10 |
+| 2026-12-21 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829v1) | 2612.33829v1 | 6 |
+| 2026-12-20 | [SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee](https://arxiv.org/abs/2612.33740v1) | 2612.33740v1 | 6 |
+| 2026-12-20 | [Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention](https://arxiv.org/abs/2612.33628v1) | 2612.33628v1 | 6 |
 | 2026-12-18 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758v1) | 2612.30758v1 | 6 |
 | 2026-12-18 | [Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging](https://arxiv.org/abs/2612.30355v1) | 2612.30355v1 | 6 |
 | 2026-12-18 | [MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention](https://arxiv.org/abs/2612.30315v1) | 2612.30315v1 | 12 |
 | 2026-12-18 | [NuFormer 2.0: The next generation of finance foundation models](https://arxiv.org/abs/2612.30145v1) | 2612.30145v1 | 6 |
+| 2026-12-18 | [CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models](https://arxiv.org/abs/2612.31652v1) | 2612.31652v1 | 9 |
 | 2026-12-17 | [FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding](https://arxiv.org/abs/2612.28739v1) | 2612.28739v1 | 6 |
 | 2026-12-17 | [On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score](https://arxiv.org/abs/2612.28503v1) | 2612.28503v1 | 8 |
 | 2026-12-17 | [Composable and Exact Context Parallelism for Million-Token LLM Training](https://arxiv.org/abs/2612.28227v1) | 2612.28227v1 | 8 |
@@ -86,6 +92,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-09 | [Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration](https://arxiv.org/abs/2612.14422v1) | 2612.14422v1 | 12 |
 | 2026-12-09 | [QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation](https://arxiv.org/abs/2612.14231v1) | 2612.14231v1 | 6 |
 | 2026-12-09 | [UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](https://arxiv.org/abs/2612.15197v2) | 2612.15197v2 | 10 |
+| 2026-12-09 | [Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU](https://arxiv.org/abs/2612.14543v2) | 2612.14543v2 | 9 |
 | 2026-12-08 | [Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention](https://arxiv.org/abs/2612.12939v1) | 2612.12939v1 | 6 |
 | 2026-12-08 | [StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation](https://arxiv.org/abs/2612.12344v1) | 2612.12344v1 | 6 |
 | 2026-12-08 | [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](https://arxiv.org/abs/2612.13790v1) | 2612.13790v1 | 6 |

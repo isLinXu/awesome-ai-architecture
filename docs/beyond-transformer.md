@@ -37,6 +37,10 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-21 | [A code-agnostic streaming AI decoder for real-time quantum error correction](https://arxiv.org/abs/2612.33981v1) | 2612.33981v1 | 6 |
+| 2026-12-20 | [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943v1) | 2612.32943v1 | 8 |
+| 2026-12-20 | [PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models](https://arxiv.org/abs/2612.32705v1) | 2612.32705v1 | 6 |
+| 2026-12-19 | [ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection](https://arxiv.org/abs/2612.32018v1) | 2612.32018v1 | 6 |
 | 2026-12-18 | [FAHA-SR: A Frequency-Aware Hybrid Attention Framework For Efficient Image Super-Resolution](https://arxiv.org/abs/2612.31011v1) | 2612.31011v1 | 6 |
 | 2026-12-17 | [Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models](https://arxiv.org/abs/2612.29580v1) | 2612.29580v1 | 11 |
 | 2026-12-16 | [AquaMamba: Physics-Guided Residual Learning for Underwater Image Enhancement](https://arxiv.org/abs/2612.26991v1) | 2612.26991v1 | 10 |
@@ -93,6 +97,7 @@
 | 2026-11-24 | [CSC-Mamba: Bridging multimodal convolutional sparse coding and state space models for multi-contrast MRI super-resolution](https://arxiv.org/abs/2611.32144v1) | 2611.32144v1 | 12 |
 | 2026-11-24 | [One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks](https://arxiv.org/abs/2611.33257v1) | 2611.33257v1 | 12 |
 | 2026-11-24 | [SWGDN: Improving Gated Delta Networks with Sliding-Window Attention](https://arxiv.org/abs/2611.33257v2) | 2611.33257v2 | 12 |
+| 2026-11-24 | [SWGDN: Improving Gated Delta Networks with Sliding-Window Attention](https://arxiv.org/abs/2611.33257v3) | 2611.33257v3 | 12 |
 | 2026-11-23 | [SIAMBA: A Pseudo-Siamese Mamba-based Deep Learning Network for Multimodal Flood Change Detection](https://arxiv.org/abs/2611.30938v1) | 2611.30938v1 | 6 |
 | 2026-11-23 | [Yggdrasil: Tree-Routed Recurrent Experts for State Tracking and Fast CPU Inference](https://arxiv.org/abs/2611.29954v1) | 2611.29954v1 | 9 |
 | 2026-11-23 | [Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control](https://arxiv.org/abs/2611.29897v1) | 2611.29897v1 | 8 |

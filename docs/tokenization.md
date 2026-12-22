@@ -25,8 +25,12 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-21 | [Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary](https://arxiv.org/abs/2612.33806v1) | 2612.33806v1 | 16 |
+| 2026-12-20 | [Rethinking Tokenization for Discrete Diffusion Language Models](https://arxiv.org/abs/2612.33198v1) | 2612.33198v1 | 14 |
+| 2026-12-19 | [An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules](https://arxiv.org/abs/2612.32311v1) | 2612.32311v1 | 18 |
 | 2026-12-18 | [PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models](https://arxiv.org/abs/2612.30310v1) | 2612.30310v1 | 6 |
 | 2026-12-18 | [Generative Routing Networks for Image Tokenization and Generation](https://arxiv.org/abs/2612.30152v1) | 2612.30152v1 | 10 |
+| 2026-12-18 | [PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models](https://arxiv.org/abs/2612.30310v2) | 2612.30310v2 | 6 |
 | 2026-12-17 | [Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding](https://arxiv.org/abs/2612.29421v1) | 2612.29421v1 | 6 |
 | 2026-12-17 | [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://arxiv.org/abs/2612.28897v1) | 2612.28897v1 | 7 |
 | 2026-12-17 | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](https://arxiv.org/abs/2612.28884v1) | 2612.28884v1 | 14 |
@@ -56,6 +60,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-12-11 | [The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs](https://arxiv.org/abs/2612.18774v1) | 2612.18774v1 | 10 |
 | 2026-12-11 | [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040v1) | 2612.18040v1 | 8 |
 | 2026-12-11 | [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040v2) | 2612.18040v2 | 8 |
+| 2026-12-11 | [Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks](https://arxiv.org/abs/2612.32792v1) | 2612.32792v1 | 8 |
 | 2026-12-10 | [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](https://arxiv.org/abs/2612.17316v1) | 2612.17316v1 | 8 |
 | 2026-12-10 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905v1) | 2612.16905v1 | 8 |
 | 2026-12-10 | [From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC](https://arxiv.org/abs/2612.16900v1) | 2612.16900v1 | 10 |

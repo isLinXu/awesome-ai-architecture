@@ -30,6 +30,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-18 | [From Digital Library Records to Trust-Grounded Virtual Experts for Knowledge Retention](https://arxiv.org/abs/2612.31496v1) | 2612.31496v1 | 7 |
 | 2026-12-14 | [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](https://arxiv.org/abs/2612.22658v1) | 2612.22658v1 | 11 |
 | 2026-12-11 | [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](https://arxiv.org/abs/2612.18699v1) | 2612.18699v1 | 10 |
 | 2026-12-11 | [Two-Stage Manifold Condensation and Re-Expansion: A Geometric Account of Emergence in Pre-Training](https://arxiv.org/abs/2612.17911v1) | 2612.17911v1 | 7 |
@@ -48,6 +49,7 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 | 2026-11-26 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](https://arxiv.org/abs/2611.35966v1) | 2611.35966v1 | 11 |
 | 2026-11-26 | [Universal scaling law](https://arxiv.org/abs/2611.35517v1) | 2611.35517v1 | 12 |
 | 2026-11-26 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](https://arxiv.org/abs/2611.35966v2) | 2611.35966v2 | 11 |
+| 2026-11-26 | [Universal scaling law](https://arxiv.org/abs/2611.35517v2) | 2611.35517v2 | 12 |
 | 2026-11-25 | [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575v1) | 2611.34575v1 | 9 |
 | 2026-11-25 | [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575v2) | 2611.34575v2 | 9 |
 | 2026-11-19 | [MatVerse: A Foundation Model for Materials Science](https://arxiv.org/abs/2611.25651v1) | 2611.25651v1 | 11 |

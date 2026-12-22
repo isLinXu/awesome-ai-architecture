@@ -33,6 +33,12 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-21 | [Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps](https://arxiv.org/abs/2612.34777v1) | 2612.34777v1 | 8 |
+| 2026-12-21 | [Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings](https://arxiv.org/abs/2612.34766v1) | 2612.34766v1 | 8 |
+| 2026-12-21 | [On the Long-Range Decay of RoPE Inner Products](https://arxiv.org/abs/2612.34444v1) | 2612.34444v1 | 12 |
+| 2026-12-21 | [AfterImage: Object-Grounded Attention for Vision-Language-Action Policies](https://arxiv.org/abs/2612.34384v1) | 2612.34384v1 | 10 |
+| 2026-12-21 | [MuseGran: Multi-Granularity Conditioning with Music-Aware Position Encoding for Long-Form Music Generation](https://arxiv.org/abs/2612.34273v1) | 2612.34273v1 | 10 |
+| 2026-12-19 | [SwiftCam: Retaking Dynamic Videos from One Moving View to Another](https://arxiv.org/abs/2612.32054v1) | 2612.32054v1 | 8 |
 | 2026-12-17 | [PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers](https://arxiv.org/abs/2612.28346v1) | 2612.28346v1 | 6 |
 | 2026-12-17 | [PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding](https://arxiv.org/abs/2612.27824v1) | 2612.27824v1 | 8 |
 | 2026-12-16 | [Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation](https://arxiv.org/abs/2612.26243v1) | 2612.26243v1 | 18 |
