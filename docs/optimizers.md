@@ -29,10 +29,17 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-22 | [Optimal Error Estimates for a Second-Order RKDG Method with Stage-Dependent Polynomial Spaces: Variable-Coefficient Linear Advection and Nonlinear Scalar Conservation Laws](https://arxiv.org/abs/2612.37686v1) | 2612.37686v1 | 7 |
+| 2026-12-22 | [Certifying Physics-Informed Surrogates for PDE-Constrained Optimization](https://arxiv.org/abs/2612.36920v1) | 2612.36920v1 | 6 |
+| 2026-12-22 | [Optimal stability constant near the optimizers for the $L^p$-Sobolev inequality](https://arxiv.org/abs/2612.36629v1) | 2612.36629v1 | 7 |
+| 2026-12-22 | [One Nervous Kernel, One Body: A Neural Regime Switching Optimizer with State-Variable Dynamical Order](https://arxiv.org/abs/2612.36578v1) | 2612.36578v1 | 10 |
 | 2026-12-21 | [Evolving Prompts with Visual Evidence for Abnormality Grounding in Rare Neurological Diseases](https://arxiv.org/abs/2612.34736v1) | 2612.34736v1 | 6 |
 | 2026-12-21 | [TABS: A Dual-Track Training Algorithm Benchmark Suite across Classical and Foundation Models](https://arxiv.org/abs/2612.34407v1) | 2612.34407v1 | 9 |
 | 2026-12-21 | [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://arxiv.org/abs/2612.34357v1) | 2612.34357v1 | 11 |
 | 2026-12-21 | [Regularity of Lagrange Multipliers and Second-Order Optimality Conditions for Infinite-Horizon Parabolic Optimal Control Problems with Mixed Pointwise Constraints](https://arxiv.org/abs/2612.34185v1) | 2612.34185v1 | 6 |
+| 2026-12-21 | [Periodic Multiconfiguration Self-Consistent Field](https://arxiv.org/abs/2612.35152v1) | 2612.35152v1 | 6 |
+| 2026-12-21 | [Second-order optimality conditions and local solutions for generalized Nash equilibrium problems of polynomials](https://arxiv.org/abs/2612.35080v1) | 2612.35080v1 | 6 |
+| 2026-12-21 | [Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective](https://arxiv.org/abs/2612.35045v1) | 2612.35045v1 | 7 |
 | 2026-12-20 | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](https://arxiv.org/abs/2612.32866v1) | 2612.32866v1 | 10 |
 | 2026-12-20 | [Hyperparameter Transfer for Muon under CompleteP: Width, Depth, and Training Length at Small Scale](https://arxiv.org/abs/2612.32809v1) | 2612.32809v1 | 13 |
 | 2026-12-20 | [On the classification and stability of minimizers to the second-order Caffarelli--Kohn--Nirenberg inequalities up to the Felli--Schneider curve](https://arxiv.org/abs/2612.32711v1) | 2612.32711v1 | 6 |
@@ -59,6 +66,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-14 | [Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training](https://arxiv.org/abs/2612.22083v1) | 2612.22083v1 | 8 |
 | 2026-12-14 | [On Learning Rates and Convergence of Muon via Integral Quadratic Constraints](https://arxiv.org/abs/2612.21726v1) | 2612.21726v1 | 13 |
 | 2026-12-14 | [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437v1) | 2612.21437v1 | 8 |
+| 2026-12-14 | [Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes](https://arxiv.org/abs/2612.21437v2) | 2612.21437v2 | 8 |
 | 2026-12-13 | [Learning While Searching: Optimizer-Agnostic Online Surrogates for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2612.21237v1) | 2612.21237v1 | 7 |
 | 2026-12-13 | [Practical Implications of Softmax and Cross-Entropy Numerical Issues](https://arxiv.org/abs/2612.21198v1) | 2612.21198v1 | 7 |
 | 2026-12-13 | [The Capacity-Achieving Input of Peak-Limited Gaussian Channels: Certified Transition Maps and Second-Order Transitions](https://arxiv.org/abs/2612.20881v1) | 2612.20881v1 | 6 |

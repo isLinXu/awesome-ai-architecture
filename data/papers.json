@@ -132289,6 +132289,294 @@
       "category": "compression",
       "published": "2026-11-27",
       "score": 7
+    },
+    "2612.37542v1": {
+      "title": "GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing",
+      "category": "efficient-attention",
+      "published": "2026-12-22",
+      "score": 10
+    },
+    "2612.36698v1": {
+      "title": "DRAFT-Solver: Dynamic spaRse Attention via node draFTing",
+      "category": "efficient-attention",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.35756v1": {
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "category": "efficient-attention",
+      "published": "2026-12-21",
+      "score": 8
+    },
+    "2612.35527v1": {
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "category": "efficient-attention",
+      "published": "2026-12-21",
+      "score": 6
+    },
+    "2612.19852v2": {
+      "title": "DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-12",
+      "score": 8
+    },
+    "2612.37738v1": {
+      "title": "Ordered Action Transport for Generative Robot Policies",
+      "category": "position-normalization",
+      "published": "2026-12-22",
+      "score": 8
+    },
+    "2612.37426v1": {
+      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+      "category": "position-normalization",
+      "published": "2026-12-22",
+      "score": 10
+    },
+    "2612.37306v1": {
+      "title": "Ego4Wrist: What the Wrist Sees from Egocentric Videos",
+      "category": "position-normalization",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.35856v1": {
+      "title": "PointEdit: Precise and Intuitive Image Editing with Sparse Control Points",
+      "category": "position-normalization",
+      "published": "2026-12-21",
+      "score": 6
+    },
+    "2612.35814v1": {
+      "title": "Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0)",
+      "category": "position-normalization",
+      "published": "2026-12-21",
+      "score": 7
+    },
+    "2612.34777v2": {
+      "title": "Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps",
+      "category": "position-normalization",
+      "published": "2026-12-21",
+      "score": 8
+    },
+    "2612.37199v1": {
+      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
+      "category": "ffn-moe",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.35823v1": {
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "category": "ffn-moe",
+      "published": "2026-12-21",
+      "score": 10
+    },
+    "2612.36285v1": {
+      "title": "ADIS-Law: Unified Scaling Laws for Annealing-Phase Domain Injection in Large Language Models",
+      "category": "landmark-models",
+      "published": "2026-12-22",
+      "score": 9
+    },
+    "2612.36051v1": {
+      "title": "End-to-End Scaling Ladders via Item-Response Scaling Laws",
+      "category": "landmark-models",
+      "published": "2026-12-22",
+      "score": 9
+    },
+    "2612.35449v1": {
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "category": "landmark-models",
+      "published": "2026-12-21",
+      "score": 10
+    },
+    "2612.36773v1": {
+      "title": "Sphota-Kosh: Multilingual Byte-Level BPE for Smaller Language Models",
+      "category": "tokenization",
+      "published": "2026-12-22",
+      "score": 19
+    },
+    "2612.35789v1": {
+      "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+      "category": "tokenization",
+      "published": "2026-12-21",
+      "score": 7
+    },
+    "2612.35311v1": {
+      "title": "TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level",
+      "category": "tokenization",
+      "published": "2026-12-21",
+      "score": 12
+    },
+    "2612.36984v1": {
+      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+      "category": "tokenization",
+      "published": "2026-12-17",
+      "score": 6
+    },
+    "2612.37686v1": {
+      "title": "Optimal Error Estimates for a Second-Order RKDG Method with Stage-Dependent Polynomial Spaces: Variable-Coefficient Linear Advection and Nonlinear Scalar Conservation Laws",
+      "category": "optimizers",
+      "published": "2026-12-22",
+      "score": 7
+    },
+    "2612.36920v1": {
+      "title": "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization",
+      "category": "optimizers",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.36629v1": {
+      "title": "Optimal stability constant near the optimizers for the $L^p$-Sobolev inequality",
+      "category": "optimizers",
+      "published": "2026-12-22",
+      "score": 7
+    },
+    "2612.36578v1": {
+      "title": "One Nervous Kernel, One Body: A Neural Regime Switching Optimizer with State-Variable Dynamical Order",
+      "category": "optimizers",
+      "published": "2026-12-22",
+      "score": 10
+    },
+    "2612.35152v1": {
+      "title": "Periodic Multiconfiguration Self-Consistent Field",
+      "category": "optimizers",
+      "published": "2026-12-21",
+      "score": 6
+    },
+    "2612.35080v1": {
+      "title": "Second-order optimality conditions and local solutions for generalized Nash equilibrium problems of polynomials",
+      "category": "optimizers",
+      "published": "2026-12-21",
+      "score": 6
+    },
+    "2612.35045v1": {
+      "title": "Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective",
+      "category": "optimizers",
+      "published": "2026-12-21",
+      "score": 7
+    },
+    "2612.21437v2": {
+      "title": "Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes",
+      "category": "optimizers",
+      "published": "2026-12-14",
+      "score": 8
+    },
+    "2612.37744v1": {
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.37643v1": {
+      "title": "Null Cone Quantization and the Counting of States in Three-Dimensional Gravity",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.37417v1": {
+      "title": "Two-pass Trajectory Calibration for Post-training Quantization",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 11
+    },
+    "2612.37084v1": {
+      "title": "Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 9
+    },
+    "2612.37051v1": {
+      "title": "SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 7
+    },
+    "2612.36580v1": {
+      "title": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.36494v1": {
+      "title": "Rank-Preserving Pruning and the Limits of Aggregate SLOs in Deadline-Constrained Multi-Evidence Retrieval",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.36359v1": {
+      "title": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.36316v1": {
+      "title": "AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 10
+    },
+    "2612.36247v1": {
+      "title": "G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 7
+    },
+    "2612.36228v1": {
+      "title": "STA: Stage-Turn-Anchor Scheduling for Knowledge Distillation in Multi-Turn Domain-Specific Dialogue",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 10
+    },
+    "2612.36110v1": {
+      "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 8
+    },
+    "2612.35768v1": {
+      "title": "Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 7
+    },
+    "2612.35751v1": {
+      "title": "Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 7
+    },
+    "2612.35715v1": {
+      "title": "HAMP: Hessian Aware Automatic Mixed Precision QAT for Resource Constrained AI Systems",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 14
+    },
+    "2612.35343v1": {
+      "title": "ADP: Activation-Driven Neuron Pruning",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 8
+    },
+    "2612.35162v1": {
+      "title": "What Dice Misses: Small-Lesion Loss in Compressed Whole-Body PET/CT Segmentation",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 11
+    },
+    "2612.35161v1": {
+      "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 6
+    },
+    "2612.35145v1": {
+      "title": "PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 13
+    },
+    "2612.34999v1": {
+      "title": "Hitchin connections and quantization of observables",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 6
     }
   }
 }

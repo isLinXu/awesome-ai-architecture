@@ -28,6 +28,18 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1) | 2612.37744v1 | 6 |
+| 2026-12-22 | [Null Cone Quantization and the Counting of States in Three-Dimensional Gravity](https://arxiv.org/abs/2612.37643v1) | 2612.37643v1 | 6 |
+| 2026-12-22 | [Two-pass Trajectory Calibration for Post-training Quantization](https://arxiv.org/abs/2612.37417v1) | 2612.37417v1 | 11 |
+| 2026-12-22 | [Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation](https://arxiv.org/abs/2612.37084v1) | 2612.37084v1 | 9 |
+| 2026-12-22 | [SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting](https://arxiv.org/abs/2612.37051v1) | 2612.37051v1 | 7 |
+| 2026-12-22 | [OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning](https://arxiv.org/abs/2612.36580v1) | 2612.36580v1 | 6 |
+| 2026-12-22 | [Rank-Preserving Pruning and the Limits of Aggregate SLOs in Deadline-Constrained Multi-Evidence Retrieval](https://arxiv.org/abs/2612.36494v1) | 2612.36494v1 | 6 |
+| 2026-12-22 | [Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule](https://arxiv.org/abs/2612.36359v1) | 2612.36359v1 | 6 |
+| 2026-12-22 | [AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](https://arxiv.org/abs/2612.36316v1) | 2612.36316v1 | 10 |
+| 2026-12-22 | [G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression](https://arxiv.org/abs/2612.36247v1) | 2612.36247v1 | 7 |
+| 2026-12-22 | [STA: Stage-Turn-Anchor Scheduling for Knowledge Distillation in Multi-Turn Domain-Specific Dialogue](https://arxiv.org/abs/2612.36228v1) | 2612.36228v1 | 10 |
+| 2026-12-22 | [Agentic Optimization for Hardware-Aware Large Language Model Compression](https://arxiv.org/abs/2612.36110v1) | 2612.36110v1 | 8 |
 | 2026-12-21 | [Papillon: pruning dynamic programming for univariate changepoint detection by comparing means](https://arxiv.org/abs/2612.34762v1) | 2612.34762v1 | 6 |
 | 2026-12-21 | [The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning](https://arxiv.org/abs/2612.34553v1) | 2612.34553v1 | 6 |
 | 2026-12-21 | [LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference](https://arxiv.org/abs/2612.34279v1) | 2612.34279v1 | 8 |
@@ -36,6 +48,14 @@
 | 2026-12-21 | [Fast and Accurate 2:4 Pruning with Per-Block Column Permutations](https://arxiv.org/abs/2612.33774v1) | 2612.33774v1 | 8 |
 | 2026-12-21 | [Whether to Distill Across Modalities: An Exact Gain Identity and a Decision Rule](https://arxiv.org/abs/2612.33771v1) | 2612.33771v1 | 8 |
 | 2026-12-21 | [Adaptive Distillation via Online Drift Projection for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2612.33767v1) | 2612.33767v1 | 8 |
+| 2026-12-21 | [Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence](https://arxiv.org/abs/2612.35768v1) | 2612.35768v1 | 7 |
+| 2026-12-21 | [Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning](https://arxiv.org/abs/2612.35751v1) | 2612.35751v1 | 7 |
+| 2026-12-21 | [HAMP: Hessian Aware Automatic Mixed Precision QAT for Resource Constrained AI Systems](https://arxiv.org/abs/2612.35715v1) | 2612.35715v1 | 14 |
+| 2026-12-21 | [ADP: Activation-Driven Neuron Pruning](https://arxiv.org/abs/2612.35343v1) | 2612.35343v1 | 8 |
+| 2026-12-21 | [What Dice Misses: Small-Lesion Loss in Compressed Whole-Body PET/CT Segmentation](https://arxiv.org/abs/2612.35162v1) | 2612.35162v1 | 11 |
+| 2026-12-21 | [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](https://arxiv.org/abs/2612.35161v1) | 2612.35161v1 | 6 |
+| 2026-12-21 | [PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model](https://arxiv.org/abs/2612.35145v1) | 2612.35145v1 | 13 |
+| 2026-12-21 | [Hitchin connections and quantization of observables](https://arxiv.org/abs/2612.34999v1) | 2612.34999v1 | 6 |
 | 2026-12-20 | [Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs](https://arxiv.org/abs/2612.33695v1) | 2612.33695v1 | 6 |
 | 2026-12-20 | [FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models](https://arxiv.org/abs/2612.33476v1) | 2612.33476v1 | 10 |
 | 2026-12-20 | [Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models](https://arxiv.org/abs/2612.33368v1) | 2612.33368v1 | 10 |

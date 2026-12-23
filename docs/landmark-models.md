@@ -30,6 +30,9 @@ GQA 靠 Llama 2/3，MLA 靠 DeepSeek-V3。这条赛道收录定义时代的模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-22 | [ADIS-Law: Unified Scaling Laws for Annealing-Phase Domain Injection in Large Language Models](https://arxiv.org/abs/2612.36285v1) | 2612.36285v1 | 9 |
+| 2026-12-22 | [End-to-End Scaling Ladders via Item-Response Scaling Laws](https://arxiv.org/abs/2612.36051v1) | 2612.36051v1 | 9 |
+| 2026-12-21 | [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449v1) | 2612.35449v1 | 10 |
 | 2026-12-18 | [From Digital Library Records to Trust-Grounded Virtual Experts for Knowledge Retention](https://arxiv.org/abs/2612.31496v1) | 2612.31496v1 | 7 |
 | 2026-12-14 | [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](https://arxiv.org/abs/2612.22658v1) | 2612.22658v1 | 11 |
 | 2026-12-11 | [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](https://arxiv.org/abs/2612.18699v1) | 2612.18699v1 | 10 |

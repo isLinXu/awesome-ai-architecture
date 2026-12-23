@@ -43,9 +43,13 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-22 | [GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing](https://arxiv.org/abs/2612.37542v1) | 2612.37542v1 | 10 |
+| 2026-12-22 | [DRAFT-Solver: Dynamic spaRse Attention via node draFTing](https://arxiv.org/abs/2612.36698v1) | 2612.36698v1 | 6 |
 | 2026-12-21 | [Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors](https://arxiv.org/abs/2612.34744v1) | 2612.34744v1 | 6 |
 | 2026-12-21 | [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](https://arxiv.org/abs/2612.34146v1) | 2612.34146v1 | 10 |
 | 2026-12-21 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829v1) | 2612.33829v1 | 6 |
+| 2026-12-21 | [DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756v1) | 2612.35756v1 | 8 |
+| 2026-12-21 | [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527v1) | 2612.35527v1 | 6 |
 | 2026-12-20 | [SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee](https://arxiv.org/abs/2612.33740v1) | 2612.33740v1 | 6 |
 | 2026-12-20 | [Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention](https://arxiv.org/abs/2612.33628v1) | 2612.33628v1 | 6 |
 | 2026-12-18 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758v1) | 2612.30758v1 | 6 |
@@ -78,6 +82,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-14 | [Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding](https://arxiv.org/abs/2612.21489v1) | 2612.21489v1 | 11 |
 | 2026-12-14 | [SoloSpec: Turning Any LLM into Its Own Diffusion Drafter](https://arxiv.org/abs/2612.23239v1) | 2612.23239v1 | 6 |
 | 2026-12-12 | [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852v1) | 2612.19852v1 | 8 |
+| 2026-12-12 | [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852v2) | 2612.19852v2 | 8 |
 | 2026-12-11 | [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856v1) | 2612.17856v1 | 8 |
 | 2026-12-10 | [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](https://arxiv.org/abs/2612.16864v1) | 2612.16864v1 | 10 |
 | 2026-12-10 | [Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](https://arxiv.org/abs/2612.16349v1) | 2612.16349v1 | 6 |

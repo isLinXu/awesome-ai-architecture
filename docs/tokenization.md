@@ -25,7 +25,10 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-22 | [Sphota-Kosh: Multilingual Byte-Level BPE for Smaller Language Models](https://arxiv.org/abs/2612.36773v1) | 2612.36773v1 | 19 |
 | 2026-12-21 | [Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary](https://arxiv.org/abs/2612.33806v1) | 2612.33806v1 | 16 |
+| 2026-12-21 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789v1) | 2612.35789v1 | 7 |
+| 2026-12-21 | [TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level](https://arxiv.org/abs/2612.35311v1) | 2612.35311v1 | 12 |
 | 2026-12-20 | [Rethinking Tokenization for Discrete Diffusion Language Models](https://arxiv.org/abs/2612.33198v1) | 2612.33198v1 | 14 |
 | 2026-12-19 | [An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules](https://arxiv.org/abs/2612.32311v1) | 2612.32311v1 | 18 |
 | 2026-12-18 | [PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models](https://arxiv.org/abs/2612.30310v1) | 2612.30310v1 | 6 |
@@ -41,6 +44,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-12-17 | [From Linguistic Information Density to Pretraining Efficiency: Evidence from Chinese-English Parallel Texts](https://arxiv.org/abs/2612.28351v1) | 2612.28351v1 | 12 |
 | 2026-12-17 | [Control-Aware Tokenization for Video World Models of Physical Interaction](https://arxiv.org/abs/2612.28335v1) | 2612.28335v1 | 10 |
 | 2026-12-17 | [IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation](https://arxiv.org/abs/2612.28156v1) | 2612.28156v1 | 8 |
+| 2026-12-17 | [NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient](https://arxiv.org/abs/2612.36984v1) | 2612.36984v1 | 6 |
 | 2026-12-16 | [Implicit Neural Tokenizers](https://arxiv.org/abs/2612.26601v1) | 2612.26601v1 | 14 |
 | 2026-12-16 | [MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages](https://arxiv.org/abs/2612.27322v1) | 2612.27322v1 | 8 |
 | 2026-12-15 | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092v1) | 2612.25092v1 | 14 |
