@@ -28,6 +28,15 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-23 | [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266v1) | 2612.39266v1 | 10 |
+| 2026-12-23 | [Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery](https://arxiv.org/abs/2612.39059v1) | 2612.39059v1 | 6 |
+| 2026-12-23 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785v1) | 2612.38785v1 | 6 |
+| 2026-12-23 | [TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models](https://arxiv.org/abs/2612.38659v1) | 2612.38659v1 | 18 |
+| 2026-12-23 | [LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs](https://arxiv.org/abs/2612.38614v1) | 2612.38614v1 | 9 |
+| 2026-12-23 | [CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation](https://arxiv.org/abs/2612.38488v1) | 2612.38488v1 | 11 |
+| 2026-12-23 | [Symplectic quasi-states and quantum localization in Berezin-Toeplitz quantization](https://arxiv.org/abs/2612.38460v1) | 2612.38460v1 | 6 |
+| 2026-12-23 | [EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems](https://arxiv.org/abs/2612.38323v1) | 2612.38323v1 | 8 |
+| 2026-12-23 | [DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation](https://arxiv.org/abs/2612.38243v1) | 2612.38243v1 | 8 |
 | 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1) | 2612.37744v1 | 6 |
 | 2026-12-22 | [Null Cone Quantization and the Counting of States in Three-Dimensional Gravity](https://arxiv.org/abs/2612.37643v1) | 2612.37643v1 | 6 |
 | 2026-12-22 | [Two-pass Trajectory Calibration for Post-training Quantization](https://arxiv.org/abs/2612.37417v1) | 2612.37417v1 | 11 |
@@ -56,6 +65,7 @@
 | 2026-12-21 | [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](https://arxiv.org/abs/2612.35161v1) | 2612.35161v1 | 6 |
 | 2026-12-21 | [PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model](https://arxiv.org/abs/2612.35145v1) | 2612.35145v1 | 13 |
 | 2026-12-21 | [Hitchin connections and quantization of observables](https://arxiv.org/abs/2612.34999v1) | 2612.34999v1 | 6 |
+| 2026-12-21 | [Whether to Distill Across Modalities: An Exact Gain Identity and a Decision Rule](https://arxiv.org/abs/2612.33771v2) | 2612.33771v2 | 8 |
 | 2026-12-20 | [Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs](https://arxiv.org/abs/2612.33695v1) | 2612.33695v1 | 6 |
 | 2026-12-20 | [FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models](https://arxiv.org/abs/2612.33476v1) | 2612.33476v1 | 10 |
 | 2026-12-20 | [Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models](https://arxiv.org/abs/2612.33368v1) | 2612.33368v1 | 10 |
@@ -259,6 +269,7 @@
 | 2026-12-07 | [PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks](https://arxiv.org/abs/2612.11878v1) | 2612.11878v1 | 7 |
 | 2026-12-07 | [Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults](https://arxiv.org/abs/2612.10436v2) | 2612.10436v2 | 6 |
 | 2026-12-07 | [CLASP: Codebook-Locality-Aware Salience Pruning of Visual Tokens for Medical Vision-Language Models](https://arxiv.org/abs/2612.19141v1) | 2612.19141v1 | 7 |
+| 2026-12-07 | [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](https://arxiv.org/abs/2612.12081v2) | 2612.12081v2 | 7 |
 | 2026-12-06 | [GALA: Global Amortized Latent Attention for KV Cache Compression](https://arxiv.org/abs/2612.10105v1) | 2612.10105v1 | 7 |
 | 2026-12-06 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](https://arxiv.org/abs/2612.10086v1) | 2612.10086v1 | 6 |
 | 2026-12-06 | [Multiplicative decomposition theorem via deformation quantizations](https://arxiv.org/abs/2612.10076v1) | 2612.10076v1 | 6 |

@@ -43,6 +43,12 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-23 | [FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving](https://arxiv.org/abs/2612.39343v1) | 2612.39343v1 | 10 |
+| 2026-12-23 | [TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching](https://arxiv.org/abs/2612.39026v1) | 2612.39026v1 | 6 |
+| 2026-12-23 | [Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM](https://arxiv.org/abs/2612.38637v1) | 2612.38637v1 | 8 |
+| 2026-12-23 | [KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration](https://arxiv.org/abs/2612.38596v1) | 2612.38596v1 | 9 |
+| 2026-12-23 | [Skipped Tokens Are Not a Random Sample: A One-Token Correction for Sparse Attention](https://arxiv.org/abs/2612.38347v1) | 2612.38347v1 | 10 |
+| 2026-12-23 | [Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations](https://arxiv.org/abs/2612.38217v1) | 2612.38217v1 | 9 |
 | 2026-12-22 | [GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing](https://arxiv.org/abs/2612.37542v1) | 2612.37542v1 | 10 |
 | 2026-12-22 | [DRAFT-Solver: Dynamic spaRse Attention via node draFTing](https://arxiv.org/abs/2612.36698v1) | 2612.36698v1 | 6 |
 | 2026-12-21 | [Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors](https://arxiv.org/abs/2612.34744v1) | 2612.34744v1 | 6 |
@@ -50,6 +56,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-21 | [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829v1) | 2612.33829v1 | 6 |
 | 2026-12-21 | [DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756v1) | 2612.35756v1 | 8 |
 | 2026-12-21 | [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527v1) | 2612.35527v1 | 6 |
+| 2026-12-21 | [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527v2) | 2612.35527v2 | 6 |
 | 2026-12-20 | [SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee](https://arxiv.org/abs/2612.33740v1) | 2612.33740v1 | 6 |
 | 2026-12-20 | [Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention](https://arxiv.org/abs/2612.33628v1) | 2612.33628v1 | 6 |
 | 2026-12-18 | [WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](https://arxiv.org/abs/2612.30758v1) | 2612.30758v1 | 6 |

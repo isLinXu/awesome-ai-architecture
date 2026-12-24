@@ -25,6 +25,11 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-23 | [Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition](https://arxiv.org/abs/2612.39523v1) | 2612.39523v1 | 6 |
+| 2026-12-23 | [Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding](https://arxiv.org/abs/2612.39087v1) | 2612.39087v1 | 6 |
+| 2026-12-23 | [SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting](https://arxiv.org/abs/2612.39054v1) | 2612.39054v1 | 7 |
+| 2026-12-23 | [VOX: Language Models Speak in Waveforms](https://arxiv.org/abs/2612.38633v1) | 2612.38633v1 | 8 |
+| 2026-12-23 | [ParalleLM: Parallel Training Does Not Guarantee Parallel Learning Across Languages](https://arxiv.org/abs/2612.38076v1) | 2612.38076v1 | 10 |
 | 2026-12-22 | [Sphota-Kosh: Multilingual Byte-Level BPE for Smaller Language Models](https://arxiv.org/abs/2612.36773v1) | 2612.36773v1 | 19 |
 | 2026-12-21 | [Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary](https://arxiv.org/abs/2612.33806v1) | 2612.33806v1 | 16 |
 | 2026-12-21 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789v1) | 2612.35789v1 | 7 |

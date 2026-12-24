@@ -30,6 +30,8 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-23 | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://arxiv.org/abs/2612.38926v1) | 2612.38926v1 | 6 |
+| 2026-12-23 | [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535v1) | 2612.38535v1 | 7 |
 | 2026-12-22 | [Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises](https://arxiv.org/abs/2612.37199v1) | 2612.37199v1 | 6 |
 | 2026-12-21 | [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443v1) | 2612.34443v1 | 6 |
 | 2026-12-21 | [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079v1) | 2612.34079v1 | 6 |
@@ -76,6 +78,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-12-10 | [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](https://arxiv.org/abs/2612.16587v4) | 2612.16587v4 | 8 |
 | 2026-12-09 | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161v1) | 2612.15161v1 | 6 |
 | 2026-12-09 | [Is Bias-Free Architecture Really Free?](https://arxiv.org/abs/2612.14224v1) | 2612.14224v1 | 6 |
+| 2026-12-09 | [Is Bias-Free Architecture Really Free?](https://arxiv.org/abs/2612.14224v2) | 2612.14224v2 | 6 |
 | 2026-12-08 | [How Predictable Is Expert Routing in MoE Models?](https://arxiv.org/abs/2612.13265v1) | 2612.13265v1 | 13 |
 | 2026-12-08 | [FacetMoE: Rethinking MoE Training for Fine-Grained Experts](https://arxiv.org/abs/2612.12992v1) | 2612.12992v1 | 6 |
 | 2026-12-08 | [Do Mixture-of-Experts Transformers Repair Routing Errors?](https://arxiv.org/abs/2612.12529v1) | 2612.12529v1 | 8 |

@@ -37,9 +37,14 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-23 | [SERESA: Selective Recurrence Restriction for State Space Duality Acceleration](https://arxiv.org/abs/2612.39043v1) | 2612.39043v1 | 6 |
+| 2026-12-23 | [Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography](https://arxiv.org/abs/2612.38935v1) | 2612.38935v1 | 6 |
+| 2026-12-23 | [KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition](https://arxiv.org/abs/2612.38650v1) | 2612.38650v1 | 9 |
+| 2026-12-23 | [ConvT3: Structured State Kernels for Convolutional State Space Models](https://arxiv.org/abs/2612.38631v1) | 2612.38631v1 | 6 |
 | 2026-12-21 | [A code-agnostic streaming AI decoder for real-time quantum error correction](https://arxiv.org/abs/2612.33981v1) | 2612.33981v1 | 6 |
 | 2026-12-20 | [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943v1) | 2612.32943v1 | 8 |
 | 2026-12-20 | [PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models](https://arxiv.org/abs/2612.32705v1) | 2612.32705v1 | 6 |
+| 2026-12-20 | [A Shared Causal Interface for Variable Binding Across Language Model Architectures](https://arxiv.org/abs/2612.32943v2) | 2612.32943v2 | 8 |
 | 2026-12-19 | [ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection](https://arxiv.org/abs/2612.32018v1) | 2612.32018v1 | 6 |
 | 2026-12-18 | [FAHA-SR: A Frequency-Aware Hybrid Attention Framework For Efficient Image Super-Resolution](https://arxiv.org/abs/2612.31011v1) | 2612.31011v1 | 6 |
 | 2026-12-17 | [Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models](https://arxiv.org/abs/2612.29580v1) | 2612.29580v1 | 11 |

@@ -132577,6 +132577,240 @@
       "category": "compression",
       "published": "2026-12-21",
       "score": 6
+    },
+    "2612.39343v1": {
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "category": "efficient-attention",
+      "published": "2026-12-23",
+      "score": 10
+    },
+    "2612.39026v1": {
+      "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+      "category": "efficient-attention",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38637v1": {
+      "title": "Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM",
+      "category": "efficient-attention",
+      "published": "2026-12-23",
+      "score": 8
+    },
+    "2612.38596v1": {
+      "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+      "category": "efficient-attention",
+      "published": "2026-12-23",
+      "score": 9
+    },
+    "2612.38347v1": {
+      "title": "Skipped Tokens Are Not a Random Sample: A One-Token Correction for Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-23",
+      "score": 10
+    },
+    "2612.38217v1": {
+      "title": "Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations",
+      "category": "efficient-attention",
+      "published": "2026-12-23",
+      "score": 9
+    },
+    "2612.35527v2": {
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "category": "efficient-attention",
+      "published": "2026-12-21",
+      "score": 6
+    },
+    "2612.39578v1": {
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "category": "position-normalization",
+      "published": "2026-12-23",
+      "score": 8
+    },
+    "2612.38845v1": {
+      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "category": "position-normalization",
+      "published": "2026-12-23",
+      "score": 8
+    },
+    "2612.38462v1": {
+      "title": "Padong: Continuous-Time Wave Sequence Architecture for Asynchronous Trajectories and Oscillatory Systems",
+      "category": "position-normalization",
+      "published": "2026-12-22",
+      "score": 10
+    },
+    "2612.38926v1": {
+      "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations",
+      "category": "ffn-moe",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38535v1": {
+      "title": "ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models",
+      "category": "ffn-moe",
+      "published": "2026-12-23",
+      "score": 7
+    },
+    "2612.14224v2": {
+      "title": "Is Bias-Free Architecture Really Free?",
+      "category": "ffn-moe",
+      "published": "2026-12-09",
+      "score": 6
+    },
+    "2612.39043v1": {
+      "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
+      "category": "beyond-transformer",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38935v1": {
+      "title": "Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography",
+      "category": "beyond-transformer",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38650v1": {
+      "title": "KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition",
+      "category": "beyond-transformer",
+      "published": "2026-12-23",
+      "score": 9
+    },
+    "2612.38631v1": {
+      "title": "ConvT3: Structured State Kernels for Convolutional State Space Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.32943v2": {
+      "title": "A Shared Causal Interface for Variable Binding Across Language Model Architectures",
+      "category": "beyond-transformer",
+      "published": "2026-12-20",
+      "score": 8
+    },
+    "2612.39523v1": {
+      "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+      "category": "tokenization",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.39087v1": {
+      "title": "Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding",
+      "category": "tokenization",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.39054v1": {
+      "title": "SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting",
+      "category": "tokenization",
+      "published": "2026-12-23",
+      "score": 7
+    },
+    "2612.38633v1": {
+      "title": "VOX: Language Models Speak in Waveforms",
+      "category": "tokenization",
+      "published": "2026-12-23",
+      "score": 8
+    },
+    "2612.38076v1": {
+      "title": "ParalleLM: Parallel Training Does Not Guarantee Parallel Learning Across Languages",
+      "category": "tokenization",
+      "published": "2026-12-23",
+      "score": 10
+    },
+    "2612.39602v1": {
+      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "category": "optimizers",
+      "published": "2026-12-23",
+      "score": 7
+    },
+    "2612.38495v1": {
+      "title": "Continual Learning Without Forgetting? An Empirical Study of Optimizer Choice",
+      "category": "optimizers",
+      "published": "2026-12-23",
+      "score": 12
+    },
+    "2612.37861v1": {
+      "title": "Hybrid multi-objective optimization of low-thrust interplanetary trajectories via Sims-Flanagan transcription and an evolutionary algorithm",
+      "category": "optimizers",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.39713v1": {
+      "title": "The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training",
+      "category": "optimizers",
+      "published": "2026-12-22",
+      "score": 13
+    },
+    "2612.32866v2": {
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "category": "optimizers",
+      "published": "2026-12-20",
+      "score": 10
+    },
+    "2612.39266v1": {
+      "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 10
+    },
+    "2612.39059v1": {
+      "title": "Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38785v1": {
+      "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38659v1": {
+      "title": "TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 18
+    },
+    "2612.38614v1": {
+      "title": "LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 9
+    },
+    "2612.38488v1": {
+      "title": "CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 11
+    },
+    "2612.38460v1": {
+      "title": "Symplectic quasi-states and quantum localization in Berezin-Toeplitz quantization",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38323v1": {
+      "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 8
+    },
+    "2612.38243v1": {
+      "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 8
+    },
+    "2612.33771v2": {
+      "title": "Whether to Distill Across Modalities: An Exact Gain Identity and a Decision Rule",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 8
+    },
+    "2612.12081v2": {
+      "title": "Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100",
+      "category": "compression",
+      "published": "2026-12-07",
+      "score": 7
     }
   }
 }

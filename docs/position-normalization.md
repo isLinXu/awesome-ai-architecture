@@ -33,9 +33,12 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-23 | [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1) | 2612.39578v1 | 8 |
+| 2026-12-23 | [SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution](https://arxiv.org/abs/2612.38845v1) | 2612.38845v1 | 8 |
 | 2026-12-22 | [Ordered Action Transport for Generative Robot Policies](https://arxiv.org/abs/2612.37738v1) | 2612.37738v1 | 8 |
 | 2026-12-22 | [Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers](https://arxiv.org/abs/2612.37426v1) | 2612.37426v1 | 10 |
 | 2026-12-22 | [Ego4Wrist: What the Wrist Sees from Egocentric Videos](https://arxiv.org/abs/2612.37306v1) | 2612.37306v1 | 6 |
+| 2026-12-22 | [Padong: Continuous-Time Wave Sequence Architecture for Asynchronous Trajectories and Oscillatory Systems](https://arxiv.org/abs/2612.38462v1) | 2612.38462v1 | 10 |
 | 2026-12-21 | [Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps](https://arxiv.org/abs/2612.34777v1) | 2612.34777v1 | 8 |
 | 2026-12-21 | [Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings](https://arxiv.org/abs/2612.34766v1) | 2612.34766v1 | 8 |
 | 2026-12-21 | [On the Long-Range Decay of RoPE Inner Products](https://arxiv.org/abs/2612.34444v1) | 2612.34444v1 | 12 |

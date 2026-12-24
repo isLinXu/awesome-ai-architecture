@@ -29,10 +29,14 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-23 | [Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning](https://arxiv.org/abs/2612.39602v1) | 2612.39602v1 | 7 |
+| 2026-12-23 | [Continual Learning Without Forgetting? An Empirical Study of Optimizer Choice](https://arxiv.org/abs/2612.38495v1) | 2612.38495v1 | 12 |
 | 2026-12-22 | [Optimal Error Estimates for a Second-Order RKDG Method with Stage-Dependent Polynomial Spaces: Variable-Coefficient Linear Advection and Nonlinear Scalar Conservation Laws](https://arxiv.org/abs/2612.37686v1) | 2612.37686v1 | 7 |
 | 2026-12-22 | [Certifying Physics-Informed Surrogates for PDE-Constrained Optimization](https://arxiv.org/abs/2612.36920v1) | 2612.36920v1 | 6 |
 | 2026-12-22 | [Optimal stability constant near the optimizers for the $L^p$-Sobolev inequality](https://arxiv.org/abs/2612.36629v1) | 2612.36629v1 | 7 |
 | 2026-12-22 | [One Nervous Kernel, One Body: A Neural Regime Switching Optimizer with State-Variable Dynamical Order](https://arxiv.org/abs/2612.36578v1) | 2612.36578v1 | 10 |
+| 2026-12-22 | [Hybrid multi-objective optimization of low-thrust interplanetary trajectories via Sims-Flanagan transcription and an evolutionary algorithm](https://arxiv.org/abs/2612.37861v1) | 2612.37861v1 | 6 |
+| 2026-12-22 | [The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training](https://arxiv.org/abs/2612.39713v1) | 2612.39713v1 | 13 |
 | 2026-12-21 | [Evolving Prompts with Visual Evidence for Abnormality Grounding in Rare Neurological Diseases](https://arxiv.org/abs/2612.34736v1) | 2612.34736v1 | 6 |
 | 2026-12-21 | [TABS: A Dual-Track Training Algorithm Benchmark Suite across Classical and Foundation Models](https://arxiv.org/abs/2612.34407v1) | 2612.34407v1 | 9 |
 | 2026-12-21 | [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://arxiv.org/abs/2612.34357v1) | 2612.34357v1 | 11 |
@@ -43,6 +47,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-20 | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](https://arxiv.org/abs/2612.32866v1) | 2612.32866v1 | 10 |
 | 2026-12-20 | [Hyperparameter Transfer for Muon under CompleteP: Width, Depth, and Training Length at Small Scale](https://arxiv.org/abs/2612.32809v1) | 2612.32809v1 | 13 |
 | 2026-12-20 | [On the classification and stability of minimizers to the second-order Caffarelli--Kohn--Nirenberg inequalities up to the Felli--Schneider curve](https://arxiv.org/abs/2612.32711v1) | 2612.32711v1 | 6 |
+| 2026-12-20 | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](https://arxiv.org/abs/2612.32866v2) | 2612.32866v2 | 10 |
 | 2026-12-18 | [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](https://arxiv.org/abs/2612.31010v1) | 2612.31010v1 | 6 |
 | 2026-12-18 | [GLOO: Hyperparameter-Free Regularization via Geometric Leave-One-Out and Layer-Wise Renormalization Group](https://arxiv.org/abs/2612.30934v1) | 2612.30934v1 | 6 |
 | 2026-12-18 | [A second-order decoupled finite element method for Navier-Stokes with optimal fully discrete error estimates for both velocity and pressure](https://arxiv.org/abs/2612.30121v1) | 2612.30121v1 | 7 |
