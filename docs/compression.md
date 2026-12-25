@@ -28,6 +28,25 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-24 | [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405v1) | 2612.41405v1 | 17 |
+| 2026-12-24 | [Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach](https://arxiv.org/abs/2612.41382v1) | 2612.41382v1 | 7 |
+| 2026-12-24 | [A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318v1) | 2612.41318v1 | 7 |
+| 2026-12-24 | [DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization](https://arxiv.org/abs/2612.41241v1) | 2612.41241v1 | 16 |
+| 2026-12-24 | [Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation](https://arxiv.org/abs/2612.41137v1) | 2612.41137v1 | 7 |
+| 2026-12-24 | [PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models](https://arxiv.org/abs/2612.41052v1) | 2612.41052v1 | 8 |
+| 2026-12-24 | [Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse](https://arxiv.org/abs/2612.40938v1) | 2612.40938v1 | 6 |
+| 2026-12-24 | [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](https://arxiv.org/abs/2612.40897v1) | 2612.40897v1 | 8 |
+| 2026-12-24 | [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796v1) | 2612.40796v1 | 7 |
+| 2026-12-24 | [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](https://arxiv.org/abs/2612.40755v1) | 2612.40755v1 | 6 |
+| 2026-12-24 | [MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization](https://arxiv.org/abs/2612.40738v1) | 2612.40738v1 | 10 |
+| 2026-12-24 | [Beyond Ranking: How Score Spacing Shapes Visual Token Pruning](https://arxiv.org/abs/2612.40712v1) | 2612.40712v1 | 6 |
+| 2026-12-24 | [Geometric Separation of Variables for Hodge Moduli](https://arxiv.org/abs/2612.40665v1) | 2612.40665v1 | 6 |
+| 2026-12-24 | [An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module](https://arxiv.org/abs/2612.40572v1) | 2612.40572v1 | 6 |
+| 2026-12-24 | [KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models](https://arxiv.org/abs/2612.40477v1) | 2612.40477v1 | 8 |
+| 2026-12-24 | [A Survey on Knowledge Distillation of Vision-Language Models](https://arxiv.org/abs/2612.40399v1) | 2612.40399v1 | 10 |
+| 2026-12-24 | [DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning](https://arxiv.org/abs/2612.40394v1) | 2612.40394v1 | 9 |
+| 2026-12-24 | [AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models](https://arxiv.org/abs/2612.40326v1) | 2612.40326v1 | 9 |
+| 2026-12-24 | [Online Distributed Optimization With Limited Communication Data Rate, Part II: Zeroth-Order Optimization and Dynamic Probabilistic Quantization](https://arxiv.org/abs/2612.40260v1) | 2612.40260v1 | 6 |
 | 2026-12-23 | [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266v1) | 2612.39266v1 | 10 |
 | 2026-12-23 | [Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery](https://arxiv.org/abs/2612.39059v1) | 2612.39059v1 | 6 |
 | 2026-12-23 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785v1) | 2612.38785v1 | 6 |
@@ -37,6 +56,9 @@
 | 2026-12-23 | [Symplectic quasi-states and quantum localization in Berezin-Toeplitz quantization](https://arxiv.org/abs/2612.38460v1) | 2612.38460v1 | 6 |
 | 2026-12-23 | [EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems](https://arxiv.org/abs/2612.38323v1) | 2612.38323v1 | 8 |
 | 2026-12-23 | [DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation](https://arxiv.org/abs/2612.38243v1) | 2612.38243v1 | 8 |
+| 2026-12-23 | [Domain Robust, Fast, And Compact Neural Language Models](https://arxiv.org/abs/2612.39947v1) | 2612.39947v1 | 7 |
+| 2026-12-23 | [Fast Touch Processing via Tactile Token Pruning](https://arxiv.org/abs/2612.40345v1) | 2612.40345v1 | 6 |
+| 2026-12-23 | [TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models](https://arxiv.org/abs/2612.38659v2) | 2612.38659v2 | 18 |
 | 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1) | 2612.37744v1 | 6 |
 | 2026-12-22 | [Null Cone Quantization and the Counting of States in Three-Dimensional Gravity](https://arxiv.org/abs/2612.37643v1) | 2612.37643v1 | 6 |
 | 2026-12-22 | [Two-pass Trajectory Calibration for Post-training Quantization](https://arxiv.org/abs/2612.37417v1) | 2612.37417v1 | 11 |
@@ -49,6 +71,7 @@
 | 2026-12-22 | [G-ECVQ: Generative Entropy-Constrained Vector Quantization for Ultra-Low-Rate Image Compression](https://arxiv.org/abs/2612.36247v1) | 2612.36247v1 | 7 |
 | 2026-12-22 | [STA: Stage-Turn-Anchor Scheduling for Knowledge Distillation in Multi-Turn Domain-Specific Dialogue](https://arxiv.org/abs/2612.36228v1) | 2612.36228v1 | 10 |
 | 2026-12-22 | [Agentic Optimization for Hardware-Aware Large Language Model Compression](https://arxiv.org/abs/2612.36110v1) | 2612.36110v1 | 8 |
+| 2026-12-22 | [Annihilation and Creation Operators on the Two-Sphere via Coherent-State Quantization](https://arxiv.org/abs/2612.39771v1) | 2612.39771v1 | 6 |
 | 2026-12-21 | [Papillon: pruning dynamic programming for univariate changepoint detection by comparing means](https://arxiv.org/abs/2612.34762v1) | 2612.34762v1 | 6 |
 | 2026-12-21 | [The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning](https://arxiv.org/abs/2612.34553v1) | 2612.34553v1 | 6 |
 | 2026-12-21 | [LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference](https://arxiv.org/abs/2612.34279v1) | 2612.34279v1 | 8 |
@@ -171,6 +194,7 @@
 | 2026-12-13 | [Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression](https://arxiv.org/abs/2612.23087v1) | 2612.23087v1 | 13 |
 | 2026-12-13 | [Asymmetric 3D Cross-Layer Autoencoders with Transcendental-Free Companding for Low-Compute LLM Weight Compression](https://arxiv.org/abs/2612.23087v2) | 2612.23087v2 | 15 |
 | 2026-12-13 | [OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution](https://arxiv.org/abs/2612.32086v1) | 2612.32086v1 | 7 |
+| 2026-12-13 | [Asymmetric 3D Cross-Layer Autoencoders with Transcendental-Free Companding for Low-Compute LLM Weight Compression](https://arxiv.org/abs/2612.23087v3) | 2612.23087v3 | 15 |
 | 2026-12-12 | [FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling](https://arxiv.org/abs/2612.19916v1) | 2612.19916v1 | 7 |
 | 2026-12-12 | [Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing](https://arxiv.org/abs/2612.19771v1) | 2612.19771v1 | 6 |
 | 2026-12-12 | [Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer](https://arxiv.org/abs/2612.19728v1) | 2612.19728v1 | 14 |
@@ -179,6 +203,7 @@
 | 2026-12-12 | [Tailored Teaching: Parameter-Subset Optimization for Cross-Architecture Knowledge Distillation](https://arxiv.org/abs/2612.19647v1) | 2612.19647v1 | 10 |
 | 2026-12-12 | [Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding](https://arxiv.org/abs/2612.19628v1) | 2612.19628v1 | 7 |
 | 2026-12-12 | [A Parametric Disjunctive Normal Form for Sampling-Based Kinodynamic Planning under Signal Temporal Logic](https://arxiv.org/abs/2612.19517v1) | 2612.19517v1 | 6 |
+| 2026-12-12 | [Tailored Teaching: Parameter-Subset Optimization for Cross-Architecture Knowledge Distillation](https://arxiv.org/abs/2612.19647v2) | 2612.19647v2 | 10 |
 | 2026-12-11 | [Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models](https://arxiv.org/abs/2612.18958v1) | 2612.18958v1 | 6 |
 | 2026-12-11 | [Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers](https://arxiv.org/abs/2612.18764v1) | 2612.18764v1 | 10 |
 | 2026-12-11 | [SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models](https://arxiv.org/abs/2612.18674v1) | 2612.18674v1 | 6 |
@@ -369,6 +394,7 @@
 | 2026-12-01 | [On the interaction of knowledge distillation and network growth](https://arxiv.org/abs/2612.01595v2) | 2612.01595v2 | 10 |
 | 2026-12-01 | [The Number of Threshold Functions of Ten Variables: Exact Enumeration by Cofactor Recursion and Certificate-Guided Pruning](https://arxiv.org/abs/2612.02719v3) | 2612.02719v3 | 6 |
 | 2026-12-01 | [Does Three-Bit Quantization Make Reasoning Models Think Longer? It Depends on the Calibration Data](https://arxiv.org/abs/2612.01177v2) | 2612.01177v2 | 10 |
+| 2026-12-01 | [Tone transfer, bit depth and the lesion-detectability cost of presentation processing in simulated for-processing mammograms](https://arxiv.org/abs/2612.01857v3) | 2612.01857v3 | 9 |
 | 2026-11-30 | [FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893v1) | 2611.41893v1 | 7 |
 | 2026-11-30 | [Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models](https://arxiv.org/abs/2611.41603v1) | 2611.41603v1 | 13 |
 | 2026-11-30 | [OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation](https://arxiv.org/abs/2611.41533v1) | 2611.41533v1 | 10 |

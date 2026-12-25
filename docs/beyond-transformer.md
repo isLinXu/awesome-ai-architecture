@@ -37,6 +37,10 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-24 | [Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery](https://arxiv.org/abs/2612.41051v1) | 2612.41051v1 | 6 |
+| 2026-12-24 | [SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models](https://arxiv.org/abs/2612.40980v1) | 2612.40980v1 | 13 |
+| 2026-12-24 | [Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction](https://arxiv.org/abs/2612.40837v1) | 2612.40837v1 | 8 |
+| 2026-12-24 | [Shape-and-Boundary-Aware Mamba with Multi-Phase Dynamic Scanning for Diffuse Chorioretinal Atrophy Lesion Segmentation](https://arxiv.org/abs/2612.40491v1) | 2612.40491v1 | 6 |
 | 2026-12-23 | [SERESA: Selective Recurrence Restriction for State Space Duality Acceleration](https://arxiv.org/abs/2612.39043v1) | 2612.39043v1 | 6 |
 | 2026-12-23 | [Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography](https://arxiv.org/abs/2612.38935v1) | 2612.38935v1 | 6 |
 | 2026-12-23 | [KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition](https://arxiv.org/abs/2612.38650v1) | 2612.38650v1 | 9 |
@@ -59,6 +63,7 @@
 | 2026-12-14 | [MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences](https://arxiv.org/abs/2612.22444v1) | 2612.22444v1 | 6 |
 | 2026-12-14 | [Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse](https://arxiv.org/abs/2612.21828v1) | 2612.21828v1 | 10 |
 | 2026-12-13 | [AU-MambaFER: Anatomically Grounded Prototypes with Mamba Temporal Modeling for Imbalanced Dynamic Facial Expression Recognition](https://arxiv.org/abs/2612.20571v1) | 2612.20571v1 | 10 |
+| 2026-12-13 | [Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory](https://arxiv.org/abs/2612.21111v2) | 2612.21111v2 | 11 |
 | 2026-12-12 | [MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments](https://arxiv.org/abs/2612.20047v1) | 2612.20047v1 | 6 |
 | 2026-12-12 | [SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion](https://arxiv.org/abs/2612.19797v1) | 2612.19797v1 | 6 |
 | 2026-12-11 | [FlowMamba: Efficient and High-Fidelity Packet Attribute Generation for Network Flow Synthesis](https://arxiv.org/abs/2612.18308v1) | 2612.18308v1 | 6 |

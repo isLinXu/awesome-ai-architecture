@@ -30,6 +30,9 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-24 | [Real-Time Dynamic Decoding for Fast Transversal Architectures](https://arxiv.org/abs/2612.40740v1) | 2612.40740v1 | 6 |
+| 2026-12-24 | [GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs](https://arxiv.org/abs/2612.40315v1) | 2612.40315v1 | 6 |
+| 2026-12-24 | [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](https://arxiv.org/abs/2612.40254v1) | 2612.40254v1 | 6 |
 | 2026-12-23 | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://arxiv.org/abs/2612.38926v1) | 2612.38926v1 | 6 |
 | 2026-12-23 | [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535v1) | 2612.38535v1 | 7 |
 | 2026-12-22 | [Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises](https://arxiv.org/abs/2612.37199v1) | 2612.37199v1 | 6 |

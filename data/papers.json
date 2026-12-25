@@ -132811,6 +132811,264 @@
       "category": "compression",
       "published": "2026-12-07",
       "score": 7
+    },
+    "2612.41283v1": {
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "category": "efficient-attention",
+      "published": "2026-12-24",
+      "score": 9
+    },
+    "2612.40731v1": {
+      "title": "Does Sparse Attention Fail the Heads That Copy?",
+      "category": "efficient-attention",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40324v1": {
+      "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-24",
+      "score": 10
+    },
+    "2612.40067v1": {
+      "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+      "category": "efficient-attention",
+      "published": "2026-12-23",
+      "score": 9
+    },
+    "2612.14543v3": {
+      "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+      "category": "efficient-attention",
+      "published": "2026-12-09",
+      "score": 9
+    },
+    "2612.40740v1": {
+      "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
+      "category": "ffn-moe",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40315v1": {
+      "title": "GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs",
+      "category": "ffn-moe",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40254v1": {
+      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+      "category": "ffn-moe",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.41051v1": {
+      "title": "Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery",
+      "category": "beyond-transformer",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40980v1": {
+      "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-24",
+      "score": 13
+    },
+    "2612.40837v1": {
+      "title": "Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction",
+      "category": "beyond-transformer",
+      "published": "2026-12-24",
+      "score": 8
+    },
+    "2612.40491v1": {
+      "title": "Shape-and-Boundary-Aware Mamba with Multi-Phase Dynamic Scanning for Diffuse Chorioretinal Atrophy Lesion Segmentation",
+      "category": "beyond-transformer",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.21111v2": {
+      "title": "Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory",
+      "category": "beyond-transformer",
+      "published": "2026-12-13",
+      "score": 11
+    },
+    "2612.08742v2": {
+      "title": "PAT: Popularity-Aware Tokenization for Generative Recommendation",
+      "category": "tokenization",
+      "published": "2026-12-05",
+      "score": 10
+    },
+    "2612.41232v1": {
+      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "category": "optimizers",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40446v1": {
+      "title": "Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization",
+      "category": "optimizers",
+      "published": "2026-12-24",
+      "score": 10
+    },
+    "2612.40275v1": {
+      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+      "category": "optimizers",
+      "published": "2026-12-24",
+      "score": 12
+    },
+    "2612.41405v1": {
+      "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 17
+    },
+    "2612.41382v1": {
+      "title": "Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 7
+    },
+    "2612.41318v1": {
+      "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 7
+    },
+    "2612.41241v1": {
+      "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 16
+    },
+    "2612.41137v1": {
+      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 7
+    },
+    "2612.41052v1": {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 8
+    },
+    "2612.40938v1": {
+      "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40897v1": {
+      "title": "How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 8
+    },
+    "2612.40796v1": {
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 7
+    },
+    "2612.40755v1": {
+      "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40738v1": {
+      "title": "MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 10
+    },
+    "2612.40712v1": {
+      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40665v1": {
+      "title": "Geometric Separation of Variables for Hodge Moduli",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40572v1": {
+      "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.40477v1": {
+      "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 8
+    },
+    "2612.40399v1": {
+      "title": "A Survey on Knowledge Distillation of Vision-Language Models",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 10
+    },
+    "2612.40394v1": {
+      "title": "DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 9
+    },
+    "2612.40326v1": {
+      "title": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 9
+    },
+    "2612.40260v1": {
+      "title": "Online Distributed Optimization With Limited Communication Data Rate, Part II: Zeroth-Order Optimization and Dynamic Probabilistic Quantization",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.39947v1": {
+      "title": "Domain Robust, Fast, And Compact Neural Language Models",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 7
+    },
+    "2612.40345v1": {
+      "title": "Fast Touch Processing via Tactile Token Pruning",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 6
+    },
+    "2612.38659v2": {
+      "title": "TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 18
+    },
+    "2612.39771v1": {
+      "title": "Annihilation and Creation Operators on the Two-Sphere via Coherent-State Quantization",
+      "category": "compression",
+      "published": "2026-12-22",
+      "score": 6
+    },
+    "2612.23087v3": {
+      "title": "Asymmetric 3D Cross-Layer Autoencoders with Transcendental-Free Companding for Low-Compute LLM Weight Compression",
+      "category": "compression",
+      "published": "2026-12-13",
+      "score": 15
+    },
+    "2612.19647v2": {
+      "title": "Tailored Teaching: Parameter-Subset Optimization for Cross-Architecture Knowledge Distillation",
+      "category": "compression",
+      "published": "2026-12-12",
+      "score": 10
+    },
+    "2612.01857v3": {
+      "title": "Tone transfer, bit depth and the lesion-detectability cost of presentation processing in simulated for-processing mammograms",
+      "category": "compression",
+      "published": "2026-12-01",
+      "score": 9
     }
   }
 }

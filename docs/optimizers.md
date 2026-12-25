@@ -29,6 +29,9 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-24 | [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](https://arxiv.org/abs/2612.41232v1) | 2612.41232v1 | 6 |
+| 2026-12-24 | [Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization](https://arxiv.org/abs/2612.40446v1) | 2612.40446v1 | 10 |
+| 2026-12-24 | [The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization](https://arxiv.org/abs/2612.40275v1) | 2612.40275v1 | 12 |
 | 2026-12-23 | [Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning](https://arxiv.org/abs/2612.39602v1) | 2612.39602v1 | 7 |
 | 2026-12-23 | [Continual Learning Without Forgetting? An Empirical Study of Optimizer Choice](https://arxiv.org/abs/2612.38495v1) | 2612.38495v1 | 12 |
 | 2026-12-22 | [Optimal Error Estimates for a Second-Order RKDG Method with Stage-Dependent Polynomial Spaces: Variable-Coefficient Linear Advection and Nonlinear Scalar Conservation Laws](https://arxiv.org/abs/2612.37686v1) | 2612.37686v1 | 7 |

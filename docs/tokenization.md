@@ -89,6 +89,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-12-06 | [Lord of the Rigs: One Tokenizer to Drive Them All](https://arxiv.org/abs/2612.09726v1) | 2612.09726v1 | 6 |
 | 2026-12-06 | [TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization](https://arxiv.org/abs/2612.09675v1) | 2612.09675v1 | 8 |
 | 2026-12-05 | [PAT: Popularity-Aware Tokenization for Generative Recommendation](https://arxiv.org/abs/2612.08742v1) | 2612.08742v1 | 10 |
+| 2026-12-05 | [PAT: Popularity-Aware Tokenization for Generative Recommendation](https://arxiv.org/abs/2612.08742v2) | 2612.08742v2 | 10 |
 | 2026-12-04 | [RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders](https://arxiv.org/abs/2612.07777v1) | 2612.07777v1 | 8 |
 | 2026-12-04 | [Tokenization Renormalization Group](https://arxiv.org/abs/2612.07659v1) | 2612.07659v1 | 12 |
 | 2026-12-04 | [MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels](https://arxiv.org/abs/2612.06667v1) | 2612.06667v1 | 6 |
