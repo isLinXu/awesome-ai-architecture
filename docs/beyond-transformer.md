@@ -37,10 +37,16 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-28 | [TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers](https://arxiv.org/abs/2612.44947v1) | 2612.44947v1 | 11 |
+| 2026-12-28 | [CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes](https://arxiv.org/abs/2612.44429v1) | 2612.44429v1 | 12 |
+| 2026-12-27 | [VSMM: VMamba With a Spatial Modulation Module for Facial Action Unit Detection](https://arxiv.org/abs/2612.43789v1) | 2612.43789v1 | 10 |
+| 2026-12-26 | [AAR-WaveMamba: An Efficient and Lightweight Animal Activity Recognition Model Based on Wavelet Packet Decomposition and Mamba](https://arxiv.org/abs/2612.42757v1) | 2612.42757v1 | 10 |
+| 2026-12-26 | [What Does Mamba Forget, and When? Per-Concept Memory Half-Lives in the State of Selective State Space Models](https://arxiv.org/abs/2612.42536v1) | 2612.42536v1 | 17 |
 | 2026-12-24 | [Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery](https://arxiv.org/abs/2612.41051v1) | 2612.41051v1 | 6 |
 | 2026-12-24 | [SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models](https://arxiv.org/abs/2612.40980v1) | 2612.40980v1 | 13 |
 | 2026-12-24 | [Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction](https://arxiv.org/abs/2612.40837v1) | 2612.40837v1 | 8 |
 | 2026-12-24 | [Shape-and-Boundary-Aware Mamba with Multi-Phase Dynamic Scanning for Diffuse Chorioretinal Atrophy Lesion Segmentation](https://arxiv.org/abs/2612.40491v1) | 2612.40491v1 | 6 |
+| 2026-12-24 | [ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482v1) | 2612.41482v1 | 6 |
 | 2026-12-23 | [SERESA: Selective Recurrence Restriction for State Space Duality Acceleration](https://arxiv.org/abs/2612.39043v1) | 2612.39043v1 | 6 |
 | 2026-12-23 | [Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography](https://arxiv.org/abs/2612.38935v1) | 2612.38935v1 | 6 |
 | 2026-12-23 | [KiMamba-FS: Kinematic Keyframe Selection and Text-Guided Mamba for Few-Shot Sign Language Recognition](https://arxiv.org/abs/2612.38650v1) | 2612.38650v1 | 9 |

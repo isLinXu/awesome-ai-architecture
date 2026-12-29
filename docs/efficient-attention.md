@@ -43,9 +43,13 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-28 | [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](https://arxiv.org/abs/2612.44320v1) | 2612.44320v1 | 6 |
+| 2026-12-27 | [YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention](https://arxiv.org/abs/2612.43935v1) | 2612.43935v1 | 14 |
+| 2026-12-25 | [SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](https://arxiv.org/abs/2612.41824v1) | 2612.41824v1 | 7 |
 | 2026-12-24 | [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283v1) | 2612.41283v1 | 9 |
 | 2026-12-24 | [Does Sparse Attention Fail the Heads That Copy?](https://arxiv.org/abs/2612.40731v1) | 2612.40731v1 | 6 |
 | 2026-12-24 | [SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention](https://arxiv.org/abs/2612.40324v1) | 2612.40324v1 | 10 |
+| 2026-12-24 | [PCLI: A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318v2) | 2612.41318v2 | 6 |
 | 2026-12-23 | [FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving](https://arxiv.org/abs/2612.39343v1) | 2612.39343v1 | 10 |
 | 2026-12-23 | [TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching](https://arxiv.org/abs/2612.39026v1) | 2612.39026v1 | 6 |
 | 2026-12-23 | [Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM](https://arxiv.org/abs/2612.38637v1) | 2612.38637v1 | 8 |
@@ -92,6 +96,7 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 | 2026-12-14 | [Can Sparse Attention Prove What It Keeps? Coarse-to-Fine Mass Bounds for Memory-Constrained Long-Context Inference](https://arxiv.org/abs/2612.21620v1) | 2612.21620v1 | 9 |
 | 2026-12-14 | [Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding](https://arxiv.org/abs/2612.21489v1) | 2612.21489v1 | 11 |
 | 2026-12-14 | [SoloSpec: Turning Any LLM into Its Own Diffusion Drafter](https://arxiv.org/abs/2612.23239v1) | 2612.23239v1 | 6 |
+| 2026-12-14 | [SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation](https://arxiv.org/abs/2612.22110v2) | 2612.22110v2 | 8 |
 | 2026-12-12 | [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852v1) | 2612.19852v1 | 8 |
 | 2026-12-12 | [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](https://arxiv.org/abs/2612.19852v2) | 2612.19852v2 | 8 |
 | 2026-12-11 | [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](https://arxiv.org/abs/2612.17856v1) | 2612.17856v1 | 8 |

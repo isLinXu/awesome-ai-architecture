@@ -29,6 +29,18 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-28 | [TriDO: Learning Neural Deformable Optimizers in Seconds](https://arxiv.org/abs/2612.45087v1) | 2612.45087v1 | 7 |
+| 2026-12-28 | [A Second-Order Descent Interior-Point Algorithm for Optimization with General Inequality Constraints](https://arxiv.org/abs/2612.44691v1) | 2612.44691v1 | 6 |
+| 2026-12-27 | [A Non-Commutative Map Approach to Zeroth-Order Optimization with Exponential Convergence for Higher-Order Nonquadratic Objectives](https://arxiv.org/abs/2612.44027v1) | 2612.44027v1 | 6 |
+| 2026-12-27 | [Convergence of hp-version interior penalty discontinuous Garlerkin method for second-order elliptic interface eigenvalue problem](https://arxiv.org/abs/2612.43356v1) | 2612.43356v1 | 7 |
+| 2026-12-27 | [Second-Order Asymptotics for Covert Communication over MIMO AWGN Channels](https://arxiv.org/abs/2612.43298v1) | 2612.43298v1 | 6 |
+| 2026-12-26 | [HOLON: Holographic Fast-Weight Relativistic Optimization for Transformer and Post-Transformer Language Models](https://arxiv.org/abs/2612.42618v1) | 2612.42618v1 | 13 |
+| 2026-12-26 | [Learning Controllers with Certified Regions of Attraction via Fitted Value Iteration and Second-Order Taylor Bounds](https://arxiv.org/abs/2612.42447v1) | 2612.42447v1 | 7 |
+| 2026-12-25 | [Which Geometry Predicts Generalization Depends on What You Vary --- Activation or Optimizer?](https://arxiv.org/abs/2612.42428v1) | 2612.42428v1 | 6 |
+| 2026-12-25 | [Long-time instability and sharp stabilization of the implicit midpoint method for the two-dimensional Navier-Stokes equations](https://arxiv.org/abs/2612.42309v1) | 2612.42309v1 | 6 |
+| 2026-12-25 | [An Order-Optimal Second-Order Algorithm for Nonconvex--Concave Minimax Optimization](https://arxiv.org/abs/2612.42152v1) | 2612.42152v1 | 7 |
+| 2026-12-25 | [Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning](https://arxiv.org/abs/2612.42039v1) | 2612.42039v1 | 6 |
+| 2026-12-25 | [Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning](https://arxiv.org/abs/2612.41755v1) | 2612.41755v1 | 9 |
 | 2026-12-24 | [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](https://arxiv.org/abs/2612.41232v1) | 2612.41232v1 | 6 |
 | 2026-12-24 | [Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization](https://arxiv.org/abs/2612.40446v1) | 2612.40446v1 | 10 |
 | 2026-12-24 | [The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization](https://arxiv.org/abs/2612.40275v1) | 2612.40275v1 | 12 |
@@ -51,6 +63,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-20 | [Hyperparameter Transfer for Muon under CompleteP: Width, Depth, and Training Length at Small Scale](https://arxiv.org/abs/2612.32809v1) | 2612.32809v1 | 13 |
 | 2026-12-20 | [On the classification and stability of minimizers to the second-order Caffarelli--Kohn--Nirenberg inequalities up to the Felli--Schneider curve](https://arxiv.org/abs/2612.32711v1) | 2612.32711v1 | 6 |
 | 2026-12-20 | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](https://arxiv.org/abs/2612.32866v2) | 2612.32866v2 | 10 |
+| 2026-12-20 | [ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels](https://arxiv.org/abs/2612.32866v3) | 2612.32866v3 | 10 |
 | 2026-12-18 | [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](https://arxiv.org/abs/2612.31010v1) | 2612.31010v1 | 6 |
 | 2026-12-18 | [GLOO: Hyperparameter-Free Regularization via Geometric Leave-One-Out and Layer-Wise Renormalization Group](https://arxiv.org/abs/2612.30934v1) | 2612.30934v1 | 6 |
 | 2026-12-18 | [A second-order decoupled finite element method for Navier-Stokes with optimal fully discrete error estimates for both velocity and pressure](https://arxiv.org/abs/2612.30121v1) | 2612.30121v1 | 7 |
@@ -102,6 +115,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-10 | [Do Dead Units Stay Dead? A Unit-Level Study of Loss of Plasticity](https://arxiv.org/abs/2612.17786v1) | 2612.17786v1 | 7 |
 | 2026-12-10 | [Second-Order Rigid-Body Dynamics Derivatives: A Recursive Method for the Vector-Tensor Product](https://arxiv.org/abs/2612.17758v1) | 2612.17758v1 | 6 |
 | 2026-12-10 | [Regularized Saddle-Free Newton: A Globally Convergent and Efficient Non-Convex Newton Method](https://arxiv.org/abs/2612.15946v2) | 2612.15946v2 | 6 |
+| 2026-12-10 | [Do Dead Units Stay Dead? A Unit-Level Study of Loss of Plasticity in Deep Continual Learning](https://arxiv.org/abs/2612.17786v2) | 2612.17786v2 | 7 |
 | 2026-12-09 | [Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization](https://arxiv.org/abs/2612.15448v1) | 2612.15448v1 | 7 |
 | 2026-12-09 | [Unlocking Pretrained Optimizers for Constrained Black-Box Optimization](https://arxiv.org/abs/2612.15387v1) | 2612.15387v1 | 6 |
 | 2026-12-09 | [VFA: Variance-Feedback Accelerator](https://arxiv.org/abs/2612.14865v1) | 2612.14865v1 | 7 |

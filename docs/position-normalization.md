@@ -33,6 +33,11 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-28 | [Testing rates for rotary transformers](https://arxiv.org/abs/2612.44736v1) | 2612.44736v1 | 6 |
+| 2026-12-26 | [HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction](https://arxiv.org/abs/2612.42892v1) | 2612.42892v1 | 8 |
+| 2026-12-26 | [LLMs and Formal Grammar](https://arxiv.org/abs/2612.42512v1) | 2612.42512v1 | 6 |
+| 2026-12-25 | [Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization](https://arxiv.org/abs/2612.42013v1) | 2612.42013v1 | 12 |
+| 2026-12-25 | [Don't Lose the Reference: Preserving Visual Grounding under Token Compression](https://arxiv.org/abs/2612.41930v1) | 2612.41930v1 | 6 |
 | 2026-12-23 | [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1) | 2612.39578v1 | 8 |
 | 2026-12-23 | [SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution](https://arxiv.org/abs/2612.38845v1) | 2612.38845v1 | 8 |
 | 2026-12-22 | [Ordered Action Transport for Generative Robot Policies](https://arxiv.org/abs/2612.37738v1) | 2612.37738v1 | 8 |
@@ -47,12 +52,15 @@
 | 2026-12-21 | [PointEdit: Precise and Intuitive Image Editing with Sparse Control Points](https://arxiv.org/abs/2612.35856v1) | 2612.35856v1 | 6 |
 | 2026-12-21 | [Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0)](https://arxiv.org/abs/2612.35814v1) | 2612.35814v1 | 7 |
 | 2026-12-21 | [Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps](https://arxiv.org/abs/2612.34777v2) | 2612.34777v2 | 8 |
+| 2026-12-21 | [Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings](https://arxiv.org/abs/2612.34766v2) | 2612.34766v2 | 8 |
 | 2026-12-19 | [SwiftCam: Retaking Dynamic Videos from One Moving View to Another](https://arxiv.org/abs/2612.32054v1) | 2612.32054v1 | 8 |
+| 2026-12-19 | [SwiftCam: Retaking Dynamic Videos from One Moving View to Another](https://arxiv.org/abs/2612.32054v2) | 2612.32054v2 | 8 |
 | 2026-12-17 | [PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers](https://arxiv.org/abs/2612.28346v1) | 2612.28346v1 | 6 |
 | 2026-12-17 | [PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding](https://arxiv.org/abs/2612.27824v1) | 2612.27824v1 | 8 |
 | 2026-12-16 | [Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation](https://arxiv.org/abs/2612.26243v1) | 2612.26243v1 | 18 |
 | 2026-12-16 | [Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers](https://arxiv.org/abs/2612.25899v1) | 2612.25899v1 | 6 |
 | 2026-12-16 | [Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance](https://arxiv.org/abs/2612.27635v1) | 2612.27635v1 | 12 |
+| 2026-12-16 | [Two-Sided Excess-Risk Bounds and Scaling Properties for Causal Transformer Pretraining](https://arxiv.org/abs/2612.25899v2) | 2612.25899v2 | 6 |
 | 2026-12-15 | [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128v1) | 2612.25128v1 | 10 |
 | 2026-12-15 | [Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective](https://arxiv.org/abs/2612.24951v1) | 2612.24951v1 | 6 |
 | 2026-12-15 | [IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition](https://arxiv.org/abs/2612.24572v1) | 2612.24572v1 | 10 |

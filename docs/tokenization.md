@@ -25,6 +25,10 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-28 | [DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics](https://arxiv.org/abs/2612.44874v1) | 2612.44874v1 | 8 |
+| 2026-12-26 | [Associative Memory Mergers for Flexible Visual Token Compression](https://arxiv.org/abs/2612.42848v1) | 2612.42848v1 | 6 |
+| 2026-12-26 | [Diagnosing and Mitigating the Intonation Bottleneck in Semantic Audio Tokens](https://arxiv.org/abs/2612.42612v1) | 2612.42612v1 | 8 |
+| 2026-12-25 | [TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.42222v1) | 2612.42222v1 | 8 |
 | 2026-12-23 | [Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition](https://arxiv.org/abs/2612.39523v1) | 2612.39523v1 | 6 |
 | 2026-12-23 | [Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding](https://arxiv.org/abs/2612.39087v1) | 2612.39087v1 | 6 |
 | 2026-12-23 | [SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting](https://arxiv.org/abs/2612.39054v1) | 2612.39054v1 | 7 |
@@ -65,6 +69,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-12-12 | [Ariadne: Discrete Tokenization for the Physical Sciences on Arbitrary Domains](https://arxiv.org/abs/2612.19893v1) | 2612.19893v1 | 14 |
 | 2026-12-12 | [Anatomy-Guided Tokenization for 3D Medical Vision-Language Learning](https://arxiv.org/abs/2612.19862v1) | 2612.19862v1 | 8 |
 | 2026-12-12 | [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690v1) | 2612.19690v1 | 8 |
+| 2026-12-12 | [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690v2) | 2612.19690v2 | 8 |
 | 2026-12-11 | [True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027v1) | 2612.19027v1 | 11 |
 | 2026-12-11 | [The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs](https://arxiv.org/abs/2612.18774v1) | 2612.18774v1 | 10 |
 | 2026-12-11 | [Learning Stable Visual Tokens for Predictive Robot Control](https://arxiv.org/abs/2612.18040v1) | 2612.18040v1 | 8 |

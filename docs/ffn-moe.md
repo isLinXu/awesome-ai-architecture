@@ -30,11 +30,22 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-28 | [Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers](https://arxiv.org/abs/2612.45023v1) | 2612.45023v1 | 14 |
+| 2026-12-28 | [Collective Modes of Expert Differentiation in Mixture-of-Experts Models](https://arxiv.org/abs/2612.45011v1) | 2612.45011v1 | 8 |
+| 2026-12-26 | [Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models](https://arxiv.org/abs/2612.43002v1) | 2612.43002v1 | 10 |
+| 2026-12-26 | [CANest: Converting a Dense LLM into a Prefix-Nested Backbone for Multi-Budget Adaptive Inference](https://arxiv.org/abs/2612.42694v1) | 2612.42694v1 | 6 |
+| 2026-12-26 | [Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks](https://arxiv.org/abs/2612.42686v1) | 2612.42686v1 | 6 |
+| 2026-12-25 | [Bounding Token Divergence to Unlock Stable Reinforcement Learning for Large Language Models](https://arxiv.org/abs/2612.42394v1) | 2612.42394v1 | 8 |
+| 2026-12-25 | [ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving](https://arxiv.org/abs/2612.41967v1) | 2612.41967v1 | 6 |
+| 2026-12-25 | [The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model](https://arxiv.org/abs/2612.41835v1) | 2612.41835v1 | 6 |
+| 2026-12-25 | [Narrow Neurons Mediate Broad Misalignments](https://arxiv.org/abs/2612.41736v1) | 2612.41736v1 | 6 |
 | 2026-12-24 | [Real-Time Dynamic Decoding for Fast Transversal Architectures](https://arxiv.org/abs/2612.40740v1) | 2612.40740v1 | 6 |
 | 2026-12-24 | [GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs](https://arxiv.org/abs/2612.40315v1) | 2612.40315v1 | 6 |
 | 2026-12-24 | [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](https://arxiv.org/abs/2612.40254v1) | 2612.40254v1 | 6 |
 | 2026-12-23 | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](https://arxiv.org/abs/2612.38926v1) | 2612.38926v1 | 6 |
 | 2026-12-23 | [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535v1) | 2612.38535v1 | 7 |
+| 2026-12-23 | [Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation](https://arxiv.org/abs/2612.43567v1) | 2612.43567v1 | 6 |
+| 2026-12-23 | [MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving](https://arxiv.org/abs/2612.43201v1) | 2612.43201v1 | 7 |
 | 2026-12-22 | [Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises](https://arxiv.org/abs/2612.37199v1) | 2612.37199v1 | 6 |
 | 2026-12-21 | [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443v1) | 2612.34443v1 | 6 |
 | 2026-12-21 | [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079v1) | 2612.34079v1 | 6 |
@@ -51,6 +62,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-12-17 | [Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling](https://arxiv.org/abs/2612.29763v1) | 2612.29763v1 | 8 |
 | 2026-12-17 | [How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits](https://arxiv.org/abs/2612.28906v2) | 2612.28906v2 | 16 |
 | 2026-12-17 | [Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control](https://arxiv.org/abs/2612.29460v1) | 2612.29460v1 | 7 |
+| 2026-12-17 | [Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing](https://arxiv.org/abs/2612.28972v2) | 2612.28972v2 | 12 |
 | 2026-12-16 | [ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs](https://arxiv.org/abs/2612.27039v1) | 2612.27039v1 | 8 |
 | 2026-12-16 | [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference](https://arxiv.org/abs/2612.25731v1) | 2612.25731v1 | 8 |
 | 2026-12-16 | [Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models](https://arxiv.org/abs/2612.27657v1) | 2612.27657v1 | 10 |
@@ -124,10 +136,12 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-12-02 | [SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.03080v1) | 2612.03080v1 | 7 |
 | 2026-12-02 | [PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching](https://arxiv.org/abs/2612.02987v1) | 2612.02987v1 | 6 |
 | 2026-12-02 | [Beyond Routing Flips: How Numerical Mismatch Changes Learning Signals in Mixture-of-Experts Reinforcement Learning](https://arxiv.org/abs/2612.02954v3) | 2612.02954v3 | 6 |
+| 2026-12-02 | [SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.03080v2) | 2612.03080v2 | 7 |
 | 2026-12-01 | [RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](https://arxiv.org/abs/2612.01990v1) | 2612.01990v1 | 7 |
 | 2026-12-01 | [Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models](https://arxiv.org/abs/2612.01722v1) | 2612.01722v1 | 6 |
 | 2026-12-01 | [Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent Synchronization](https://arxiv.org/abs/2612.01273v1) | 2612.01273v1 | 6 |
 | 2026-12-01 | [Cognitive Chunking in Digital Brains? Function-Specific Expert Sets in Mixture of Experts Language Models (Preliminary Report)](https://arxiv.org/abs/2612.00738v1) | 2612.00738v1 | 6 |
+| 2026-12-01 | [RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](https://arxiv.org/abs/2612.01990v2) | 2612.01990v2 | 7 |
 | 2026-11-30 | [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781v1) | 2611.41781v1 | 9 |
 | 2026-11-30 | [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](https://arxiv.org/abs/2611.41732v1) | 2611.41732v1 | 6 |
 | 2026-11-30 | [InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence](https://arxiv.org/abs/2611.41324v1) | 2611.41324v1 | 9 |
