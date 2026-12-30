@@ -33,11 +33,15 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-29 | [From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models](https://arxiv.org/abs/2612.45950v1) | 2612.45950v1 | 10 |
 | 2026-12-28 | [Testing rates for rotary transformers](https://arxiv.org/abs/2612.44736v1) | 2612.44736v1 | 6 |
+| 2026-12-28 | [ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models](https://arxiv.org/abs/2612.45595v1) | 2612.45595v1 | 6 |
 | 2026-12-26 | [HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction](https://arxiv.org/abs/2612.42892v1) | 2612.42892v1 | 8 |
 | 2026-12-26 | [LLMs and Formal Grammar](https://arxiv.org/abs/2612.42512v1) | 2612.42512v1 | 6 |
+| 2026-12-26 | [LLMs and Formal Grammar](https://arxiv.org/abs/2612.42512v2) | 2612.42512v2 | 6 |
 | 2026-12-25 | [Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization](https://arxiv.org/abs/2612.42013v1) | 2612.42013v1 | 12 |
 | 2026-12-25 | [Don't Lose the Reference: Preserving Visual Grounding under Token Compression](https://arxiv.org/abs/2612.41930v1) | 2612.41930v1 | 6 |
+| 2026-12-25 | [Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization](https://arxiv.org/abs/2612.42013v2) | 2612.42013v2 | 12 |
 | 2026-12-23 | [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1) | 2612.39578v1 | 8 |
 | 2026-12-23 | [SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution](https://arxiv.org/abs/2612.38845v1) | 2612.38845v1 | 8 |
 | 2026-12-22 | [Ordered Action Transport for Generative Robot Policies](https://arxiv.org/abs/2612.37738v1) | 2612.37738v1 | 8 |
@@ -61,6 +65,7 @@
 | 2026-12-16 | [Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers](https://arxiv.org/abs/2612.25899v1) | 2612.25899v1 | 6 |
 | 2026-12-16 | [Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance](https://arxiv.org/abs/2612.27635v1) | 2612.27635v1 | 12 |
 | 2026-12-16 | [Two-Sided Excess-Risk Bounds and Scaling Properties for Causal Transformer Pretraining](https://arxiv.org/abs/2612.25899v2) | 2612.25899v2 | 6 |
+| 2026-12-16 | [Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance](https://arxiv.org/abs/2612.27635v2) | 2612.27635v2 | 12 |
 | 2026-12-15 | [Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry](https://arxiv.org/abs/2612.25128v1) | 2612.25128v1 | 10 |
 | 2026-12-15 | [Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective](https://arxiv.org/abs/2612.24951v1) | 2612.24951v1 | 6 |
 | 2026-12-15 | [IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition](https://arxiv.org/abs/2612.24572v1) | 2612.24572v1 | 10 |

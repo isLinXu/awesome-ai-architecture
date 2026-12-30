@@ -29,6 +29,10 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-29 | [Toner: Improving Muon and AdamW with Input Geometry](https://arxiv.org/abs/2612.47176v1) | 2612.47176v1 | 12 |
+| 2026-12-29 | [Scaling General Architectures and Optimizers with Automatic Parameterization](https://arxiv.org/abs/2612.46437v1) | 2612.46437v1 | 9 |
+| 2026-12-29 | [Demystifying Maximum Attention-Logit Dynamics in Muon Training](https://arxiv.org/abs/2612.46356v1) | 2612.46356v1 | 11 |
+| 2026-12-29 | [A Square Law for Directional Curvature in Deep Linear Networks](https://arxiv.org/abs/2612.46266v1) | 2612.46266v1 | 9 |
 | 2026-12-28 | [TriDO: Learning Neural Deformable Optimizers in Seconds](https://arxiv.org/abs/2612.45087v1) | 2612.45087v1 | 7 |
 | 2026-12-28 | [A Second-Order Descent Interior-Point Algorithm for Optimization with General Inequality Constraints](https://arxiv.org/abs/2612.44691v1) | 2612.44691v1 | 6 |
 | 2026-12-27 | [A Non-Commutative Map Approach to Zeroth-Order Optimization with Exponential Convergence for Higher-Order Nonquadratic Objectives](https://arxiv.org/abs/2612.44027v1) | 2612.44027v1 | 6 |

@@ -37,9 +37,12 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-29 | [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](https://arxiv.org/abs/2612.47039v1) | 2612.47039v1 | 6 |
+| 2026-12-29 | [Orbit: State Tracking with Orthogonal and Triangular State-Space Models](https://arxiv.org/abs/2612.47027v1) | 2612.47027v1 | 10 |
 | 2026-12-28 | [TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers](https://arxiv.org/abs/2612.44947v1) | 2612.44947v1 | 11 |
 | 2026-12-28 | [CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes](https://arxiv.org/abs/2612.44429v1) | 2612.44429v1 | 12 |
 | 2026-12-27 | [VSMM: VMamba With a Spatial Modulation Module for Facial Action Unit Detection](https://arxiv.org/abs/2612.43789v1) | 2612.43789v1 | 10 |
+| 2026-12-27 | [Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models](https://arxiv.org/abs/2612.45397v1) | 2612.45397v1 | 6 |
 | 2026-12-26 | [AAR-WaveMamba: An Efficient and Lightweight Animal Activity Recognition Model Based on Wavelet Packet Decomposition and Mamba](https://arxiv.org/abs/2612.42757v1) | 2612.42757v1 | 10 |
 | 2026-12-26 | [What Does Mamba Forget, and When? Per-Concept Memory Half-Lives in the State of Selective State Space Models](https://arxiv.org/abs/2612.42536v1) | 2612.42536v1 | 17 |
 | 2026-12-24 | [Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery](https://arxiv.org/abs/2612.41051v1) | 2612.41051v1 | 6 |

@@ -25,7 +25,13 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-29 | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](https://arxiv.org/abs/2612.47086v1) | 2612.47086v1 | 7 |
+| 2026-12-29 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953v1) | 2612.46953v1 | 8 |
+| 2026-12-29 | [Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization](https://arxiv.org/abs/2612.46560v1) | 2612.46560v1 | 10 |
+| 2026-12-29 | [LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech](https://arxiv.org/abs/2612.46294v1) | 2612.46294v1 | 8 |
 | 2026-12-28 | [DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics](https://arxiv.org/abs/2612.44874v1) | 2612.44874v1 | 8 |
+| 2026-12-28 | [RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction](https://arxiv.org/abs/2612.45357v1) | 2612.45357v1 | 14 |
+| 2026-12-28 | [SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs](https://arxiv.org/abs/2612.45349v1) | 2612.45349v1 | 6 |
 | 2026-12-26 | [Associative Memory Mergers for Flexible Visual Token Compression](https://arxiv.org/abs/2612.42848v1) | 2612.42848v1 | 6 |
 | 2026-12-26 | [Diagnosing and Mitigating the Intonation Bottleneck in Semantic Audio Tokens](https://arxiv.org/abs/2612.42612v1) | 2612.42612v1 | 8 |
 | 2026-12-25 | [TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.42222v1) | 2612.42222v1 | 8 |
@@ -38,6 +44,7 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 | 2026-12-21 | [Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary](https://arxiv.org/abs/2612.33806v1) | 2612.33806v1 | 16 |
 | 2026-12-21 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789v1) | 2612.35789v1 | 7 |
 | 2026-12-21 | [TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level](https://arxiv.org/abs/2612.35311v1) | 2612.35311v1 | 12 |
+| 2026-12-21 | [Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary](https://arxiv.org/abs/2612.33806v2) | 2612.33806v2 | 16 |
 | 2026-12-20 | [Rethinking Tokenization for Discrete Diffusion Language Models](https://arxiv.org/abs/2612.33198v1) | 2612.33198v1 | 14 |
 | 2026-12-19 | [An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules](https://arxiv.org/abs/2612.32311v1) | 2612.32311v1 | 18 |
 | 2026-12-18 | [PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models](https://arxiv.org/abs/2612.30310v1) | 2612.30310v1 | 6 |

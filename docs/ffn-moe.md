@@ -30,6 +30,8 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-29 | [Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models](https://arxiv.org/abs/2612.46794v1) | 2612.46794v1 | 6 |
+| 2026-12-29 | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.46404v1) | 2612.46404v1 | 8 |
 | 2026-12-28 | [Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers](https://arxiv.org/abs/2612.45023v1) | 2612.45023v1 | 14 |
 | 2026-12-28 | [Collective Modes of Expert Differentiation in Mixture-of-Experts Models](https://arxiv.org/abs/2612.45011v1) | 2612.45011v1 | 8 |
 | 2026-12-26 | [Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models](https://arxiv.org/abs/2612.43002v1) | 2612.43002v1 | 10 |
@@ -39,6 +41,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-12-25 | [ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving](https://arxiv.org/abs/2612.41967v1) | 2612.41967v1 | 6 |
 | 2026-12-25 | [The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model](https://arxiv.org/abs/2612.41835v1) | 2612.41835v1 | 6 |
 | 2026-12-25 | [Narrow Neurons Mediate Broad Misalignments](https://arxiv.org/abs/2612.41736v1) | 2612.41736v1 | 6 |
+| 2026-12-25 | [The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model](https://arxiv.org/abs/2612.41835v2) | 2612.41835v2 | 6 |
 | 2026-12-24 | [Real-Time Dynamic Decoding for Fast Transversal Architectures](https://arxiv.org/abs/2612.40740v1) | 2612.40740v1 | 6 |
 | 2026-12-24 | [GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs](https://arxiv.org/abs/2612.40315v1) | 2612.40315v1 | 6 |
 | 2026-12-24 | [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](https://arxiv.org/abs/2612.40254v1) | 2612.40254v1 | 6 |
@@ -46,6 +49,7 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 | 2026-12-23 | [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](https://arxiv.org/abs/2612.38535v1) | 2612.38535v1 | 7 |
 | 2026-12-23 | [Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation](https://arxiv.org/abs/2612.43567v1) | 2612.43567v1 | 6 |
 | 2026-12-23 | [MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving](https://arxiv.org/abs/2612.43201v1) | 2612.43201v1 | 7 |
+| 2026-12-23 | [MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving](https://arxiv.org/abs/2612.43201v2) | 2612.43201v2 | 7 |
 | 2026-12-22 | [Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises](https://arxiv.org/abs/2612.37199v1) | 2612.37199v1 | 6 |
 | 2026-12-21 | [Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.34443v1) | 2612.34443v1 | 6 |
 | 2026-12-21 | [FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.34079v1) | 2612.34079v1 | 6 |

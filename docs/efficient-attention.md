@@ -43,6 +43,9 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-29 | [Draft Sparse Attention for Parallel Speculative Decoding](https://arxiv.org/abs/2612.46644v1) | 2612.46644v1 | 14 |
+| 2026-12-29 | [BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention](https://arxiv.org/abs/2612.46190v1) | 2612.46190v1 | 8 |
+| 2026-12-29 | [Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion](https://arxiv.org/abs/2612.46189v1) | 2612.46189v1 | 8 |
 | 2026-12-28 | [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](https://arxiv.org/abs/2612.44320v1) | 2612.44320v1 | 6 |
 | 2026-12-27 | [YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention](https://arxiv.org/abs/2612.43935v1) | 2612.43935v1 | 14 |
 | 2026-12-25 | [SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](https://arxiv.org/abs/2612.41824v1) | 2612.41824v1 | 7 |

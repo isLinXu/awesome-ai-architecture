@@ -133699,6 +133699,300 @@
       "category": "compression",
       "published": "2026-11-29",
       "score": 6
+    },
+    "2612.47059v1": {
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "category": "attention-variants",
+      "published": "2026-12-29",
+      "score": 13
+    },
+    "2612.46644v1": {
+      "title": "Draft Sparse Attention for Parallel Speculative Decoding",
+      "category": "efficient-attention",
+      "published": "2026-12-29",
+      "score": 14
+    },
+    "2612.46190v1": {
+      "title": "BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention",
+      "category": "efficient-attention",
+      "published": "2026-12-29",
+      "score": 8
+    },
+    "2612.46189v1": {
+      "title": "Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion",
+      "category": "efficient-attention",
+      "published": "2026-12-29",
+      "score": 8
+    },
+    "2612.45950v1": {
+      "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
+      "category": "position-normalization",
+      "published": "2026-12-29",
+      "score": 10
+    },
+    "2612.45595v1": {
+      "title": "ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models",
+      "category": "position-normalization",
+      "published": "2026-12-28",
+      "score": 6
+    },
+    "2612.42512v2": {
+      "title": "LLMs and Formal Grammar",
+      "category": "position-normalization",
+      "published": "2026-12-26",
+      "score": 6
+    },
+    "2612.42013v2": {
+      "title": "Chiaro: Decoupled Style Flow via Pre-RoPE Attention and Depth Routing for Fast Unified Stylization",
+      "category": "position-normalization",
+      "published": "2026-12-25",
+      "score": 12
+    },
+    "2612.27635v2": {
+      "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+      "category": "position-normalization",
+      "published": "2026-12-16",
+      "score": 12
+    },
+    "2612.46794v1": {
+      "title": "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models",
+      "category": "ffn-moe",
+      "published": "2026-12-29",
+      "score": 6
+    },
+    "2612.46404v1": {
+      "title": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
+      "category": "ffn-moe",
+      "published": "2026-12-29",
+      "score": 8
+    },
+    "2612.41835v2": {
+      "title": "The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model",
+      "category": "ffn-moe",
+      "published": "2026-12-25",
+      "score": 6
+    },
+    "2612.43201v2": {
+      "title": "MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving",
+      "category": "ffn-moe",
+      "published": "2026-12-23",
+      "score": 7
+    },
+    "2612.47039v1": {
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "category": "beyond-transformer",
+      "published": "2026-12-29",
+      "score": 6
+    },
+    "2612.47027v1": {
+      "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-29",
+      "score": 10
+    },
+    "2612.45397v1": {
+      "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-27",
+      "score": 6
+    },
+    "2612.44876v2": {
+      "title": "OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws",
+      "category": "landmark-models",
+      "published": "2026-12-28",
+      "score": 9
+    },
+    "2612.47086v1": {
+      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "category": "tokenization",
+      "published": "2026-12-29",
+      "score": 7
+    },
+    "2612.46953v1": {
+      "title": "ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling",
+      "category": "tokenization",
+      "published": "2026-12-29",
+      "score": 8
+    },
+    "2612.46560v1": {
+      "title": "Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization",
+      "category": "tokenization",
+      "published": "2026-12-29",
+      "score": 10
+    },
+    "2612.46294v1": {
+      "title": "LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech",
+      "category": "tokenization",
+      "published": "2026-12-29",
+      "score": 8
+    },
+    "2612.45357v1": {
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "category": "tokenization",
+      "published": "2026-12-28",
+      "score": 14
+    },
+    "2612.45349v1": {
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "category": "tokenization",
+      "published": "2026-12-28",
+      "score": 6
+    },
+    "2612.33806v2": {
+      "title": "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary",
+      "category": "tokenization",
+      "published": "2026-12-21",
+      "score": 16
+    },
+    "2612.47176v1": {
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "category": "optimizers",
+      "published": "2026-12-29",
+      "score": 12
+    },
+    "2612.46437v1": {
+      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "category": "optimizers",
+      "published": "2026-12-29",
+      "score": 9
+    },
+    "2612.46356v1": {
+      "title": "Demystifying Maximum Attention-Logit Dynamics in Muon Training",
+      "category": "optimizers",
+      "published": "2026-12-29",
+      "score": 11
+    },
+    "2612.46266v1": {
+      "title": "A Square Law for Directional Curvature in Deep Linear Networks",
+      "category": "optimizers",
+      "published": "2026-12-29",
+      "score": 9
+    },
+    "2612.46551v1": {
+      "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+      "category": "compression",
+      "published": "2026-12-29",
+      "score": 18
+    },
+    "2612.46492v1": {
+      "title": "When Faster Tokens Slow Down Reasoning: Exact-Decode Early Stopping Beyond Per-Token Approximation",
+      "category": "compression",
+      "published": "2026-12-29",
+      "score": 6
+    },
+    "2612.46412v1": {
+      "title": "BlockFit: Fitting Block Summaries for Sparse Video Attention",
+      "category": "compression",
+      "published": "2026-12-29",
+      "score": 7
+    },
+    "2612.46383v1": {
+      "title": "DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization",
+      "category": "compression",
+      "published": "2026-12-29",
+      "score": 10
+    },
+    "2612.46094v1": {
+      "title": "Weight-Space Programming as Compilation",
+      "category": "compression",
+      "published": "2026-12-29",
+      "score": 6
+    },
+    "2612.46042v1": {
+      "title": "FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding",
+      "category": "compression",
+      "published": "2026-12-29",
+      "score": 6
+    },
+    "2612.45839v1": {
+      "title": "TetraBack: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training",
+      "category": "compression",
+      "published": "2026-12-29",
+      "score": 12
+    },
+    "2612.45643v1": {
+      "title": "PRISM: Precision Recovery through Importance and Sensitivity Mapping in Quantized DINOv3 Vision Models",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 8
+    },
+    "2612.45551v1": {
+      "title": "FIREFLY: An End-to-End Framework for Benchmarking Real-time Anomaly Detection in Particle Imaging Detectors and Example Application on LArTPC Open Data",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 8
+    },
+    "2612.45547v1": {
+      "title": "False Certainty in Generative Image Compression: Rate-Distortion-Risk and Certified Deployment",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 6
+    },
+    "2612.45446v1": {
+      "title": "Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 10
+    },
+    "2612.45377v1": {
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 8
+    },
+    "2612.45999v1": {
+      "title": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 6
+    },
+    "2612.45296v1": {
+      "title": "OMNIVIA Technical Report",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 8
+    },
+    "2612.45276v1": {
+      "title": "Extracting a Bit More from Microscaling Formats",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 10
+    },
+    "2612.45989v1": {
+      "title": "Tiny Chess Networks Without Explicit Search",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 6
+    },
+    "2612.43735v2": {
+      "title": "SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models",
+      "category": "compression",
+      "published": "2026-12-27",
+      "score": 7
+    },
+    "2612.42842v2": {
+      "title": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+      "category": "compression",
+      "published": "2026-12-26",
+      "score": 11
+    },
+    "2612.35768v2": {
+      "title": "Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 7
+    },
+    "2612.05108v2": {
+      "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+      "category": "compression",
+      "published": "2026-12-03",
+      "score": 6
+    },
+    "2612.03091v2": {
+      "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "category": "compression",
+      "published": "2026-12-02",
+      "score": 8
     }
   }
 }
