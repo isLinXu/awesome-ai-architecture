@@ -29,10 +29,17 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-30 | [AGAM: Alignment-Gated Momentum For Deep Learning Optimization](https://arxiv.org/abs/2612.49043v1) | 2612.49043v1 | 8 |
+| 2026-12-30 | [Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training](https://arxiv.org/abs/2612.48558v1) | 2612.48558v1 | 8 |
+| 2026-12-30 | [KL convergence of SGLD algorithm under a fourth-moment stochastic-gradient noise assumption](https://arxiv.org/abs/2612.48437v1) | 2612.48437v1 | 6 |
+| 2026-12-30 | [Machine-learning-assisted multi-operator analysis for gluonic quartic gauge couplings at a muon collider](https://arxiv.org/abs/2612.48110v1) | 2612.48110v1 | 6 |
+| 2026-12-30 | [Joint Source--Channel Coding over Classical--Quantum Channels: Second-Order Asymptotics and Logarithmic Terms](https://arxiv.org/abs/2612.47863v1) | 2612.47863v1 | 6 |
+| 2026-12-30 | [Hamiltonian mechanics of second-order optimizers and the Green function of training-data attribution](https://arxiv.org/abs/2612.47586v1) | 2612.47586v1 | 15 |
 | 2026-12-29 | [Toner: Improving Muon and AdamW with Input Geometry](https://arxiv.org/abs/2612.47176v1) | 2612.47176v1 | 12 |
 | 2026-12-29 | [Scaling General Architectures and Optimizers with Automatic Parameterization](https://arxiv.org/abs/2612.46437v1) | 2612.46437v1 | 9 |
 | 2026-12-29 | [Demystifying Maximum Attention-Logit Dynamics in Muon Training](https://arxiv.org/abs/2612.46356v1) | 2612.46356v1 | 11 |
 | 2026-12-29 | [A Square Law for Directional Curvature in Deep Linear Networks](https://arxiv.org/abs/2612.46266v1) | 2612.46266v1 | 9 |
+| 2026-12-29 | [Synchronous Cooperation of Optimizers: A method-agnostic framework for hybridizing population-based optimization methods](https://arxiv.org/abs/2612.47271v1) | 2612.47271v1 | 6 |
 | 2026-12-28 | [TriDO: Learning Neural Deformable Optimizers in Seconds](https://arxiv.org/abs/2612.45087v1) | 2612.45087v1 | 7 |
 | 2026-12-28 | [A Second-Order Descent Interior-Point Algorithm for Optimization with General Inequality Constraints](https://arxiv.org/abs/2612.44691v1) | 2612.44691v1 | 6 |
 | 2026-12-27 | [A Non-Commutative Map Approach to Zeroth-Order Optimization with Exponential Convergence for Higher-Order Nonquadratic Objectives](https://arxiv.org/abs/2612.44027v1) | 2612.44027v1 | 6 |
@@ -45,6 +52,7 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 | 2026-12-25 | [An Order-Optimal Second-Order Algorithm for Nonconvex--Concave Minimax Optimization](https://arxiv.org/abs/2612.42152v1) | 2612.42152v1 | 7 |
 | 2026-12-25 | [Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning](https://arxiv.org/abs/2612.42039v1) | 2612.42039v1 | 6 |
 | 2026-12-25 | [Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning](https://arxiv.org/abs/2612.41755v1) | 2612.41755v1 | 9 |
+| 2026-12-25 | [Which Geometry Predicts Generalization Depends on What You Vary --- Activation or Optimizer?](https://arxiv.org/abs/2612.42428v2) | 2612.42428v2 | 6 |
 | 2026-12-24 | [Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations](https://arxiv.org/abs/2612.41232v1) | 2612.41232v1 | 6 |
 | 2026-12-24 | [Same Function, Different Dynamics: Understanding Muon's Response to Reparameterization](https://arxiv.org/abs/2612.40446v1) | 2612.40446v1 | 10 |
 | 2026-12-24 | [The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization](https://arxiv.org/abs/2612.40275v1) | 2612.40275v1 | 12 |

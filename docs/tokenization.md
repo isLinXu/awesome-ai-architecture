@@ -25,10 +25,17 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-30 | [SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data](https://arxiv.org/abs/2612.48813v1) | 2612.48813v1 | 6 |
+| 2026-12-30 | [BVV-TKN: Corpus-Free Synthesis of Specialized Multilingual BPE Tokenizers](https://arxiv.org/abs/2612.48750v1) | 2612.48750v1 | 15 |
+| 2026-12-30 | [SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval](https://arxiv.org/abs/2612.48467v1) | 2612.48467v1 | 6 |
+| 2026-12-30 | [ProCal-Omni: Zero-Eviction Calibration for Duration-Driven Modality Starvation in Audio-Visual LLMs](https://arxiv.org/abs/2612.48325v1) | 2612.48325v1 | 6 |
+| 2026-12-30 | [Persian Half-Spaces Expose Answer Instability and Tokenization Sensitivity in Language Models](https://arxiv.org/abs/2612.47931v1) | 2612.47931v1 | 10 |
+| 2026-12-30 | [CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence](https://arxiv.org/abs/2612.47637v1) | 2612.47637v1 | 6 |
 | 2026-12-29 | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](https://arxiv.org/abs/2612.47086v1) | 2612.47086v1 | 7 |
 | 2026-12-29 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953v1) | 2612.46953v1 | 8 |
 | 2026-12-29 | [Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization](https://arxiv.org/abs/2612.46560v1) | 2612.46560v1 | 10 |
 | 2026-12-29 | [LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech](https://arxiv.org/abs/2612.46294v1) | 2612.46294v1 | 8 |
+| 2026-12-29 | [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](https://arxiv.org/abs/2612.47086v2) | 2612.47086v2 | 7 |
 | 2026-12-28 | [DUST: A Discrete Ultrasound Tokenizer Inspired by Speckle Physics](https://arxiv.org/abs/2612.44874v1) | 2612.44874v1 | 8 |
 | 2026-12-28 | [RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction](https://arxiv.org/abs/2612.45357v1) | 2612.45357v1 | 14 |
 | 2026-12-28 | [SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs](https://arxiv.org/abs/2612.45349v1) | 2612.45349v1 | 6 |

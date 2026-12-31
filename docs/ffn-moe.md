@@ -30,6 +30,8 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-30 | [When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing](https://arxiv.org/abs/2612.49105v1) | 2612.49105v1 | 6 |
+| 2026-12-30 | [Recovering Pruned MoEs by Adapting Expert Outputs](https://arxiv.org/abs/2612.47585v1) | 2612.47585v1 | 6 |
 | 2026-12-29 | [Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models](https://arxiv.org/abs/2612.46794v1) | 2612.46794v1 | 6 |
 | 2026-12-29 | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.46404v1) | 2612.46404v1 | 8 |
 | 2026-12-28 | [Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers](https://arxiv.org/abs/2612.45023v1) | 2612.45023v1 | 14 |

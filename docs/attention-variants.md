@@ -48,9 +48,11 @@
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
 | 2026-12-29 | [Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](https://arxiv.org/abs/2612.47059v1) | 2612.47059v1 | 13 |
+| 2026-12-29 | [Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](https://arxiv.org/abs/2612.47059v2) | 2612.47059v2 | 13 |
 | 2026-12-19 | [Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory](https://arxiv.org/abs/2612.31869v1) | 2612.31869v1 | 6 |
 | 2026-12-14 | [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](https://arxiv.org/abs/2612.21308v1) | 2612.21308v1 | 10 |
 | 2026-12-08 | [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](https://arxiv.org/abs/2612.12722v1) | 2612.12722v1 | 6 |
+| 2026-12-08 | [Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M](https://arxiv.org/abs/2612.13092v2) | 2612.13092v2 | 6 |
 | 2026-11-29 | [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694v2) | 2611.39694v2 | 7 |
 | 2026-11-28 | [A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators](https://arxiv.org/abs/2611.38777v1) | 2611.38777v1 | 6 |
 | 2026-11-19 | [AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling](https://arxiv.org/abs/2611.26106v1) | 2611.26106v1 | 12 |

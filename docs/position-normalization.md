@@ -33,7 +33,9 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-30 | [Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache](https://arxiv.org/abs/2612.49014v1) | 2612.49014v1 | 10 |
 | 2026-12-29 | [From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models](https://arxiv.org/abs/2612.45950v1) | 2612.45950v1 | 10 |
+| 2026-12-29 | [Rotary Transformers Recognize No New Regular Languages](https://arxiv.org/abs/2612.47198v1) | 2612.47198v1 | 6 |
 | 2026-12-28 | [Testing rates for rotary transformers](https://arxiv.org/abs/2612.44736v1) | 2612.44736v1 | 6 |
 | 2026-12-28 | [ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models](https://arxiv.org/abs/2612.45595v1) | 2612.45595v1 | 6 |
 | 2026-12-26 | [HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction](https://arxiv.org/abs/2612.42892v1) | 2612.42892v1 | 8 |
