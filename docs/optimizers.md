@@ -29,12 +29,17 @@ Adam 统治了十年，但 LLM 时代的内存墙和规模墙逼出了新一代�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-31 | [The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training](https://arxiv.org/abs/2612.50590v1) | 2612.50590v1 | 13 |
+| 2026-12-31 | [Rather Than Enforcing Gaussianity, Optimize Noise with Muon](https://arxiv.org/abs/2612.50115v1) | 2612.50115v1 | 10 |
+| 2026-12-31 | [Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning](https://arxiv.org/abs/2612.49984v1) | 2612.49984v1 | 9 |
 | 2026-12-30 | [AGAM: Alignment-Gated Momentum For Deep Learning Optimization](https://arxiv.org/abs/2612.49043v1) | 2612.49043v1 | 8 |
 | 2026-12-30 | [Can an Optimizer Correct Its Own Mistakes? Why Better Predictions Do Not Always Lead to Better Training](https://arxiv.org/abs/2612.48558v1) | 2612.48558v1 | 8 |
 | 2026-12-30 | [KL convergence of SGLD algorithm under a fourth-moment stochastic-gradient noise assumption](https://arxiv.org/abs/2612.48437v1) | 2612.48437v1 | 6 |
 | 2026-12-30 | [Machine-learning-assisted multi-operator analysis for gluonic quartic gauge couplings at a muon collider](https://arxiv.org/abs/2612.48110v1) | 2612.48110v1 | 6 |
 | 2026-12-30 | [Joint Source--Channel Coding over Classical--Quantum Channels: Second-Order Asymptotics and Logarithmic Terms](https://arxiv.org/abs/2612.47863v1) | 2612.47863v1 | 6 |
 | 2026-12-30 | [Hamiltonian mechanics of second-order optimizers and the Green function of training-data attribution](https://arxiv.org/abs/2612.47586v1) | 2612.47586v1 | 15 |
+| 2026-12-30 | [Regret-Minimax Clipping under Unknown Gradient Noise](https://arxiv.org/abs/2612.49485v1) | 2612.49485v1 | 13 |
+| 2026-12-30 | [Revisiting Universal Online Convex Optimization](https://arxiv.org/abs/2612.49342v1) | 2612.49342v1 | 7 |
 | 2026-12-29 | [Toner: Improving Muon and AdamW with Input Geometry](https://arxiv.org/abs/2612.47176v1) | 2612.47176v1 | 12 |
 | 2026-12-29 | [Scaling General Architectures and Optimizers with Automatic Parameterization](https://arxiv.org/abs/2612.46437v1) | 2612.46437v1 | 9 |
 | 2026-12-29 | [Demystifying Maximum Attention-Logit Dynamics in Muon Training](https://arxiv.org/abs/2612.46356v1) | 2612.46356v1 | 11 |

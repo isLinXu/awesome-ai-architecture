@@ -134263,6 +134263,234 @@
       "category": "compression",
       "published": "2026-12-02",
       "score": 8
+    },
+    "2612.50393v1": {
+      "title": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
+      "category": "efficient-attention",
+      "published": "2026-12-31",
+      "score": 8
+    },
+    "2612.50290v1": {
+      "title": "From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers",
+      "category": "efficient-attention",
+      "published": "2026-12-31",
+      "score": 10
+    },
+    "2612.49472v1": {
+      "title": "ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis",
+      "category": "efficient-attention",
+      "published": "2026-12-30",
+      "score": 7
+    },
+    "2612.50938v1": {
+      "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
+      "category": "position-normalization",
+      "published": "2026-12-31",
+      "score": 12
+    },
+    "2612.50003v1": {
+      "title": "OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization",
+      "category": "position-normalization",
+      "published": "2026-12-31",
+      "score": 10
+    },
+    "2612.50965v1": {
+      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+      "category": "ffn-moe",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.50417v1": {
+      "title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+      "category": "ffn-moe",
+      "published": "2026-12-31",
+      "score": 9
+    },
+    "2612.50278v1": {
+      "title": "Two Vectors per Token: Exact Gradient Accumulation for Mixture-of-Experts",
+      "category": "ffn-moe",
+      "published": "2026-12-31",
+      "score": 8
+    },
+    "2612.50892v1": {
+      "title": "Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-31",
+      "score": 15
+    },
+    "2612.50727v1": {
+      "title": "Predicting Answer Changes after Context Edits in Mamba and Transformer",
+      "category": "beyond-transformer",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.50570v1": {
+      "title": "State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation",
+      "category": "beyond-transformer",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.50297v1": {
+      "title": "Rounding Errors and Bit Allocation in Mamba Language Models",
+      "category": "beyond-transformer",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.49810v1": {
+      "title": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+      "category": "beyond-transformer",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.49219v1": {
+      "title": "XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation",
+      "category": "beyond-transformer",
+      "published": "2026-12-30",
+      "score": 8
+    },
+    "2612.50054v1": {
+      "title": "Hidden Tokenization Tax in Masked Diffusion Language Models",
+      "category": "tokenization",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.49633v1": {
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "category": "tokenization",
+      "published": "2026-12-31",
+      "score": 25
+    },
+    "2612.50590v1": {
+      "title": "The Optimizer Behind the Recurrence: Stability-Aware Learning Rates for Test-Time Training",
+      "category": "optimizers",
+      "published": "2026-12-31",
+      "score": 13
+    },
+    "2612.50115v1": {
+      "title": "Rather Than Enforcing Gaussianity, Optimize Noise with Muon",
+      "category": "optimizers",
+      "published": "2026-12-31",
+      "score": 10
+    },
+    "2612.49984v1": {
+      "title": "Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning",
+      "category": "optimizers",
+      "published": "2026-12-31",
+      "score": 9
+    },
+    "2612.49485v1": {
+      "title": "Regret-Minimax Clipping under Unknown Gradient Noise",
+      "category": "optimizers",
+      "published": "2026-12-30",
+      "score": 13
+    },
+    "2612.49342v1": {
+      "title": "Revisiting Universal Online Convex Optimization",
+      "category": "optimizers",
+      "published": "2026-12-30",
+      "score": 7
+    },
+    "2612.50817v1": {
+      "title": "PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 7
+    },
+    "2612.50731v1": {
+      "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 8
+    },
+    "2612.50566v1": {
+      "title": "Low-Power GELU-Induced Dynamic Precision for Feed-Forward Networks in Transformers",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 12
+    },
+    "2612.50514v1": {
+      "title": "COAT: Co-Optimizing Agent Trajectory Retrieval",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 7
+    },
+    "2612.50508v1": {
+      "title": "Causal Quantization of Ordered Vectors: Finite Horizons and High-Resolution Limits",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.50427v1": {
+      "title": "STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.50336v1": {
+      "title": "Learning from Events: Class-Incremental Object Detection on NPU-Enabled Microcontrollers",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 8
+    },
+    "2612.50314v1": {
+      "title": "Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 7
+    },
+    "2612.49894v1": {
+      "title": "The First Tap Is Personal: Stage-Aware Personalization for Small Mobile GUI Agents",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 8
+    },
+    "2612.49790v1": {
+      "title": "What Does a Compressed AI Safeguard Miss? Counting the Detections Lost After Quantization",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 6
+    },
+    "2612.49651v1": {
+      "title": "How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 8
+    },
+    "2612.49553v1": {
+      "title": "When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection",
+      "category": "compression",
+      "published": "2026-12-31",
+      "score": 9
+    },
+    "2612.49470v1": {
+      "title": "Sparse-ILT Densities for Spectroscopy: Recovering Lifetime Distributions in Standard-FOV Clinical PET",
+      "category": "compression",
+      "published": "2026-12-30",
+      "score": 7
+    },
+    "2612.45115v2": {
+      "title": "The Complexity of Exact Quantization with Scaled Codebooks",
+      "category": "compression",
+      "published": "2026-12-28",
+      "score": 10
+    },
+    "2612.40755v2": {
+      "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+      "category": "compression",
+      "published": "2026-12-24",
+      "score": 6
+    },
+    "2612.39266v2": {
+      "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+      "category": "compression",
+      "published": "2026-12-23",
+      "score": 10
+    },
+    "2612.35768v3": {
+      "title": "Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+      "category": "compression",
+      "published": "2026-12-21",
+      "score": 7
     }
   }
 }

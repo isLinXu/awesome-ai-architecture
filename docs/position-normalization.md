@@ -33,6 +33,8 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-31 | [LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently](https://arxiv.org/abs/2612.50938v1) | 2612.50938v1 | 12 |
+| 2026-12-31 | [OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization](https://arxiv.org/abs/2612.50003v1) | 2612.50003v1 | 10 |
 | 2026-12-30 | [Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache](https://arxiv.org/abs/2612.49014v1) | 2612.49014v1 | 10 |
 | 2026-12-29 | [From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models](https://arxiv.org/abs/2612.45950v1) | 2612.45950v1 | 10 |
 | 2026-12-29 | [Rotary Transformers Recognize No New Regular Languages](https://arxiv.org/abs/2612.47198v1) | 2612.47198v1 | 6 |

@@ -28,6 +28,18 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-31 | [PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction](https://arxiv.org/abs/2612.50817v1) | 2612.50817v1 | 7 |
+| 2026-12-31 | [PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting](https://arxiv.org/abs/2612.50731v1) | 2612.50731v1 | 8 |
+| 2026-12-31 | [Low-Power GELU-Induced Dynamic Precision for Feed-Forward Networks in Transformers](https://arxiv.org/abs/2612.50566v1) | 2612.50566v1 | 12 |
+| 2026-12-31 | [COAT: Co-Optimizing Agent Trajectory Retrieval](https://arxiv.org/abs/2612.50514v1) | 2612.50514v1 | 7 |
+| 2026-12-31 | [Causal Quantization of Ordered Vectors: Finite Horizons and High-Resolution Limits](https://arxiv.org/abs/2612.50508v1) | 2612.50508v1 | 6 |
+| 2026-12-31 | [STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization](https://arxiv.org/abs/2612.50427v1) | 2612.50427v1 | 6 |
+| 2026-12-31 | [Learning from Events: Class-Incremental Object Detection on NPU-Enabled Microcontrollers](https://arxiv.org/abs/2612.50336v1) | 2612.50336v1 | 8 |
+| 2026-12-31 | [Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving](https://arxiv.org/abs/2612.50314v1) | 2612.50314v1 | 7 |
+| 2026-12-31 | [The First Tap Is Personal: Stage-Aware Personalization for Small Mobile GUI Agents](https://arxiv.org/abs/2612.49894v1) | 2612.49894v1 | 8 |
+| 2026-12-31 | [What Does a Compressed AI Safeguard Miss? Counting the Detections Lost After Quantization](https://arxiv.org/abs/2612.49790v1) | 2612.49790v1 | 6 |
+| 2026-12-31 | [How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R](https://arxiv.org/abs/2612.49651v1) | 2612.49651v1 | 8 |
+| 2026-12-31 | [When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection](https://arxiv.org/abs/2612.49553v1) | 2612.49553v1 | 9 |
 | 2026-12-30 | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](https://arxiv.org/abs/2612.49125v1) | 2612.49125v1 | 6 |
 | 2026-12-30 | [Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries](https://arxiv.org/abs/2612.48674v1) | 2612.48674v1 | 8 |
 | 2026-12-30 | [PrecisionProbe: Detecting Silent Substitution in Open-Weight LLM APIs](https://arxiv.org/abs/2612.48428v1) | 2612.48428v1 | 24 |
@@ -37,6 +49,7 @@
 | 2026-12-30 | [PATCH: Patch Attacks, Transfer, Controls, and Hardening](https://arxiv.org/abs/2612.47746v1) | 2612.47746v1 | 12 |
 | 2026-12-30 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654v1) | 2612.47654v1 | 7 |
 | 2026-12-30 | [NeoNTT: Unifying Spatial and NTT-Based Convolution for Quantized CNNs](https://arxiv.org/abs/2612.47642v1) | 2612.47642v1 | 12 |
+| 2026-12-30 | [Sparse-ILT Densities for Spectroscopy: Recovering Lifetime Distributions in Standard-FOV Clinical PET](https://arxiv.org/abs/2612.49470v1) | 2612.49470v1 | 7 |
 | 2026-12-29 | [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](https://arxiv.org/abs/2612.46551v1) | 2612.46551v1 | 18 |
 | 2026-12-29 | [When Faster Tokens Slow Down Reasoning: Exact-Decode Early Stopping Beyond Per-Token Approximation](https://arxiv.org/abs/2612.46492v1) | 2612.46492v1 | 6 |
 | 2026-12-29 | [BlockFit: Fitting Block Summaries for Sparse Video Attention](https://arxiv.org/abs/2612.46412v1) | 2612.46412v1 | 7 |
@@ -65,6 +78,7 @@
 | 2026-12-28 | [Extracting a Bit More from Microscaling Formats](https://arxiv.org/abs/2612.45276v1) | 2612.45276v1 | 10 |
 | 2026-12-28 | [Tiny Chess Networks Without Explicit Search](https://arxiv.org/abs/2612.45989v1) | 2612.45989v1 | 6 |
 | 2026-12-28 | [InvFace: Privacy-Preserving Face Recognition Using Identity-Distilling Inversion](https://arxiv.org/abs/2612.44538v2) | 2612.44538v2 | 7 |
+| 2026-12-28 | [The Complexity of Exact Quantization with Scaled Codebooks](https://arxiv.org/abs/2612.45115v2) | 2612.45115v2 | 10 |
 | 2026-12-27 | [Venice: Universal Spectral Rate-Distortion Quantization Framework for Vector Search](https://arxiv.org/abs/2612.43859v1) | 2612.43859v1 | 7 |
 | 2026-12-27 | [SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models](https://arxiv.org/abs/2612.43735v1) | 2612.43735v1 | 7 |
 | 2026-12-27 | [What Must Survive Compression? Observable Equivalence and Raster Repair for Exact Local Feature Replay](https://arxiv.org/abs/2612.43685v1) | 2612.43685v1 | 7 |
@@ -121,6 +135,7 @@
 | 2026-12-24 | [Beyond Ranking: How Score Spacing Shapes Visual Token Pruning](https://arxiv.org/abs/2612.40712v2) | 2612.40712v2 | 6 |
 | 2026-12-24 | [Neural Joint Quantization for Stereo Image Compression](https://arxiv.org/abs/2612.41463v1) | 2612.41463v1 | 7 |
 | 2026-12-24 | [MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization](https://arxiv.org/abs/2612.40738v3) | 2612.40738v3 | 10 |
+| 2026-12-24 | [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](https://arxiv.org/abs/2612.40755v2) | 2612.40755v2 | 6 |
 | 2026-12-23 | [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266v1) | 2612.39266v1 | 10 |
 | 2026-12-23 | [Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery](https://arxiv.org/abs/2612.39059v1) | 2612.39059v1 | 6 |
 | 2026-12-23 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785v1) | 2612.38785v1 | 6 |
@@ -134,6 +149,7 @@
 | 2026-12-23 | [Fast Touch Processing via Tactile Token Pruning](https://arxiv.org/abs/2612.40345v1) | 2612.40345v1 | 6 |
 | 2026-12-23 | [TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models](https://arxiv.org/abs/2612.38659v2) | 2612.38659v2 | 18 |
 | 2026-12-23 | [Constellation Shaping for Continuous Reconstruction: A Paradigm for Vector-Quantized JSCC](https://arxiv.org/abs/2612.41584v1) | 2612.41584v1 | 6 |
+| 2026-12-23 | [Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost](https://arxiv.org/abs/2612.39266v2) | 2612.39266v2 | 10 |
 | 2026-12-22 | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1) | 2612.37744v1 | 6 |
 | 2026-12-22 | [Null Cone Quantization and the Counting of States in Three-Dimensional Gravity](https://arxiv.org/abs/2612.37643v1) | 2612.37643v1 | 6 |
 | 2026-12-22 | [Two-pass Trajectory Calibration for Post-training Quantization](https://arxiv.org/abs/2612.37417v1) | 2612.37417v1 | 11 |
@@ -167,6 +183,7 @@
 | 2026-12-21 | [Whether to Distill Across Modalities: An Exact Gain Identity and a Decision Rule](https://arxiv.org/abs/2612.33771v2) | 2612.33771v2 | 8 |
 | 2026-12-21 | [Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence](https://arxiv.org/abs/2612.35768v2) | 2612.35768v2 | 7 |
 | 2026-12-21 | [Universal 8 KB Codebooks for On-the-Fly Edge LLM Weight Synthesis](https://arxiv.org/abs/2612.48589v1) | 2612.48589v1 | 17 |
+| 2026-12-21 | [Joi C1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence](https://arxiv.org/abs/2612.35768v3) | 2612.35768v3 | 7 |
 | 2026-12-20 | [Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs](https://arxiv.org/abs/2612.33695v1) | 2612.33695v1 | 6 |
 | 2026-12-20 | [FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models](https://arxiv.org/abs/2612.33476v1) | 2612.33476v1 | 10 |
 | 2026-12-20 | [Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models](https://arxiv.org/abs/2612.33368v1) | 2612.33368v1 | 10 |

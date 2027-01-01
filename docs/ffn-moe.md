@@ -30,6 +30,9 @@ MoE 路线（GShard/Switch/Mixtral）。MoE 让"参数规模"与"单 token 算�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-31 | [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](https://arxiv.org/abs/2612.50965v1) | 2612.50965v1 | 6 |
+| 2026-12-31 | [Exact Router Extraction in Production Mixture-of-Experts LLMs](https://arxiv.org/abs/2612.50417v1) | 2612.50417v1 | 9 |
+| 2026-12-31 | [Two Vectors per Token: Exact Gradient Accumulation for Mixture-of-Experts](https://arxiv.org/abs/2612.50278v1) | 2612.50278v1 | 8 |
 | 2026-12-30 | [When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing](https://arxiv.org/abs/2612.49105v1) | 2612.49105v1 | 6 |
 | 2026-12-30 | [Recovering Pruned MoEs by Adapting Expert Outputs](https://arxiv.org/abs/2612.47585v1) | 2612.47585v1 | 6 |
 | 2026-12-29 | [Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models](https://arxiv.org/abs/2612.46794v1) | 2612.46794v1 | 6 |

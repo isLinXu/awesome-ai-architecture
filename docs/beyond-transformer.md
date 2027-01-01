@@ -37,9 +37,15 @@
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-31 | [Mamba4RIO: Learned 4D Radar-Inertial Odometry with Selective State Space Models](https://arxiv.org/abs/2612.50892v1) | 2612.50892v1 | 15 |
+| 2026-12-31 | [Predicting Answer Changes after Context Edits in Mamba and Transformer](https://arxiv.org/abs/2612.50727v1) | 2612.50727v1 | 6 |
+| 2026-12-31 | [State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation](https://arxiv.org/abs/2612.50570v1) | 2612.50570v1 | 6 |
+| 2026-12-31 | [Rounding Errors and Bit Allocation in Mamba Language Models](https://arxiv.org/abs/2612.50297v1) | 2612.50297v1 | 6 |
+| 2026-12-31 | [Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba](https://arxiv.org/abs/2612.49810v1) | 2612.49810v1 | 6 |
 | 2026-12-30 | [GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs](https://arxiv.org/abs/2612.48743v1) | 2612.48743v1 | 10 |
 | 2026-12-30 | [MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference](https://arxiv.org/abs/2612.48579v1) | 2612.48579v1 | 9 |
 | 2026-12-30 | [GLP-Mamba: A Global-Local Mamba Architecture for Accurate Remote Photoplethysmography Estimation](https://arxiv.org/abs/2612.47653v1) | 2612.47653v1 | 6 |
+| 2026-12-30 | [XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation](https://arxiv.org/abs/2612.49219v1) | 2612.49219v1 | 8 |
 | 2026-12-29 | [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](https://arxiv.org/abs/2612.47039v1) | 2612.47039v1 | 6 |
 | 2026-12-29 | [Orbit: State Tracking with Orthogonal and Triangular State-Space Models](https://arxiv.org/abs/2612.47027v1) | 2612.47027v1 | 10 |
 | 2026-12-28 | [TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers](https://arxiv.org/abs/2612.44947v1) | 2612.44947v1 | 11 |

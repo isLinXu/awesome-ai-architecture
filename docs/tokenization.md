@@ -25,6 +25,8 @@ tokenizer 决定了词表大小、序列长度、多语言公平性，甚至模�
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-31 | [Hidden Tokenization Tax in Masked Diffusion Language Models](https://arxiv.org/abs/2612.50054v1) | 2612.50054v1 | 6 |
+| 2026-12-31 | [BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models](https://arxiv.org/abs/2612.49633v1) | 2612.49633v1 | 25 |
 | 2026-12-30 | [SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data](https://arxiv.org/abs/2612.48813v1) | 2612.48813v1 | 6 |
 | 2026-12-30 | [BVV-TKN: Corpus-Free Synthesis of Specialized Multilingual BPE Tokenizers](https://arxiv.org/abs/2612.48750v1) | 2612.48750v1 | 15 |
 | 2026-12-30 | [SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval](https://arxiv.org/abs/2612.48467v1) | 2612.48467v1 | 6 |

@@ -43,9 +43,12 @@ IO 感知的精确计算（FlashAttention）、KV cache 驱逐与选择（H2O/Sn
 ### 2026
 | 日期 | 标题 | arXiv | 分数 |
 | :-- | :-- | :-- | --: |
+| 2026-12-31 | [Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs](https://arxiv.org/abs/2612.50393v1) | 2612.50393v1 | 8 |
+| 2026-12-31 | [From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers](https://arxiv.org/abs/2612.50290v1) | 2612.50290v1 | 10 |
 | 2026-12-30 | [SLA-IF: Low-Precision Sparse-Linear Attention for Video Generation](https://arxiv.org/abs/2612.48284v1) | 2612.48284v1 | 10 |
 | 2026-12-30 | [GhostCake: Your GPU Doesn't Need the Recurrent State](https://arxiv.org/abs/2612.47987v1) | 2612.47987v1 | 6 |
 | 2026-12-30 | [BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing](https://arxiv.org/abs/2612.47797v1) | 2612.47797v1 | 9 |
+| 2026-12-30 | [ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis](https://arxiv.org/abs/2612.49472v1) | 2612.49472v1 | 7 |
 | 2026-12-29 | [Draft Sparse Attention for Parallel Speculative Decoding](https://arxiv.org/abs/2612.46644v1) | 2612.46644v1 | 14 |
 | 2026-12-29 | [BFPS: A Bidirectional Folded Prefix Scan Context Parallelism for Linear Attention](https://arxiv.org/abs/2612.46190v1) | 2612.46190v1 | 8 |
 | 2026-12-29 | [Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion](https://arxiv.org/abs/2612.46189v1) | 2612.46189v1 | 8 |
